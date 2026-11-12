@@ -1,0 +1,4 @@
+"""PuzzleValidator: UNIQUE_SOLUTION, SEQUENTIALLY_SOLVABLE.
+
+Owner: TV2
+"""

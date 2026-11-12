@@ -1,0 +1,4 @@
+"""PARITY, COUNT_COMPARE -> CNF.
+
+Owner: TV2
+"""
