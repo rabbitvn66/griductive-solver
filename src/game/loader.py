@@ -17,6 +17,7 @@ CLUE_KEYS = {
     "AT_MOST": {"k", "region"},
     "PARITY": {"parity", "region"},
     "COUNT_COMPARE": {"left_region", "operator", "right_region"},
+    "FLAVOR": {"text"}
 }
 
 
@@ -155,6 +156,9 @@ def validate_clue(data: dict, size: int) -> dict:
 
         if params["operator"] not in ("EQ", "LT", "LE", "GT", "GE"):
             raise SchemaValidationError("Invalid comparison operator")
+    elif clue_type == "FLAVOR":
+        if not isinstance(params["text"], str) or not params["text"].strip():
+            raise SchemaValidationError("Flavor text must be nonempty") 
 
     return params
 
