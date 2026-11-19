@@ -5,14 +5,17 @@ Owner: TV4
 Agent chỉ nhận PublicState. Module này không import gì từ phía Game Engine và
 không đọc dữ liệu ẩn của puzzle (đáp án, clue chưa lật).
 
-Chưa có trong lớp này: check_uniqueness (xem docs/contract-issues.md, mục 1, 2, 5).
+check_uniqueness có mặt vì contract §12 còn liệt kê, nhưng chỉ ủy quyền sang
+PuzzleValidator (src/agent/uniqueness.py) và không được gọi từ gameplay
+(docs/contract-issues.md, mục 5).
 """
 from dataclasses import replace
 from typing import Any, Callable
 
 from src.agent.entailment import EntailmentChecker
+from src.agent.uniqueness import PuzzleValidator
 from src.contracts.enums import Status
-from src.contracts.models import PublicState, SATQueryTrace
+from src.contracts.models import Clue, PublicState, SATQueryTrace
 
 
 class LogicAgent:
@@ -23,6 +26,7 @@ class LogicAgent:
         use_model_shortcut: bool = True,
     ):
         self._checker = EntailmentChecker(encoder_factory, solver, use_model_shortcut)
+        self._validator = PuzzleValidator(encoder_factory, solver)
         self._trace: list[SATQueryTrace] = []     # SAT query kể từ lần take_trace trước
         self._taken = 0                           # số query đã được take_trace lấy đi
 
@@ -64,6 +68,17 @@ class LogicAgent:
     def hint(self, state: PublicState) -> tuple[str, Status] | None:
         """Theo contract §12: (cell_id, verdict) của ô bị ép đầu tiên, hoặc None."""
         return self.next_forced_verdict(state)
+
+    def check_uniqueness(self, full_clues: list[Clue], size: int) -> bool:
+        """Ủy quyền cho PuzzleValidator.check_uniqueness (xem uniqueness.py).
+
+        Chỉ dùng khi kiểm định puzzle, không dùng trong gameplay. SAT query vẫn
+        được ghi vào trace của agent.
+        """
+        try:
+            return self._validator.check_uniqueness(full_clues, size)
+        finally:
+            self._trace.extend(self._validator.take_trace())
 
     # ---------- mở rộng ----------
     def hint_with_clues(

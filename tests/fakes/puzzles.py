@@ -145,6 +145,29 @@ PUZZLE_STUCK = FullPuzzle(
 )
 
 
+# Puzzle có nghiệm DUY NHẤT nhưng KẸT giữa chừng. Nghiệm: C I C / I C I / C I C.
+#   Ô lật sẵn A1 cho B1 (DIFFERENT) nên giải được B1. Clue của B1 chỉ nhắc lại A1
+#   (đã biết) nên không cho thêm gì; clue của 7 ô còn lại thì chỉ lộ ra sau khi giải
+#   chính ô đó. Bộ clue đầy đủ ghim mọi ô bằng FACT, nhưng chơi tuần tự thì kẹt sau B1.
+PUZZLE_UNIQUE_STUCK = FullPuzzle(
+    puzzle_id="tiny_unique_stuck",
+    size=3,
+    solution=_sol("CIC" "ICI" "CIC"),
+    clue_of=_clues({
+        "A1": _diff("A1", "B1"),
+        "B1": _fact("A1", "CRIMINAL"),
+        "C1": _fact("C1", "CRIMINAL"),
+        "A2": _fact("A2", "INNOCENT"),
+        "B2": _fact("B2", "CRIMINAL"),
+        "C2": _fact("C2", "INNOCENT"),
+        "A3": _fact("A3", "CRIMINAL"),
+        "B3": _fact("B3", "INNOCENT"),
+        "C3": _fact("C3", "CRIMINAL"),
+    }),
+    initial_revealed=("A1",),
+)
+
+
 def puzzle_to_json_dict(full: FullPuzzle) -> dict:
     """FullPuzzle -> dict đúng schema file puzzle JSON (cho loader/engine thật)."""
     return {
