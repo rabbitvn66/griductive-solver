@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "demo_4x4",
+  "size": 4,
+  "characters": [
+    {
+      "cell_id": "A1",
+      "name": "Mochi",
+      "profession": "Bác sĩ",
+      "status": "INNOCENT",
+      "clue_id": "CL01"
+    },
+    {
+      "cell_id": "B1",
+      "name": "Biscuit",
+      "profession": "Thợ làm bánh",
+      "status": "INNOCENT",
+      "clue_id": "CL02"
+    },
+    {
+      "cell_id": "C1",
+      "name": "Pip",
+      "profession": "Giáo viên",
+      "status": "INNOCENT",
+      "clue_id": "CL03"
+    },
+    {
+      "cell_id": "D1",
+      "name": "Marlowe",
+      "profession": "Thủ thư",
+      "status": "CRIMINAL",
+      "clue_id": "CL04"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Olive",
+      "profession": "Đầu bếp",
+      "status": "INNOCENT",
+      "clue_id": "CL05"
+    },
+    {
+      "cell_id": "B2",
+      "name": "Bao",
+      "profession": "Thợ đồng hồ",
+      "status": "INNOCENT",
+      "clue_id": "CL06"
+    },
+    {
+      "cell_id": "C2",
+      "name": "Nutmeg",
+      "profession": "Họa sĩ",
+      "status": "CRIMINAL",
+      "clue_id": "CL07"
+    },
+    {
+      "cell_id": "D2",
+      "name": "Clover",
+      "profession": "Làm vườn",
+      "status": "CRIMINAL",
+      "clue_id": "CL08"
+    },
+    {
+      "cell_id": "A3",
+      "name": "Pudding",
+      "profession": "Nhạc công",
+      "status": "INNOCENT",
+      "clue_id": "CL09"
+    },
+    {
+      "cell_id": "B3",
+      "name": "Sesame",
+      "profession": "Thợ may",
+      "status": "CRIMINAL",
+      "clue_id": "CL10"
+    },
+    {
+      "cell_id": "C3",
+      "name": "Juniper",
+      "profession": "Phi công",
+      "status": "INNOCENT",
+      "clue_id": "CL11"
+    },
+    {
+      "cell_id": "D3",
+      "name": "Tofu",
+      "profession": "Nhà báo",
+      "status": "INNOCENT",
+      "clue_id": "CL12"
+    },
+    {
+      "cell_id": "A4",
+      "name": "Maple",
+      "profession": "Thợ mộc",
+      "status": "CRIMINAL",
+      "clue_id": "CL13"
+    },
+    {
+      "cell_id": "B4",
+      "name": "Basil",
+      "profession": "Dược sĩ",
+      "status": "INNOCENT",
+      "clue_id": "CL14"
+    },
+    {
+      "cell_id": "C4",
+      "name": "Poppy",
+      "profession": "Bưu tá",
+      "status": "INNOCENT",
+      "clue_id": "CL15"
+    },
+    {
+      "cell_id": "D4",
+      "name": "Cashew",
+      "profession": "Thợ gốm",
+      "status": "INNOCENT",
+      "clue_id": "CL16"
+    }
+  ],
+  "clues": [
+    {
+      "clue_id": "CL01",
+      "type": "SAME",
+      "cells": [
+        "D4",
+        "C1"
+      ]
+    },
+    {
+      "clue_id": "CL02",
+      "type": "DIFFERENT",
+      "cells": [
+        "C2",
+        "A3"
+      ]
+    },
+    {
+      "clue_id": "CL03",
+      "type": "DIFFERENT",
+      "cells": [
+        "A4",
+        "D3"
+      ]
+    },
+    {
+      "clue_id": "CL04",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "ROW",
+        "index": 4
+      },
+      "operator": "LT",
+      "right_region": {
+        "type": "COLUMN",
+        "index": "D"
+      }
+    },
+    {
+      "clue_id": "CL05",
+      "type": "EXACTLY",
+      "k": 3,
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "C1"
+      }
+    },
+    {
+      "clue_id": "CL06",
+      "type": "EXACTLY",
+      "k": 1,
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "A4"
+      }
+    },
+    {
+      "clue_id": "CL07",
+      "type": "PARITY",
+      "parity": "ODD",
+      "region": {
+        "type": "ROW",
+        "index": 1
+      }
+    },
+    {
+      "clue_id": "CL08",
+      "type": "SAME",
+      "cells": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "clue_id": "CL09",
+      "type": "FACT",
+      "cell": "D3",
+      "status": "INNOCENT"
+    },
+    {
+      "clue_id": "CL10",
+      "type": "AT_LEAST",
+      "k": 0,
+      "region": {
+        "type": "ROW",
+        "index": 1
+      }
+    },
+    {
+      "clue_id": "CL11",
+      "type": "FACT",
+      "cell": "B4",
+      "status": "INNOCENT"
+    },
+    {
+      "clue_id": "CL12",
+      "type": "PARITY",
+      "parity": "EVEN",
+      "region": {
+        "type": "ROW",
+        "index": 2
+      }
+    },
+    {
+      "clue_id": "CL13",
+      "type": "DIFFERENT",
+      "cells": [
+        "C2",
+        "D3"
+      ]
+    },
+    {
+      "clue_id": "CL14",
+      "type": "EXACTLY",
+      "k": 0,
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "A1"
+      }
+    },
+    {
+      "clue_id": "CL15",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "NEIGHBORS",
+        "cell": "B1"
+      },
+      "operator": "EQ",
+      "right_region": {
+        "type": "ROW",
+        "index": 4
+      }
+    },
+    {
+      "clue_id": "CL16",
+      "type": "PARITY",
+      "parity": "ODD",
+      "region": {
+        "type": "COLUMN",
+        "index": "C"
+      }
+    }
+  ],
+  "initial_revealed": [
+    "B1",
+    "B4"
+  ]
+}
