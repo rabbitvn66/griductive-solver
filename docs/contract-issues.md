@@ -65,6 +65,22 @@ Mức độ: **Chặn** = làm tích hợp hỏng; **Cần chốt** = nhóm ph�
 - Đề xuất: ghi rõ trong contract: `InvalidActionError` cho input sai/ô đã giải,
   outcome cho kết quả logic. Cả hai đều không đổi state.
 
+### 14. Chữ ký `hint` không có danh sách clue
+- Contract §12: `hint(state) -> tuple[str, Status] | None`. Nhưng phân công (§5,
+  TV4) yêu cầu "hint kèm clue liên quan", và GUI cần highlight các clue đó.
+- Tạm thời (không sửa `src/contracts/`): `LogicAgent.hint` giữ đúng chữ ký
+  contract, và thêm method riêng
+  `hint_with_clues(state) -> tuple[str, Status, list[str]] | None` trả tập
+  `clue_id` tối thiểu (greedy deletion theo thứ tự lật, tối thiểu theo bao hàm).
+- Đề xuất: đổi `hint` trong contract thành `(cell_id, Status, list[str])`, hoặc
+  chính thức thêm `hint_with_clues` vào `LogicAgent` để TV3 (GUI) dùng.
+
+### 15. `classify_all` có trả cả ô đã lật không
+- §12 chỉ ghi `classify_all(state) -> dict[str, Status]`, không nói phạm vi.
+- Hiện thực: chỉ gồm các ô **chưa lật**, theo thứ tự row-major. Ô đã lật đã có
+  status công khai trong `PublicState` nên không cần hỏi lại.
+- Đề xuất: ghi rõ điều này vào contract.
+
 ## Ghi nhận
 
 ### 8. `Clue.params` có giá trị mặc định
