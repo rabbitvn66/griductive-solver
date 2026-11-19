@@ -1,9 +1,12 @@
 """Tests - owner: TV4. Dùng BruteForceSolver + FakeEncoder, không phụ thuộc DPLL thật."""
+import ast
 import copy
+import pathlib
 from dataclasses import replace
 
 import pytest
 
+from src.agent.deduction import LogicAgent
 from src.agent.entailment import EntailmentChecker
 from src.contracts.enums import SATStatus, Status
 from src.contracts.errors import InconsistentKBError, SchemaValidationError
@@ -222,3 +225,302 @@ def test_new_encoder_is_created_for_each_kb_build():
     c.check_consistency(state)
     c.classify_cell(state, "B1")
     assert made == [3, 3]
+
+
+# =============================================================== LogicAgent
+def agent(solver=None, shortcut=True):
+    return LogicAgent(FakeEncoder, solver or BruteForceSolver(), shortcut)
+
+
+def stuck_state():
+    """A1 lật sẵn nhưng không còn clue nào: không ô nào bị ép."""
+    return replace(make_public_state(PUZZLE_A), revealed_clues=())
+
+
+def solved_state(puzzle, order):
+    return states_along(puzzle, order)[-1]
+
+
+ROW_MAJOR = ["A1", "B1", "C1", "A2", "B2", "C2", "A3", "B3", "C3"]
+
+
+# ---------------------------------------------------------------- classify_all
+@pytest.mark.parametrize("puzzle,state", ALL_STATES)
+def test_classify_all_is_row_major_unsolved_only_and_matches_classify_cell(puzzle, state):
+    result = agent().classify_all(state)
+    expected_cells = [c for c in ROW_MAJOR
+                      if not next(ch for ch in state.characters if ch.cell_id == c).revealed]
+    assert list(result) == expected_cells
+    c = checker()
+    for cell, status in result.items():
+        assert c.classify_cell(state, cell)[0] == status
+
+
+def test_order_does_not_depend_on_order_of_state_characters():
+    state = make_public_state(PUZZLE_B)
+    shuffled = replace(state, characters=tuple(reversed(state.characters)))
+    a = agent()
+    assert list(a.classify_all(shuffled)) == list(a.classify_all(state))
+    assert a.next_forced_verdict(shuffled) == ("B1", Status.INNOCENT)
+
+
+def test_classify_all_builds_and_checks_kb_only_once():
+    solver = BruteForceSolver()
+    made = []
+
+    def factory(size):
+        made.append(size)
+        return FakeEncoder(size)
+
+    LogicAgent(factory, solver).classify_all(make_public_state(PUZZLE_B))
+    assert made == [3]
+    assert solver.calls.count(()) == 1               # đúng một lần kiểm tra nhất quán
+    assert solver.calls[0] == ()                     # và nó đi đầu
+
+
+def test_classify_all_checks_consistency_first_and_keeps_trace():
+    solver = BruteForceSolver()
+    a = agent(solver)
+    with pytest.raises(InconsistentKBError):
+        a.classify_all(inconsistent_state())
+    assert solver.call_count == 1
+    assert a.total_sat_calls == 1                    # trace không mất khi có lỗi
+    assert len(a.take_trace()) == 1
+
+
+def test_classify_all_on_solved_state_is_empty():
+    assert agent().classify_all(solved_state(PUZZLE_A, ORDER_A)) == {}
+
+
+# ------------------------------------------------------- next_forced_verdict
+@pytest.mark.parametrize(
+    "puzzle,order", [(PUZZLE_A, ORDER_A), (PUZZLE_B, ORDER_B)], ids=["A", "B"]
+)
+def test_next_forced_follows_documented_order_then_none(puzzle, order):
+    a = agent()
+    states = states_along(puzzle, order)
+    for state, expected in zip(states, order):
+        assert a.next_forced_verdict(state) == expected
+    assert a.next_forced_verdict(states[-1]) is None
+
+
+def test_next_forced_picks_first_row_major_among_several_forced():
+    state = make_public_state(PUZZLE_B)              # B1, C1, B3 đều bị ép
+    assert agent().next_forced_verdict(state) == ("B1", Status.INNOCENT)
+
+
+def test_next_forced_stops_early_instead_of_classifying_everything():
+    state = make_public_state(PUZZLE_A)              # B1 là ô chưa lật đầu tiên và bị ép
+    s_first, s_all = BruteForceSolver(), BruteForceSolver()
+    agent(s_first).next_forced_verdict(state)
+    agent(s_all).classify_all(state)
+    assert s_first.call_count < s_all.call_count
+
+
+def test_next_forced_is_none_when_stuck_and_never_returns_unknown():
+    a = agent()
+    assert a.next_forced_verdict(stuck_state()) is None
+    assert set(a.classify_all(stuck_state()).values()) == {Status.UNKNOWN}
+    for _, state in ALL_STATES:
+        forced = a.next_forced_verdict(state)
+        assert forced is None or forced[1] in (Status.CRIMINAL, Status.INNOCENT)
+
+
+def test_next_forced_raises_on_inconsistent_kb():
+    with pytest.raises(InconsistentKBError):
+        agent().next_forced_verdict(inconsistent_state())
+
+
+def test_hint_matches_contract_signature_and_next_forced():
+    a = agent()
+    for _, state in ALL_STATES:
+        assert a.hint(state) == a.next_forced_verdict(state)
+
+
+# ----------------------------------------------------------------------- trace
+def test_trace_accumulates_all_real_queries_and_take_trace_clears():
+    solver = BruteForceSolver()
+    a = agent(solver)
+    a.classify_all(make_public_state(PUZZLE_B))
+    a.next_forced_verdict(make_public_state(PUZZLE_A))
+    assert a.total_sat_calls == solver.call_count
+    trace = a.take_trace()
+    assert [t.assumptions for t in trace] == [list(c) for c in solver.calls]
+    assert all(t.result in (SATStatus.SAT, SATStatus.UNSAT) for t in trace)
+    assert a.take_trace() == []
+    assert a.total_sat_calls == solver.call_count     # tổng không bị reset
+
+
+def test_trace_includes_hint_minimisation_queries():
+    solver = BruteForceSolver()
+    a = agent(solver)
+    a.hint_with_clues(states_along(PUZZLE_A, ORDER_A)[3])
+    assert len(a.take_trace()) == solver.call_count
+
+
+# ----------------------------------------------------------- hint_with_clues
+def non_final_states():
+    out = []
+    for puzzle, order in ((PUZZLE_A, ORDER_A), (PUZZLE_B, ORDER_B)):
+        out += [(puzzle, s) for s in states_along(puzzle, order)[:-1]]
+    return out
+
+
+@pytest.mark.parametrize("puzzle,state", non_final_states())
+def test_hint_clues_are_a_subset_that_alone_forces_the_verdict(puzzle, state):
+    cell, verdict, ids = agent().hint_with_clues(state)
+    assert (cell, verdict) == agent().next_forced_verdict(state)
+
+    revealed_ids = [c.clue_id for c in state.revealed_clues]
+    assert set(ids) <= set(revealed_ids)
+    assert ids == [i for i in revealed_ids if i in ids]        # giữ thứ tự lật
+
+    only = replace(state, revealed_clues=tuple(
+        c for c in state.revealed_clues if c.clue_id in ids))
+    assert checker().classify_cell(only, cell)[0] == verdict
+
+
+@pytest.mark.parametrize("puzzle,state", non_final_states())
+def test_hint_clue_set_is_minimal_no_clue_can_be_dropped(puzzle, state):
+    cell, verdict, ids = agent().hint_with_clues(state)
+    for dropped in ids:
+        rest = replace(state, revealed_clues=tuple(
+            c for c in state.revealed_clues if c.clue_id in ids and c.clue_id != dropped))
+        assert checker().classify_cell(rest, cell)[0] != verdict
+
+
+def test_hint_with_clues_known_examples():
+    a = agent()
+    assert a.hint_with_clues(make_public_state(PUZZLE_A)) == (
+        "B1", Status.INNOCENT, ["CL_A1"])
+    after_b1 = states_along(PUZZLE_A, ORDER_A)[1]
+    assert a.hint_with_clues(after_b1) == ("C1", Status.CRIMINAL, ["CL_B1"])
+    assert a.hint_with_clues(make_public_state(PUZZLE_B)) == (
+        "B1", Status.INNOCENT, ["CL_A1"])
+
+
+def test_hint_with_clues_none_when_stuck_or_solved_and_raises_when_inconsistent():
+    a = agent()
+    assert a.hint_with_clues(stuck_state()) is None
+    assert a.hint_with_clues(solved_state(PUZZLE_B, ORDER_B)) is None
+    with pytest.raises(InconsistentKBError):
+        a.hint_with_clues(inconsistent_state())
+
+
+def test_hint_with_clues_is_deterministic_and_does_not_change_state():
+    state = states_along(PUZZLE_B, ORDER_B)[2]
+    snapshot = copy.deepcopy(state)
+    assert agent().hint_with_clues(state) == agent().hint_with_clues(state)
+    assert state == snapshot
+
+
+# ------------------------------------------------- no-leakage: quét import bằng ast
+AGENT_DIR = pathlib.Path(__file__).resolve().parents[1] / "src" / "agent"
+
+
+def imported_names(source: str) -> set[str]:
+    """Mọi module/tên được import, kể cả import tương đối và `from src import game`."""
+    names: set[str] = set()
+    for node in ast.walk(ast.parse(source)):
+        if isinstance(node, ast.Import):
+            names.update(a.name for a in node.names)
+        elif isinstance(node, ast.ImportFrom):
+            base = "." * node.level + (node.module or "")
+            names.add(base)
+            sep = "" if base.endswith(".") or not base else "."
+            names.update(f"{base}{sep}{a.name}" for a in node.names)
+    return names
+
+
+def is_game_import(name: str) -> bool:
+    bare = name.lstrip(".")
+    return bare == "game" or bare.startswith(("game.", "src.game"))
+
+
+def uses_full_puzzle(source: str) -> bool:
+    return any(
+        (isinstance(n, ast.Name) and n.id == "FullPuzzle")
+        or (isinstance(n, ast.alias) and n.name.split(".")[-1] == "FullPuzzle")
+        or (isinstance(n, ast.Attribute) and n.attr == "FullPuzzle")
+        for n in ast.walk(ast.parse(source))
+    )
+
+
+@pytest.mark.parametrize("source", [
+    "import src.game",
+    "import src.game.engine as e",
+    "from src.game.engine import GameEngine",
+    "from src import game",
+    "from ..game import engine",
+    "from .. import game",
+])
+def test_import_scanner_detects_game_imports(source):
+    assert any(is_game_import(n) for n in imported_names(source))
+
+
+@pytest.mark.parametrize("source", [
+    "from src.contracts.models import PublicState",
+    "from src.agent.entailment import EntailmentChecker",
+    "import ast",
+])
+def test_import_scanner_has_no_false_positives(source):
+    assert not any(is_game_import(n) for n in imported_names(source))
+
+
+def test_import_scanner_detects_full_puzzle_usage():
+    assert uses_full_puzzle("from tests.fakes import FullPuzzle")
+    assert uses_full_puzzle("x = FullPuzzle")
+    assert not uses_full_puzzle("x = PublicState")
+
+
+def test_no_file_in_src_agent_imports_game_or_full_puzzle():
+    files = sorted(AGENT_DIR.glob("*.py"))
+    assert {f.name for f in files} >= {"deduction.py", "entailment.py", "uniqueness.py"}
+    for path in files:
+        source = path.read_text(encoding="utf-8")
+        bad = [n for n in imported_names(source) if is_game_import(n)]
+        assert not bad, f"{path.name} import module của Game Engine: {bad}"
+        assert not uses_full_puzzle(source), f"{path.name} dùng FullPuzzle"
+
+
+# ----------------------------------------- metamorphic: dữ liệu ẩn không ảnh hưởng
+def opposite(status: Status) -> Status:
+    return Status.INNOCENT if status == Status.CRIMINAL else Status.CRIMINAL
+
+
+def hidden_variants(puzzle, revealed):
+    """Biến thể FullPuzzle chỉ khác ở dữ liệu ẩn của các ô CHƯA lật."""
+    unrevealed = [c for c in ROW_MAJOR if c not in revealed]
+    variants = []
+    for cells in [[c] for c in unrevealed] + [unrevealed]:     # đổi đáp án ẩn
+        sol = dict(puzzle.solution)
+        for c in cells:
+            sol[c] = opposite(sol[c])
+        variants.append(replace(puzzle, solution=sol))
+    clue_of = dict(puzzle.clue_of)                             # đổi clue chưa lật
+    for c in unrevealed:
+        clue_of[c] = Clue(f"X_{c}", "FACT", {"cell": c, "status": "CRIMINAL"})
+    variants.append(replace(puzzle, clue_of=clue_of))
+    return variants
+
+
+def run_agent(state):
+    a = agent()
+    out = (a.classify_all(state), a.hint_with_clues(state))
+    return out, [(t.assumptions, t.result) for t in a.take_trace()]
+
+
+@pytest.mark.parametrize(
+    "puzzle,order", [(PUZZLE_A, ORDER_A), (PUZZLE_B, ORDER_B)], ids=["A", "B"]
+)
+@pytest.mark.parametrize("step", [0, 1, 3])
+def test_hidden_data_of_unrevealed_cells_does_not_change_agent_output(puzzle, order, step):
+    revealed = list(puzzle.initial_revealed) + [c for c, _ in order[:step]]
+    proved = dict(order[:step])
+    base = make_public_state(puzzle, revealed, proved)
+    base_run = run_agent(base)
+    for variant in hidden_variants(puzzle, revealed):
+        assert (variant.solution != puzzle.solution) or (variant.clue_of != puzzle.clue_of)
+        state = make_public_state(variant, revealed, proved)
+        assert state == base                       # PublicState không lộ khác biệt
+        assert run_agent(state) == base_run        # và Agent cho đúng cùng kết quả, cùng trace
