@@ -128,6 +128,56 @@ INITIAL_FORCED_B = {
 }
 
 
+# Puzzle bị kẹt: A1 lật sẵn cho B1 (DIFFERENT), nhưng clue của B1 và mọi ô còn
+#   lại đều là FLAVOR (không mang thông tin logic). Auto Solve giải B1 rồi kẹt,
+#   còn 7 ô chưa giải. Cố ý KHÔNG có nghiệm duy nhất; chỉ dùng cho test STUCK.
+PUZZLE_STUCK = FullPuzzle(
+    puzzle_id="tiny_stuck",
+    size=3,
+    solution=_sol("CIC" "ICI" "CIC"),
+    clue_of={
+        cell: (Clue(f"CL_{cell}", "DIFFERENT", {"cells": ["A1", "B1"]})
+               if cell == "A1"
+               else Clue(f"CL_{cell}", "FLAVOR", {"text": f"chuyện phiếm {cell}"}))
+        for cell in CELLS_3X3
+    },
+    initial_revealed=("A1",),
+)
+
+
+def puzzle_to_json_dict(full: FullPuzzle) -> dict:
+    """FullPuzzle -> dict đúng schema file puzzle JSON (cho loader/engine thật)."""
+    return {
+        "puzzle_id": full.puzzle_id,
+        "size": full.size,
+        "characters": [
+            {
+                "cell_id": cell,
+                "name": f"P{cell}",
+                "profession": "Tester",
+                "status": full.solution[cell].value,
+                "clue_id": full.clue_of[cell].clue_id,
+            }
+            for cell in CELLS_3X3
+        ],
+        "clues": [
+            {"clue_id": c.clue_id, "type": c.type, **c.params}
+            for c in (full.clue_of[cell] for cell in CELLS_3X3)
+        ],
+        "initial_revealed": list(full.initial_revealed),
+    }
+
+
+def write_puzzle(full: FullPuzzle, path) -> str:
+    """Ghi puzzle ra file JSON, trả đường dẫn (str) để GameEngine.load()."""
+    import json
+    from pathlib import Path
+
+    path = Path(path)
+    path.write_text(json.dumps(puzzle_to_json_dict(full)), encoding="utf-8")
+    return str(path)
+
+
 def make_public_state(
     full: FullPuzzle,
     revealed: list[str] | tuple[str, ...] | None = None,
