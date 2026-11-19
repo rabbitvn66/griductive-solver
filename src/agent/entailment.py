@@ -68,17 +68,21 @@ class EntailmentChecker:
         return self._consistency(kb, [])
 
     def classify_cell(
-        self, state: PublicState, cell_id: str
+        self,
+        state: PublicState,
+        cell_id: str,
+        trace: list[SATQueryTrace] | None = None,
     ) -> tuple[Status, list[SATQueryTrace]]:
         """Phân loại một ô. Trả (status, trace các SAT call thật đã thực hiện).
 
         Query đầu tiên trong trace luôn là kiểm tra nhất quán (assumptions=[]).
         Ô đã lật trả status công khai của nó, không hỏi thêm.
+        `trace` là tham số ra tùy chọn (xem classify_unsolved).
         """
         encoder, kb = self._build(state)
         var = encoder.get_variable(cell_id)      # mã ô sai -> SchemaValidationError
 
-        trace: list[SATQueryTrace] = []
+        trace = [] if trace is None else trace
         model = self._consistency(kb, trace)
 
         character = next((c for c in state.characters if c.cell_id == cell_id), None)

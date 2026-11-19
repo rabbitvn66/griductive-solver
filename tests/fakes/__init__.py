@@ -7,12 +7,16 @@ from .puzzles import (
     ORDER_B,
     PUZZLE_A,
     PUZZLE_B,
+    PUZZLE_STUCK,
     FullPuzzle,
     make_public_state,
+    puzzle_to_json_dict,
     states_along,
+    write_puzzle,
 )
 
 __all__ = [
     "BruteForceSolver", "FakeEncoder", "FullPuzzle", "PUZZLE_A", "PUZZLE_B",
-    "ORDER_A", "ORDER_B", "INITIAL_FORCED_B", "make_public_state", "states_along",
+    "PUZZLE_STUCK", "ORDER_A", "ORDER_B", "INITIAL_FORCED_B", "make_public_state",
+    "states_along", "puzzle_to_json_dict", "write_puzzle",
 ]
