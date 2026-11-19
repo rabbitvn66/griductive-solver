@@ -27,6 +27,10 @@ Mức độ: **Chặn** = làm tích hợp hỏng; **Cần chốt** = nhóm ph�
   tính nội bộ, không có trong contract §10) để lấy `num_aux`.
 - Đề xuất: thêm vào `CNFEncoder` một phương thức công khai, ví dụ
   `build_formula(clues: list[Clue]) -> CNFFormula`. Chủ module: TV1 và TV2.
+- **Cập nhật (TV4):** không còn chặn TV4. `PuzzleValidator.build_formula`
+  (`src/agent/uniqueness.py`) tự dựng CNF bằng `encode_clue` trên một encoder và
+  suy `num_vars` từ literal lớn nhất, chỉ dùng API công khai. Nếu TV1 thêm API
+  chính thức thì TV4 chuyển sang dùng và bỏ bản này.
 
 ## Cần chốt
 
@@ -53,6 +57,10 @@ Mức độ: **Chặn** = làm tích hợp hỏng; **Cần chốt** = nhóm ph�
 - `validate_puzzle` (TV2) hiện gọi `agent.check_uniqueness`.
 - Đề xuất: chốt trước khi tích hợp. Tạm thời TV4 giữ ở `src/agent/uniqueness.py`,
   không gọi từ gameplay.
+- **Cập nhật (TV4):** logic nằm ở `PuzzleValidator` (`src/agent/uniqueness.py`);
+  `LogicAgent.check_uniqueness` chỉ ủy quyền sang đó nên `validate_puzzle` của TV2
+  chạy không cần sửa. Nếu nhóm chốt theo §19.3, chỉ cần để TV2 gọi
+  `PuzzleValidator` trực tiếp rồi xóa hàm ủy quyền trong `LogicAgent`.
 
 ### 6. Ai ghi `SATQueryTrace`
 - Solver chỉ trả `SolverStats` trong `SATResult`; không có lớp nào ghi trace.
@@ -104,6 +112,23 @@ Mức độ: **Chặn** = làm tích hợp hỏng; **Cần chốt** = nhóm ph�
   bước trong wave để rỗng. Mode step thì ngược lại. Mỗi query chỉ được ghi một lần.
 - Nếu report cần "query chứng minh riêng từng ô" ở mode wave, phải đổi
   `classify_all` để trả query theo từng ô.
+
+### 19. Blocking clause trong uniqueness chỉ được chặn biến chính
+- Với encoding có biến phụ (contract §10), cùng một phép gán biến chính có thể
+  ứng với nhiều phép gán biến phụ. Nếu kiểm tra "duy nhất" bằng blocking clause
+  trên mọi biến thì puzzle duy nhất bị báo sai là "không duy nhất".
+- `PuzzleValidator.check_uniqueness` chỉ chặn biến chính 1..N² (có test chứng minh
+  bằng encoder giả có biến phụ). Mọi nơi khác đếm nghiệm (TV2 `validator`, TV5
+  `experiments`) phải làm tương tự, ví dụ đếm trên phép chiếu biến chính.
+- Hiện encoder thật của TV1 và TV2 cho `aux=0` trên cả 8 puzzle mẫu, nên lỗi này
+  mới là rủi ro tiềm ẩn, chưa xảy ra.
+
+### 20. `check_sequentially_solvable` nhận factory thay vì tự dựng Engine
+- Agent không được import `src.game` (bất biến 2) và không nên phụ thuộc ngược lên
+  Controller, nên `PuzzleValidator(..., auto_solver_factory)` nhận một callable
+  `factory(full_puzzle) -> object có run()` và không bao giờ tự đọc dữ liệu ẩn.
+- Hàm trả `(ok, kết quả Auto Solve)`; kết quả đó là trace (`.steps`, `.status`).
+  Contract chưa quy định kiểu `trace` này, cần TV2 và TV5 thống nhất khi gọi.
 
 ## Ghi nhận
 
