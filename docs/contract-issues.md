@@ -130,6 +130,18 @@ Mức độ: **Chặn** = làm tích hợp hỏng; **Cần chốt** = nhóm ph�
 - Hàm trả `(ok, kết quả Auto Solve)`; kết quả đó là trace (`.steps`, `.status`).
   Contract chưa quy định kiểu `trace` này, cần TV2 và TV5 thống nhất khi gọi.
 
+### 21. Điểm vào giữa `main.py` và GUI
+- `src/main.py` (TV4) hiện là CLI: `python -m src.main PUZZLE [--mode step|wave]
+  [--trace FILE] [--check]`. Nó là nơi duy nhất ghép Engine, Agent, verifier,
+  encoder và solver (`make_controller`). Chưa mở được GUI vì `src/gui/app.py`
+  (TV3) chưa có điểm vào.
+- Đề xuất cho TV3: `src/gui/app.py` cung cấp một hàm, ví dụ `run(make_controller)`,
+  để `main` gọi khi không có đối số puzzle. Cần thống nhất tên và chữ ký.
+- `main` phụ thuộc `src.sat.dpll.DPLLSolver()` (không đối số). Thiếu DPLL thì thoát
+  mã 5 kèm thông báo, không dùng solver nào khác. TV3 cần giữ chữ ký này hoặc báo lại.
+- README mục "Chạy" chỉ ghi `python -m src.main`; nên bổ sung cú pháp trên khi nhóm
+  chốt (README là file chung nên TV4 không tự sửa).
+
 ## Ghi nhận
 
 ### 8. `Clue.params` có giá trị mặc định
