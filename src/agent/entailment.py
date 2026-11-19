@@ -85,6 +85,71 @@ class EntailmentChecker:
         if character is not None and character.revealed:
             return character.status, trace
 
+        return self._classify_var(kb, var, model, trace), trace
+
+    def classify_unsolved(
+        self,
+        state: PublicState,
+        stop_at_first_forced: bool = False,
+        trace: list[SATQueryTrace] | None = None,
+    ) -> tuple[dict[str, Status], list[SATQueryTrace]]:
+        """Phân loại mọi ô chưa lật theo row-major, build KB và kiểm tra nhất quán
+        đúng một lần cho cả lượt.
+
+        stop_at_first_forced=True: dừng ngay ở ô bị ép đầu tiên (ô đó là mục cuối
+        của dict trả về; các ô UNKNOWN đứng trước nó vẫn nằm trong dict).
+        `trace` là tham số ra tùy chọn: nếu truyền vào, các SAT call được ghi
+        thẳng vào đó, nên không mất khi InconsistentKBError được ném giữa chừng.
+        """
+        trace = [] if trace is None else trace
+        encoder, kb = self._build(state)
+        model = self._consistency(kb, trace)
+
+        pending = sorted(
+            (c for c in state.characters if not c.revealed),
+            key=lambda c: encoder.get_variable(c.cell_id),      # row-major
+        )
+        result: dict[str, Status] = {}
+        for ch in pending:
+            status = self._classify_var(kb, encoder.get_variable(ch.cell_id), model, trace)
+            result[ch.cell_id] = status
+            if stop_at_first_forced and status != Status.UNKNOWN:
+                break
+        return result, trace
+
+    def entails(
+        self,
+        state: PublicState,
+        cell_id: str,
+        verdict: Status,
+        assume_consistent: bool = False,
+        trace: list[SATQueryTrace] | None = None,
+    ) -> tuple[bool, list[SATQueryTrace]]:
+        """KB(state) ⊨ (cell_id = verdict)? Đúng một query: KB ∧ ¬verdict là UNSAT.
+
+        assume_consistent=True bỏ bước kiểm tra nhất quán. Chỉ dùng khi người
+        gọi đã biết KB(state) là tập con của một KB đã được kiểm tra SAT (bỏ
+        clue chỉ làm KB yếu đi, nên không thể biến SAT thành UNSAT). Nếu KB thật
+        ra UNSAT thì mọi verdict đều bị "entail" một cách tầm thường.
+        """
+        if verdict not in (Status.CRIMINAL, Status.INNOCENT):
+            raise ValueError(f"verdict phải là CRIMINAL hoặc INNOCENT, nhận {verdict!r}")
+        trace = [] if trace is None else trace
+        encoder, kb = self._build(state)
+        var = encoder.get_variable(cell_id)
+        if not assume_consistent:
+            self._consistency(kb, trace)
+        literal = var if verdict == Status.CRIMINAL else -var
+        entailed = self._query(kb, [-literal], trace).status == SATStatus.UNSAT
+        return entailed, trace
+
+    def _classify_var(
+        self,
+        kb: CNFFormula,
+        var: int,
+        model: dict[int, bool],
+        trace: list[SATQueryTrace],
+    ) -> Status:
         # Với shortcut: model ban đầu gán C một giá trị, nên giả thiết trùng giá
         # trị đó đã biết là SAT (chính model là bằng chứng) và không cần hỏi lại.
         model_value = model[var] if self.use_model_shortcut else None
@@ -92,12 +157,12 @@ class EntailmentChecker:
         # KB ∧ ¬C là UNSAT => KB ⊨ C => CRIMINAL.
         if model_value is not False:
             if self._query(kb, [-var], trace).status == SATStatus.UNSAT:
-                return Status.CRIMINAL, trace
+                return Status.CRIMINAL
 
         # KB ∧ C là UNSAT => KB ⊨ ¬C => INNOCENT.
         if model_value is not True:
             if self._query(kb, [var], trace).status == SATStatus.UNSAT:
-                return Status.INNOCENT, trace
+                return Status.INNOCENT
 
         # Cả hai giả thiết đều SAT (đã hỏi, hoặc đã biết từ model): chưa suy ra được.
-        return Status.UNKNOWN, trace
+        return Status.UNKNOWN
