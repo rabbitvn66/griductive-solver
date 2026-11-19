@@ -1,0 +1,156 @@
+{
+  "puzzle_id": "demo_3x3",
+  "size": 3,
+  "characters": [
+    {
+      "cell_id": "A1",
+      "name": "Mochi",
+      "profession": "Bác sĩ",
+      "status": "CRIMINAL",
+      "clue_id": "CL01"
+    },
+    {
+      "cell_id": "B1",
+      "name": "Biscuit",
+      "profession": "Thợ làm bánh",
+      "status": "INNOCENT",
+      "clue_id": "CL02"
+    },
+    {
+      "cell_id": "C1",
+      "name": "Pip",
+      "profession": "Giáo viên",
+      "status": "INNOCENT",
+      "clue_id": "CL03"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Marlowe",
+      "profession": "Thủ thư",
+      "status": "INNOCENT",
+      "clue_id": "CL04"
+    },
+    {
+      "cell_id": "B2",
+      "name": "Olive",
+      "profession": "Đầu bếp",
+      "status": "INNOCENT",
+      "clue_id": "CL05"
+    },
+    {
+      "cell_id": "C2",
+      "name": "Bao",
+      "profession": "Thợ đồng hồ",
+      "status": "INNOCENT",
+      "clue_id": "CL06"
+    },
+    {
+      "cell_id": "A3",
+      "name": "Nutmeg",
+      "profession": "Họa sĩ",
+      "status": "CRIMINAL",
+      "clue_id": "CL07"
+    },
+    {
+      "cell_id": "B3",
+      "name": "Clover",
+      "profession": "Làm vườn",
+      "status": "CRIMINAL",
+      "clue_id": "CL08"
+    },
+    {
+      "cell_id": "C3",
+      "name": "Pudding",
+      "profession": "Nhạc công",
+      "status": "INNOCENT",
+      "clue_id": "CL09"
+    }
+  ],
+  "clues": [
+    {
+      "clue_id": "CL01",
+      "type": "FACT",
+      "cell": "B2",
+      "status": "INNOCENT"
+    },
+    {
+      "clue_id": "CL02",
+      "type": "AT_LEAST",
+      "k": 2,
+      "region": {
+        "type": "COLUMN",
+        "index": "A"
+      }
+    },
+    {
+      "clue_id": "CL03",
+      "type": "FACT",
+      "cell": "C2",
+      "status": "INNOCENT"
+    },
+    {
+      "clue_id": "CL04",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "ROW",
+        "index": 1
+      },
+      "operator": "GT",
+      "right_region": {
+        "type": "COLUMN",
+        "index": "C"
+      }
+    },
+    {
+      "clue_id": "CL05",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "COLUMN",
+        "index": "B"
+      },
+      "operator": "LT",
+      "right_region": {
+        "type": "ROW",
+        "index": 3
+      }
+    },
+    {
+      "clue_id": "CL06",
+      "type": "EXACTLY",
+      "k": 0,
+      "region": {
+        "type": "COLUMN",
+        "index": "C"
+      }
+    },
+    {
+      "clue_id": "CL07",
+      "type": "PARITY",
+      "parity": "ODD",
+      "region": {
+        "type": "COLUMN",
+        "index": "B"
+      }
+    },
+    {
+      "clue_id": "CL08",
+      "type": "SAME",
+      "cells": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "clue_id": "CL09",
+      "type": "DIFFERENT",
+      "cells": [
+        "B3",
+        "C1"
+      ]
+    }
+  ],
+  "initial_revealed": [
+    "B2",
+    "C2"
+  ]
+}
