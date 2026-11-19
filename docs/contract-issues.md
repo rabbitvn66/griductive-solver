@@ -81,6 +81,30 @@ Mức độ: **Chặn** = làm tích hợp hỏng; **Cần chốt** = nhóm ph�
   status công khai trong `PublicState` nên không cần hỏi lại.
 - Đề xuất: ghi rõ điều này vào contract.
 
+### 16. Chưa có kiểu cho kết quả Auto Solve
+- §16 liệt kê SOLVED / STUCK / INCONSISTENT / ERROR nhưng `src/contracts/` không
+  có enum hay kiểu kết quả tương ứng; GUI (TV3) và experiments (TV5) cần dùng.
+- Tạm thời (không sửa `src/contracts/`): định nghĩa `AutoSolveStatus`,
+  `AutoSolveResult`, `AutoSolveMetrics` trong `src/controller/controller.py`.
+- Đề xuất: chuyển `AutoSolveStatus` vào `src/contracts/enums.py` khi nhóm chốt.
+
+### 17. Định nghĩa metrics cho experiments (TV5)
+- §14 yêu cầu ghi rõ đang báo cáo đại lượng nào. `AutoSolveController` tách:
+  `metrics.agent` (SAT call suy luận của Agent) và `metrics.verifier` (SAT call
+  kiểm chứng bên trong Engine). Không cộng gộp để khỏi trộn định nghĩa.
+- `ExperimentResult.sat_calls` cần chọn một: chỉ agent, hay agent + verifier.
+  Số `waves` chỉ có nghĩa ở mode "wave"; mode "step" thì waves = steps.
+- Verifier nằm ở `src/agent/verifier.py` (`EntailmentVerdictVerifier`), cùng
+  interface `check(state, cell_id, verdict)` với `SATVerdictVerifier` của TV1 và
+  gắn vào `GameEngine` qua `set_verifier`. Engine không phải sửa.
+
+### 18. Vị trí SAT query trong trace ở mode "wave"
+- Mode wave dùng chung một lần phân loại cho cả wave nên không gán được query cho
+  từng verdict. Query nằm ở `WaveRecord.queries`; `DeductionStep.queries` của các
+  bước trong wave để rỗng. Mode step thì ngược lại. Mỗi query chỉ được ghi một lần.
+- Nếu report cần "query chứng minh riêng từng ô" ở mode wave, phải đổi
+  `classify_all` để trả query theo từng ô.
+
 ## Ghi nhận
 
 ### 8. `Clue.params` có giá trị mặc định
