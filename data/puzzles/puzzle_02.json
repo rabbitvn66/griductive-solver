@@ -1,0 +1,164 @@
+{
+  "puzzle_id": "puzzle_02",
+  "size": 3,
+  "characters": [
+    {
+      "cell_id": "A1",
+      "name": "Ada",
+      "profession": "Leader",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A1"
+    },
+    {
+      "cell_id": "B1",
+      "name": "Bea",
+      "profession": "Manager",
+      "status": "INNOCENT",
+      "clue_id": "CL_B1"
+    },
+    {
+      "cell_id": "C1",
+      "name": "Cara",
+      "profession": "Host",
+      "status": "INNOCENT",
+      "clue_id": "CL_C1"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Evan",
+      "profession": "Clerk",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A2"
+    },
+    {
+      "cell_id": "B2",
+      "name": "Finn",
+      "profession": "Tuner",
+      "status": "INNOCENT",
+      "clue_id": "CL_B2"
+    },
+    {
+      "cell_id": "C2",
+      "name": "Gwen",
+      "profession": "Tuner",
+      "status": "INNOCENT",
+      "clue_id": "CL_C2"
+    },
+    {
+      "cell_id": "A3",
+      "name": "Ian",
+      "profession": "Artist",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A3"
+    },
+    {
+      "cell_id": "B3",
+      "name": "James",
+      "profession": "Manager",
+      "status": "INNOCENT",
+      "clue_id": "CL_B3"
+    },
+    {
+      "cell_id": "C3",
+      "name": "Kate",
+      "profession": "Leader",
+      "status": "INNOCENT",
+      "clue_id": "CL_C3"
+    }
+  ],
+  "clues": [
+    {
+      "type": "AT_MOST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "B1",
+          "C1",
+          "B2",
+          "B3",
+          "C3"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_A1"
+    },
+    {
+      "clue_id": "CL_B1",
+      "type": "FLAVOR",
+      "text": "The drum brushes are drying. Our opening set may be unusually patient."
+    },
+    {
+      "type": "PARITY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "B1",
+          "B2",
+          "C2",
+          "B3",
+          "C3"
+        ]
+      },
+      "parity": "EVEN",
+      "clue_id": "CL_C1"
+    },
+    {
+      "clue_id": "CL_A2",
+      "type": "FLAVOR",
+      "text": "Your ticket includes the music, not a portrait with wet percussion."
+    },
+    {
+      "clue_id": "CL_B2",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "COLUMN",
+        "index": "B"
+      },
+      "operator": "LT",
+      "right_region": {
+        "type": "COLUMN",
+        "index": "A"
+      }
+    },
+    {
+      "clue_id": "CL_C2",
+      "type": "FLAVOR",
+      "text": "I tune pianos. Paintbrush auditions are outside my usual remit."
+    },
+    {
+      "clue_id": "CL_A3",
+      "type": "EXACTLY",
+      "k": 1,
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "B1",
+          "A2",
+          "B2"
+        ]
+      }
+    },
+    {
+      "clue_id": "CL_B3",
+      "type": "FLAVOR",
+      "text": "The drummer's schedule now says 'wait for the blue to dry.'"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "k": 3,
+      "clue_id": "CL_C3"
+    }
+  ],
+  "initial_revealed": [
+    "C1",
+    "A1"
+  ]
+}
