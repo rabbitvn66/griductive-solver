@@ -7,7 +7,7 @@ DEFAULTS: dict[str, bool | int] = {
     "sound": True,             # hiệu ứng âm thanh
     "volume": 70,              # 0..100
     "reduce_motion": False,    # tắt animation, như prefers-reduced-motion
-    "auto_speed": 1,           # chỉ số trong action_bar.SPEEDS: 0 = 0.5×, 1 = 1×, 2 = 2×
+    "auto_speed": 1,           # chỉ số trong action_bar.SPEEDS: 0 = 0.5×, 1 = 1×, 2 = 2×, 3 = 4×
     "auto_open_notes": True,   # Auto Solve tự mở Sổ suy luận
 }
 _store: QSettings | None = None

@@ -23,3 +23,14 @@ def play(name: str) -> None:
     fx = _fx.get(name) or _fx.setdefault(name, _make(name))  # giữ tham chiếu, không thì Qt thu dọn trước khi phát xong
     fx.setVolume(settings.get("volume") / 100)
     fx.play()
+
+
+def warm_up() -> None:
+    """Dựng thiết bị âm thanh lúc khởi động bằng một tiếng im lặng. Không làm vậy thì lần phát thật đầu tiên
+    (bấm thẻ/lật bài) làm vòng sự kiện đứng hình khoảng 1 giây (đo trên backend thật)."""
+    if not settings.get("sound"):
+        return
+    for name in NAMES:
+        _fx.setdefault(name, _make(name))
+    _fx["select"].setVolume(0)
+    _fx["select"].play()
