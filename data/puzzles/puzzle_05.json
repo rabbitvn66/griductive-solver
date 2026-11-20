@@ -1,0 +1,253 @@
+{
+  "puzzle_id": "puzzle_05",
+  "size": 4,
+  "characters": [
+    {
+      "cell_id": "A1",
+      "name": "Anya",
+      "profession": "Brewer",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A1"
+    },
+    {
+      "cell_id": "B1",
+      "name": "Bea",
+      "profession": "Fitter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_B1"
+    },
+    {
+      "cell_id": "C1",
+      "name": "Cole",
+      "profession": "Brewer",
+      "status": "CRIMINAL",
+      "clue_id": "CL_C1"
+    },
+    {
+      "cell_id": "D1",
+      "name": "Dean",
+      "profession": "Artist",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D1"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Emma",
+      "profession": "Host",
+      "status": "INNOCENT",
+      "clue_id": "CL_A2"
+    },
+    {
+      "cell_id": "B2",
+      "name": "Franz",
+      "profession": "Judge",
+      "status": "CRIMINAL",
+      "clue_id": "CL_B2"
+    },
+    {
+      "cell_id": "C2",
+      "name": "Grant",
+      "profession": "Fitter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_C2"
+    },
+    {
+      "cell_id": "D2",
+      "name": "Hazel",
+      "profession": "Fitter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D2"
+    },
+    {
+      "cell_id": "A3",
+      "name": "Ike",
+      "profession": "Judge",
+      "status": "INNOCENT",
+      "clue_id": "CL_A3"
+    },
+    {
+      "cell_id": "B3",
+      "name": "Jade",
+      "profession": "Taster",
+      "status": "INNOCENT",
+      "clue_id": "CL_B3"
+    },
+    {
+      "cell_id": "C3",
+      "name": "Karl",
+      "profession": "Brewer",
+      "status": "CRIMINAL",
+      "clue_id": "CL_C3"
+    },
+    {
+      "cell_id": "D3",
+      "name": "Lucy",
+      "profession": "Artist",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D3"
+    },
+    {
+      "cell_id": "A4",
+      "name": "Milo",
+      "profession": "Taster",
+      "status": "INNOCENT",
+      "clue_id": "CL_A4"
+    },
+    {
+      "cell_id": "B4",
+      "name": "Nina",
+      "profession": "Taster",
+      "status": "INNOCENT",
+      "clue_id": "CL_B4"
+    },
+    {
+      "cell_id": "C4",
+      "name": "Otis",
+      "profession": "Fitter",
+      "status": "INNOCENT",
+      "clue_id": "CL_C4"
+    },
+    {
+      "cell_id": "D4",
+      "name": "Paul",
+      "profession": "Host",
+      "status": "INNOCENT",
+      "clue_id": "CL_D4"
+    }
+  ],
+  "clues": [
+    {
+      "clue_id": "CL_A1",
+      "type": "FLAVOR",
+      "text": "The teapot has reserved a table. I admire its commitment to tea."
+    },
+    {
+      "clue_id": "CL_B1",
+      "type": "FLAVOR",
+      "text": "I repaired its lid. It now looks ready to order."
+    },
+    {
+      "clue_id": "CL_C1",
+      "type": "FLAVOR",
+      "text": "Our new guest insists on being warmed before sitting down."
+    },
+    {
+      "clue_id": "CL_D1",
+      "type": "FLAVOR",
+      "text": "The menu portrait makes the teapot look rather distinguished."
+    },
+    {
+      "clue_id": "CL_A2",
+      "type": "FLAVOR",
+      "text": "A table for a teapot? Certainly. Will it be bringing cups?"
+    },
+    {
+      "type": "AT_MOST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A3",
+          "B3",
+          "A4",
+          "C4",
+          "D4"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_B2"
+    },
+    {
+      "clue_id": "CL_C2",
+      "type": "SAME",
+      "cells": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "clue_id": "CL_D2",
+      "type": "SAME",
+      "cells": [
+        "C1",
+        "D3"
+      ]
+    },
+    {
+      "clue_id": "CL_A3",
+      "type": "EXACTLY",
+      "k": 4,
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "C3"
+      }
+    },
+    {
+      "clue_id": "CL_B3",
+      "type": "DIFFERENT",
+      "cells": [
+        "B1",
+        "A2"
+      ]
+    },
+    {
+      "clue_id": "CL_C3",
+      "type": "FLAVOR",
+      "text": "I served tea to a teapot. Professionally, this raises questions."
+    },
+    {
+      "clue_id": "CL_D3",
+      "type": "AT_LEAST",
+      "k": 3,
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "B1",
+          "C2",
+          "A4"
+        ]
+      }
+    },
+    {
+      "clue_id": "CL_A4",
+      "type": "FLAVOR",
+      "text": "I suggested a floral blend. The pot prefers whatever is already inside."
+    },
+    {
+      "clue_id": "CL_B4",
+      "type": "FLAVOR",
+      "text": "Its tasting notes are brief: 'please refill.'"
+    },
+    {
+      "clue_id": "CL_C4",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "ROW",
+        "index": 1
+      },
+      "operator": "GT",
+      "right_region": {
+        "type": "ROW",
+        "index": 2
+      }
+    },
+    {
+      "type": "PARITY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A2",
+          "A3",
+          "B3",
+          "B4",
+          "D4"
+        ]
+      },
+      "parity": "EVEN",
+      "clue_id": "CL_D4"
+    }
+  ],
+  "initial_revealed": [
+    "B2"
+  ]
+}
