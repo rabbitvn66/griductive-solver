@@ -381,11 +381,17 @@ class Board(QWidget):
         p.drawRoundedRect(band, 10 * s, 10 * s)
         p.setPen(QColor(fg))
         p.setFont(T.font("label", s * 13 / 14, 11))
-        p.drawText(band.adjusted(10 * s, 3 * s, -10 * s, 0), Qt.AlignmentFlag.AlignTop, text)
-        p.setFont(T.font("caption", s, 10))
-        sub_r = band.adjusted(10 * s, 0, -10 * s, -3 * s)
-        p.drawText(sub_r, Qt.AlignmentFlag.AlignBottom | Qt.AlignmentFlag.AlignLeft,
-                   QFontMetrics(p.font()).elidedText(sub, Qt.TextElideMode.ElideRight, int(sub_r.width())))
+        if band.height() < 34:  # bàn 5x5 trong cửa sổ nhỏ: hai dòng không vừa dải, gộp "nhãn · loại clue" thành một dòng
+            line_r = band.adjusted(8 * s, 0, -8 * s, 0)
+            p.drawText(line_r, Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft,
+                       QFontMetrics(p.font()).elidedText(f"{text} · {sub}" if c.revealed else text,
+                                                         Qt.TextElideMode.ElideRight, int(line_r.width())))
+        else:
+            p.drawText(band.adjusted(10 * s, 3 * s, -10 * s, 0), Qt.AlignmentFlag.AlignTop, text)
+            p.setFont(T.font("caption", s, 10))
+            sub_r = band.adjusted(10 * s, 0, -10 * s, -3 * s)
+            p.drawText(sub_r, Qt.AlignmentFlag.AlignBottom | Qt.AlignmentFlag.AlignLeft,
+                       QFontMetrics(p.font()).elidedText(sub, Qt.TextElideMode.ElideRight, int(sub_r.width())))
         if marks:
             self._paint_ring(p, r, rr, s, *marks[:3])
         if c.dim > 0:  # game gốc: thẻ mờ còn grayscale(.35); QPainter không có bộ lọc xám nên phủ xám trung tính lên mặt thẻ để giảm bão hòa

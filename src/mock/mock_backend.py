@@ -5,7 +5,7 @@ cách liệt kê mọi gán 2^(N*N) thỏa các clue đã lật (đủ nhanh cho
 khai/ẩn giống Engine thật: ô chưa lật là UNKNOWN và chưa có clue.
 
 Số liệu SolverStats là số GIẢ suy từ số mô hình còn lại, chỉ để hiển thị.
-shortcut: không dùng cho 5x5 trở lên (2^25 mô hình), thay bằng adapter Controller thật.
+shortcut: không dùng cho 5x5 trở lên (2^25 mô hình), dùng GameBackendAdapter (src/gui/adapter.py).
 """
 import json
 from collections.abc import Callable
@@ -45,7 +45,7 @@ def _parse(path: Path) -> _Puzzle:
     try:
         n = raw["size"]
         if not isinstance(n, int) or not 2 <= n <= 4:
-            raise SchemaValidationError(f"size phải từ 2 đến 4 (backend mô phỏng), nhận {n!r}")
+            raise SchemaValidationError(f"Backend mô phỏng chỉ mở bàn 2x2 đến 4x4 (nhận {n!r}). Bàn 5x5: chạy `python -m src.main` để dùng backend thật")
         ids = [f"{'ABCD'[c]}{r + 1}" for r in range(n) for c in range(n)]
         chars = raw["characters"]
         if sorted(c["cell_id"] for c in chars) != sorted(ids):

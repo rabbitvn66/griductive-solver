@@ -116,9 +116,11 @@ def test_missing_puzzle_file_is_a_setup_error(tmp_path):
     assert code == EXIT_SETUP_ERROR and "Lỗi puzzle" in text and "SchemaValidationError" in text
 
 
-def test_no_puzzle_argument_is_a_setup_error():
-    code, text = cli([])
-    assert code == EXIT_SETUP_ERROR and "GUI" in text
+def test_no_puzzle_argument_opens_the_gui(monkeypatch):
+    seen = {}
+    monkeypatch.setattr(main_module, "launch_gui", lambda solver, encoder: seen.update(solver=solver, encoder=encoder) or 0)
+    code, _ = cli([])
+    assert code == 0 and seen == {"solver": BruteForceSolver, "encoder": FakeEncoder}
 
 
 def test_invalid_mode_is_rejected_by_argparse():
