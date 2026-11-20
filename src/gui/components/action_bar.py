@@ -12,7 +12,7 @@ PILL = {  # trạng thái Auto Solve -> (nền, chữ)
     AutoStatus.IDLE: (T.CREAM, T.INK), AutoStatus.RUNNING: (T.AMBER, T.INK), AutoStatus.SOLVED: (T.TEAL, T.CREAM),
     AutoStatus.STUCK: (T.PLUM, T.CREAM), AutoStatus.INCONSISTENT: (T.BERRY, "#FFFFFF"), AutoStatus.ERROR: (T.BERRY, "#FFFFFF"),
 }
-SPEEDS = [("0.5×", 1600), ("1×", 800), ("2×", 400)]  # nhãn, ms giữa hai bước
+SPEEDS = [("0.5×", 1600), ("1×", 800), ("2×", 400), ("4×", 200)]  # nhãn, ms giữa hai bước
 
 
 class ActionBar(QWidget):

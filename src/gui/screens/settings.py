@@ -42,7 +42,7 @@ class SettingsDialog(Modal):
         self.volume.sliderReleased.connect(lambda: sound.play("select"))  # nghe thử mức âm lượng vừa chọn
         self._row("Âm lượng", "", self.volume)
         self.speed = SegmentedTabs([(name, str(i)) for i, (name, _) in enumerate(SPEEDS)])
-        self.speed.setFixedWidth(210)
+        self.speed.setFixedWidth(280)
         self.speed.set_current(str(settings.get("auto_speed")), animate=False)
         self.speed.changed.connect(self._set_speed)
         self._section("Ván chơi")

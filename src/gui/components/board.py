@@ -171,13 +171,13 @@ class Board(QWidget):
 
     def _animate(self, i: int, attr: str, end: float, keys=None, ms: int = 160) -> None:
         card = self.cards[i]
-        old = card.anims.get(attr)
-        if old:
-            old.stop()
+        motion.stop(card.anims.pop(attr, None))
         if self._reduce_motion:  # design: prefers-reduced-motion tắt mọi animation và transition
             setattr(card, attr, end)
             self.update()
             return
+        if not keys and float(getattr(card, attr)) == end:
+            return  # đã ở đích: không tạo animation (trước đây mọi thẻ chạy 3 animation mỗi lần chọn, vẽ lại cả bàn)
         a = QVariantAnimation(self)
         a.setDuration(ms)
         a.setStartValue(float(getattr(card, attr)))
@@ -187,7 +187,7 @@ class Board(QWidget):
                 a.setKeyValueAt(k, float(v))
         a.valueChanged.connect(lambda v, c=card, at=attr: (setattr(c, at, v), self.update()))
         card.anims[attr] = a
-        a.start()
+        a.start(QVariantAnimation.DeletionPolicy.DeleteWhenStopped)  # không để animation cũ chất đống dưới bàn
 
     # -- hình học --
     def _scale(self) -> tuple[float, float, float]:

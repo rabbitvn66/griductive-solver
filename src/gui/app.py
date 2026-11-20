@@ -9,7 +9,7 @@ from PySide6.QtGui import QColor, QKeySequence, QPalette, QShortcut
 from PySide6.QtWidgets import QApplication, QMainWindow, QStackedWidget, QWidget
 
 from ..contracts.errors import ProjectError
-from . import motion, settings
+from . import motion, settings, sound
 from . import theme as T
 from .backend import GameBackend
 from .components import show_error, show_quit
@@ -110,4 +110,5 @@ def run(backend: GameBackend | None = None) -> int:
         backend = MockBackend()
     win = MainWindow(backend)
     win.showFullScreen() if settings.get("fullscreen") else win.show()
+    sound.warm_up()
     return app.exec()
