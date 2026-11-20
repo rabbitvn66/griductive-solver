@@ -30,7 +30,9 @@ class NotesDrawer(QFrame):
         self.setStyleSheet("QFrame#panel { border-radius:22px; }")  # design: 22 (Panel mặc định 20 sẽ lộ nền ở góc đầu tím)
         self.setFixedWidth(380)
         self.tab = "queries"
-        self.check: tuple[str, Check] | None = None
+        self.check: tuple[str, Check] | None = None  # lần kiểm tra gần nhất
+        self.history: list[tuple[str, Check]] = []  # mọi lần kiểm tra từ lúc mở/Restart puzzle (đề 4.4: trace có SAT queries)
+        self._open: set[int] = set()  # chỉ số mục cũ người dùng đã mở ra; mục mới nhất luôn mở
         self.trace: list[TraceStep] = []
         self.kb = None
         self.stuck_note = ""
@@ -74,6 +76,10 @@ class NotesDrawer(QFrame):
     # -- dữ liệu --
     def set_check(self, title: str, check: Check | None) -> None:
         self.check = (title, check) if check else None
+        if check is None:
+            self.history, self._open = [], set()
+        else:
+            self.history.append((title, check))
         self.render()
 
     def set_trace(self, trace: list[TraceStep], stuck_note: str = "") -> None:
@@ -125,13 +131,36 @@ class NotesDrawer(QFrame):
         return f, v
 
     def _queries(self) -> None:
-        if not self.check:
+        if not self.history:
             self._heading("Chưa có truy vấn nào", "Hãy thử một kết luận, Hint hoặc Auto Solve.")
             _, v = self._card()
-            v.addWidget(label("Mỗi lần kiểm tra, kết quả SAT/UNSAT và thống kê của DPLL hiện ở đây.", "body", T.INK_SOFT, wrap=True))
+            v.addWidget(label("Mỗi lần kiểm tra, kết quả SAT/UNSAT và thống kê của DPLL hiện ở đây, và được giữ lại theo thứ tự.", "body", T.INK_SOFT, wrap=True))
             return
-        title, chk = self.check
-        self._heading(title, chk.context)
+        n = len(self.history)
+        self._heading(f"Lịch sử truy vấn SAT ({n} lần kiểm tra)", "Mới nhất ở trên; bấm một mục cũ để mở hoặc thu lại.")
+        for i in reversed(range(n)):
+            title, chk = self.history[i]
+            if i == n - 1 or i in self._open:
+                self._check_cards(title, chk, i, collapsible=i != n - 1)
+            else:
+                head = button(f"{title} · {len(chk.rows)} truy vấn", "ghost")
+                head.setFixedHeight(40)
+                head.clicked.connect(lambda _=False, i=i: self._toggle_entry(i))
+                self.body.addWidget(head)
+        self._rules()
+
+    def _toggle_entry(self, i: int) -> None:
+        self._open ^= {i}
+        self.render()
+
+    def _check_cards(self, title: str, chk: Check, i: int, collapsible: bool) -> None:
+        if collapsible:
+            head = button(title, "sand")
+            head.setFixedHeight(40)
+            head.clicked.connect(lambda _=False: self._toggle_entry(i))
+            self.body.addWidget(head)
+        else:
+            self._heading(title, chk.context)
         for r in chk.rows:
             _, v = self._card()
             top = QHBoxLayout()
@@ -141,7 +170,6 @@ class NotesDrawer(QFrame):
             v.addWidget(label(stats_text(r.stats), "caption", T.INK_SOFT, wrap=True))
         f, v = self._card(T.PLUM)
         v.addWidget(label(conclusion_for(chk), "body", T.CREAM, wrap=True))
-        self._rules()
 
     def _toggle_rules(self) -> None:
         self._rules_open = not self._rules_open
@@ -175,6 +203,12 @@ class NotesDrawer(QFrame):
             v.addWidget(label("Manh mối đang dùng: " + ", ".join(s.active_clue_ids), "caption", T.INK_SOFT, wrap=True))
             if s.new_clue_id:
                 v.addWidget(label(f"Lật lá bài, manh mối mới {s.new_clue_id}", "caption", T.TEAL))
+            i = next((k for k in reversed(range(len(self.history))) if self.history[k][0].startswith(f"Bước #{s.step} ·")), None)
+            if i is not None:  # đề 4.4: trace gắn với SAT queries của bước đó
+                go = button("Xem truy vấn SAT của bước này", "ghost")
+                go.setFixedHeight(36)
+                go.clicked.connect(lambda _=False, i=i: (self._open.add(i), self.show_tab("queries")))
+                v.addWidget(go)
         if self.stuck_note:
             _, v = self._card(T.PLUM)
             v.addWidget(label(self.stuck_note, "body", T.CREAM, wrap=True))
