@@ -17,7 +17,8 @@ from src.gui.clue_text import clue_focus, clue_text, region_cells  # noqa: E402
 from src.gui.explain import conclusion_for  # noqa: E402
 from src.mock.mock_backend import DEFAULT_DIR, MockBackend  # noqa: E402
 
-P = {n: str(DEFAULT_DIR / f"{n}.json") for n in ("demo_3x3", "demo_4x4", "demo_stuck_3x3")}
+FIXTURES = Path(__file__).resolve().parent / "fixtures"  # puzzle demo cho MockBackend; data/puzzles chỉ giữ bộ puzzle thật của TV2
+P = {n: str(FIXTURES / f"{n}.json") for n in ("demo_3x3", "demo_4x4", "demo_stuck_3x3")}
 ROW1 = {"type": "ROW", "index": 1}
 
 
@@ -206,7 +207,7 @@ def test_open_puzzle_dialog_lists_files_with_checks_and_disables_bad(window, tmp
     (tmp_path / "broken.json").write_text("{", encoding="utf-8")
     be = MockBackend(tmp_path)
     for name in ("demo_3x3", "demo_4x4"):
-        (tmp_path / f"{name}.json").write_text((DEFAULT_DIR / f"{name}.json").read_text(encoding="utf-8"), encoding="utf-8")
+        (tmp_path / f"{name}.json").write_text((FIXTURES / f"{name}.json").read_text(encoding="utf-8"), encoding="utf-8")
     d = OpenPuzzleDialog(window, be)
     assert [Path(i.path).name for i in d.infos] == ["broken.json", "demo_3x3.json", "demo_4x4.json"]
     assert d.index == 1 and d.open_btn.isEnabled()           # chọn sẵn file hợp lệ đầu tiên

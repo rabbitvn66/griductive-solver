@@ -5,6 +5,7 @@ solver với nhau. Agent không import Engine (bất biến 2); main thì đư�
 chỉ nối dây.
 
 Dùng (từ thư mục gốc của repo):
+    python -m src.main                                  (không đối số: mở GUI)
     python -m src.main data/puzzles/puzzle_01.json
     python -m src.main data/puzzles/puzzle_01.json --mode wave --trace out/trace.json
     python -m src.main data/puzzles/puzzle_01.json --check
@@ -13,7 +14,8 @@ Mã thoát:
     0 SOLVED   1 STUCK   3 INCONSISTENT   4 ERROR   5 lỗi cài đặt/đầu vào
     (2 dành cho argparse khi sai cú pháp dòng lệnh.)
 
-Chưa làm: mở GUI. src/gui/app.py (TV3) chưa có điểm vào; xem docs/contract-issues.md.
+Không đối số thì mở GUI: main tạo Engine, Agent, verifier rồi đưa vào GameBackendAdapter
+(src/gui/adapter.py, TV3); GUI không import Engine/Agent. Xem docs/contract-issues.md mục 21.
 """
 import argparse
 import importlib
@@ -54,21 +56,42 @@ def load_default_solver() -> Any:
         ) from exc
 
 
+def make_session(
+    solver_factory: Callable[[], Any],
+    encoder_factory: Callable[[int], Any] = CNFEncoder,
+) -> tuple[GameEngine, LogicAgent, EntailmentVerdictVerifier]:
+    """Engine (chưa load puzzle) + Agent + verifier. Agent và verifier có solver riêng để
+    số liệu SAT của hai bên không lẫn nhau (verifier được tạo trước)."""
+    verifier = EntailmentVerdictVerifier(encoder_factory, solver_factory())
+    engine = GameEngine(verifier)
+    agent = LogicAgent(encoder_factory, solver_factory())
+    return engine, agent, verifier
+
+
 def make_controller(
     puzzle_path: str,
     mode: str,
     solver_factory: Callable[[], Any],
     encoder_factory: Callable[[int], Any] = CNFEncoder,
 ) -> AutoSolveController:
-    """Engine mới ở trạng thái ban đầu + verifier + Agent + Controller.
-
-    Agent và verifier có solver riêng để số liệu SAT của hai bên không lẫn nhau.
-    """
-    verifier = EntailmentVerdictVerifier(encoder_factory, solver_factory())
-    engine = GameEngine(verifier)
+    """Engine mới ở trạng thái ban đầu + verifier + Agent + Controller."""
+    engine, agent, verifier = make_session(solver_factory, encoder_factory)
     engine.load(puzzle_path)
-    agent = LogicAgent(encoder_factory, solver_factory())
     return AutoSolveController(engine, agent, mode=mode, verifier=verifier)
+
+
+def launch_gui(solver_factory: Callable[[], Any], encoder_factory: Callable[[int], Any] = CNFEncoder) -> int:
+    """Mở GUI trên backend thật. Import muộn để CLI không cần PySide6."""
+    try:
+        from src.gui.adapter import GameBackendAdapter
+        from src.gui.app import run as run_gui
+    except ImportError as exc:
+        raise SetupError(
+            f"Không mở được GUI (cần PySide6: pip install -r requirements.txt). Chi tiết: {exc}"
+        ) from exc
+    engine, agent, verifier = make_session(solver_factory, encoder_factory)
+    validator = PuzzleValidator(encoder_factory, solver_factory())
+    return run_gui(GameBackendAdapter(engine, agent, verifier, encoder_factory, load_puzzle, validator))
 
 
 def format_summary(result: AutoSolveResult) -> str:
@@ -101,7 +124,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m src.main", description="Griductive Solver: giải puzzle bằng suy luận, không đoán."
     )
-    parser.add_argument("puzzle", nargs="?", help="đường dẫn file puzzle JSON")
+    parser.add_argument("puzzle", nargs="?", help="đường dẫn file puzzle JSON (bỏ trống: mở GUI)")
     parser.add_argument("--mode", choices=("step", "wave"), default="step",
                         help="step: mỗi vòng một verdict; wave: mọi verdict bị ép trên cùng KB")
     parser.add_argument("--trace", metavar="FILE", help="ghi deduction trace và metrics ra file JSON")
@@ -120,14 +143,11 @@ def run(
     out = out or sys.stdout
     args = build_parser().parse_args(argv)
     try:
-        if not args.puzzle:
-            raise SetupError(
-                "Cần đường dẫn puzzle. Giao diện GUI chưa được gắn vào main "
-                "(src/gui/app.py của TV3 chưa có điểm vào)."
-            )
         if solver_factory is None:
             load_default_solver()                    # fail sớm, trước khi tạo gì khác
             solver_factory = load_default_solver
+        if not args.puzzle:
+            return launch_gui(solver_factory, encoder_factory)
 
         if args.check:
             puzzle = load_puzzle(args.puzzle)
