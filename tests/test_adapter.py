@@ -133,3 +133,29 @@ def test_5x5_fixture_is_unique_solvable_and_fits_the_gui():
     bounds = board.rect()
     assert all(bounds.contains(board._card_rect(i).toRect()) for i in range(25))  # 5x5 vừa cửa sổ tối thiểu
     w.close()
+
+
+def test_notes_keep_every_query_check_and_trace_links_to_them(monkeypatch):
+    from PySide6.QtWidgets import QPushButton
+    from src.gui.app import MainWindow, create_app
+    import src.gui.screens.game as G
+
+    monkeypatch.setattr(G, "show_result", lambda *a, **k: "close")
+    create_app()
+    w = MainWindow(make_adapter())
+    w.resize(1280, 780)
+    w.show()
+    w.open_puzzle(str(DATA / "puzzle_04.json"))
+    g = w.game
+    for _ in range(3):
+        g._auto_tick()
+    assert [t.split(" · ")[0] for t, _ in g.notes.history] == ["Bước #1", "Bước #2", "Bước #3"]  # không bị ghi đè
+    g.notes.setVisible(True)
+    g.notes.show_tab("trace")
+    links = [b for b in g.notes.findChildren(QPushButton) if b.text().startswith("Xem truy vấn")]
+    assert len(links) == 3
+    links[0].click()  # bước 1: mở lại các truy vấn của nó
+    assert g.notes.tab == "queries" and 0 in g.notes._open
+    g._fresh(g.backend.restart())
+    assert g.notes.history == [] and g.notes.check is None
+    w.close()
