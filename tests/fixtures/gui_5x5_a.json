@@ -1,0 +1,453 @@
+{
+  "puzzle_id": "gui_5x5_a",
+  "size": 5,
+  "characters": [
+    {
+      "cell_id": "A1",
+      "name": "Ada",
+      "profession": "Restorer",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A1"
+    },
+    {
+      "cell_id": "B1",
+      "name": "Bea",
+      "profession": "Thợ may",
+      "status": "INNOCENT",
+      "clue_id": "CL_B1"
+    },
+    {
+      "cell_id": "C1",
+      "name": "Bella",
+      "profession": "Guard",
+      "status": "INNOCENT",
+      "clue_id": "CL_C1"
+    },
+    {
+      "cell_id": "D1",
+      "name": "Cashew",
+      "profession": "Làm vườn",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D1"
+    },
+    {
+      "cell_id": "E1",
+      "name": "Dean",
+      "profession": "Leader",
+      "status": "INNOCENT",
+      "clue_id": "CL_E1"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Evan",
+      "profession": "Vendor",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A2"
+    },
+    {
+      "cell_id": "B2",
+      "name": "Finn",
+      "profession": "Thợ làm bánh",
+      "status": "INNOCENT",
+      "clue_id": "CL_B2"
+    },
+    {
+      "cell_id": "C2",
+      "name": "Franz",
+      "profession": "Thợ may",
+      "status": "INNOCENT",
+      "clue_id": "CL_C2"
+    },
+    {
+      "cell_id": "D2",
+      "name": "Hannah",
+      "profession": "Painter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D2"
+    },
+    {
+      "cell_id": "E2",
+      "name": "Hazel",
+      "profession": "Vendor",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E2"
+    },
+    {
+      "cell_id": "A3",
+      "name": "Ian",
+      "profession": "Brewer",
+      "status": "INNOCENT",
+      "clue_id": "CL_A3"
+    },
+    {
+      "cell_id": "B3",
+      "name": "Ike",
+      "profession": "Thợ gốm",
+      "status": "CRIMINAL",
+      "clue_id": "CL_B3"
+    },
+    {
+      "cell_id": "C3",
+      "name": "Jade",
+      "profession": "Họa sĩ",
+      "status": "INNOCENT",
+      "clue_id": "CL_C3"
+    },
+    {
+      "cell_id": "D3",
+      "name": "James",
+      "profession": "Painter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D3"
+    },
+    {
+      "cell_id": "E3",
+      "name": "Jonas",
+      "profession": "Phi công",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E3"
+    },
+    {
+      "cell_id": "A4",
+      "name": "Karl",
+      "profession": "Giáo viên",
+      "status": "INNOCENT",
+      "clue_id": "CL_A4"
+    },
+    {
+      "cell_id": "B4",
+      "name": "Milo",
+      "profession": "Nhạc công",
+      "status": "CRIMINAL",
+      "clue_id": "CL_B4"
+    },
+    {
+      "cell_id": "C4",
+      "name": "Ned",
+      "profession": "Thủ thư",
+      "status": "INNOCENT",
+      "clue_id": "CL_C4"
+    },
+    {
+      "cell_id": "D4",
+      "name": "Nina",
+      "profession": "Nhạc công",
+      "status": "INNOCENT",
+      "clue_id": "CL_D4"
+    },
+    {
+      "cell_id": "E4",
+      "name": "Noah",
+      "profession": "Clerk",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E4"
+    },
+    {
+      "cell_id": "A5",
+      "name": "Nutmeg",
+      "profession": "Taster",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A5"
+    },
+    {
+      "cell_id": "B5",
+      "name": "Olive",
+      "profession": "Thợ may",
+      "status": "INNOCENT",
+      "clue_id": "CL_B5"
+    },
+    {
+      "cell_id": "C5",
+      "name": "Pip",
+      "profession": "Coach",
+      "status": "INNOCENT",
+      "clue_id": "CL_C5"
+    },
+    {
+      "cell_id": "D5",
+      "name": "Pudding",
+      "profession": "Fitter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D5"
+    },
+    {
+      "cell_id": "E5",
+      "name": "Sesame",
+      "profession": "Thợ mộc",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E5"
+    }
+  ],
+  "clues": [
+    {
+      "type": "PARITY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "A4"
+      },
+      "parity": "ODD",
+      "clue_id": "CL_A1"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "A2",
+          "B2",
+          "A3"
+        ]
+      },
+      "k": 2,
+      "clue_id": "CL_B1"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "COLUMN",
+        "index": "E"
+      },
+      "k": 3,
+      "clue_id": "CL_C1"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "E1",
+          "C3"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_D1"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "D4",
+          "C5"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_E1"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "E1"
+      },
+      "k": 3,
+      "clue_id": "CL_A2"
+    },
+    {
+      "type": "SAME",
+      "cells": [
+        "E2",
+        "D5"
+      ],
+      "clue_id": "CL_B2"
+    },
+    {
+      "type": "AT_MOST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C2",
+          "B3",
+          "A4",
+          "C4",
+          "B5",
+          "C5"
+        ]
+      },
+      "k": 1,
+      "clue_id": "CL_C2"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "B3",
+          "D3",
+          "A4",
+          "C4"
+        ]
+      },
+      "k": 3,
+      "clue_id": "CL_D2"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "D1"
+      },
+      "k": 2,
+      "clue_id": "CL_E2"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "B1",
+          "C1",
+          "A2",
+          "D2",
+          "C4",
+          "D5"
+        ]
+      },
+      "k": 2,
+      "clue_id": "CL_A3"
+    },
+    {
+      "type": "PARITY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "D2",
+          "E5"
+        ]
+      },
+      "parity": "EVEN",
+      "clue_id": "CL_B3"
+    },
+    {
+      "type": "SAME",
+      "cells": [
+        "B2",
+        "B1"
+      ],
+      "clue_id": "CL_C3"
+    },
+    {
+      "type": "DIFFERENT",
+      "cells": [
+        "A2",
+        "B5"
+      ],
+      "clue_id": "CL_D3"
+    },
+    {
+      "type": "DIFFERENT",
+      "cells": [
+        "C5",
+        "E2"
+      ],
+      "clue_id": "CL_E3"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "A4"
+      },
+      "k": 3,
+      "clue_id": "CL_A4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "ROW",
+        "index": 3
+      },
+      "k": 3,
+      "clue_id": "CL_B4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "D1",
+          "D2",
+          "D5"
+        ]
+      },
+      "k": 3,
+      "clue_id": "CL_C4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "COLUMN",
+        "index": "E"
+      },
+      "k": 4,
+      "clue_id": "CL_D4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "ROW",
+        "index": 2
+      },
+      "k": 3,
+      "clue_id": "CL_E4"
+    },
+    {
+      "type": "FACT",
+      "cell": "E1",
+      "status": "INNOCENT",
+      "clue_id": "CL_A5"
+    },
+    {
+      "type": "FACT",
+      "cell": "A2",
+      "status": "CRIMINAL",
+      "clue_id": "CL_B5"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C2",
+          "B4",
+          "C4",
+          "A5",
+          "C5"
+        ]
+      },
+      "k": 2,
+      "clue_id": "CL_C5"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C3",
+          "B5"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_D5"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "B5"
+      },
+      "k": 2,
+      "clue_id": "CL_E5"
+    }
+  ],
+  "initial_revealed": [
+    "B1",
+    "D5"
+  ]
+}

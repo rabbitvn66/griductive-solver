@@ -6,7 +6,7 @@ Owner: TV4 (tạo skeleton, cả nhóm review)
 from dataclasses import dataclass, field
 from typing import Any
 
-from .enums import Status, SATStatus
+from .enums import Status, SATStatus, VerdictOutcome
 
 
 @dataclass(frozen=True)
@@ -14,6 +14,26 @@ class Clue:
     clue_id: str
     type: str
     params: dict[str, Any] = field(default_factory=dict)
+
+
+@dataclass(frozen=True)
+class CharacterPublic:
+    cell_id: str
+    name: str
+    profession: str
+    status: Status
+    revealed: bool
+    clue: Clue | None
+
+
+@dataclass(frozen=True)
+class PublicState:
+    puzzle_id: str
+    size: int
+    characters: tuple[CharacterPublic, ...]
+    revealed_clues: tuple[Clue, ...]
+    proved_verdicts: dict[str, Status]
+    step: int
 
 
 @dataclass
@@ -38,6 +58,30 @@ class SATResult:
     status: SATStatus
     assignment: dict[int, bool] | None
     stats: SolverStats
+
+
+@dataclass
+class VerdictResult:
+    outcome: VerdictOutcome
+    public_state: PublicState
+    revealed_clue: Clue | None
+
+
+@dataclass
+class SATQueryTrace:
+    assumptions: list[int]
+    result: SATStatus
+    stats: SolverStats
+
+
+@dataclass
+class DeductionStep:
+    step: int
+    active_clue_ids: list[str]
+    cell_id: str
+    verdict: Status
+    queries: list[SATQueryTrace]
+    newly_revealed_clue_id: str | None
 
 
 @dataclass

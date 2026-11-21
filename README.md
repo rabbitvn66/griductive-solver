@@ -14,7 +14,9 @@ pip install -r requirements.txt
 
 ## Chạy
 ```bash
-python -m src.main
+python -m src.main                              # mở GUI (cần PySide6)
+python -m src.main data/puzzles/puzzle_01.json  # giải bằng CLI, in kết quả (--mode wave, --trace FILE, --check)
+python main.py                                  # tương đương, đúng cấu trúc nộp bài
 ```
 
 ## Test
