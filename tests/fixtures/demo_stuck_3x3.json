@@ -1,0 +1,156 @@
+{
+  "puzzle_id": "demo_stuck_3x3",
+  "size": 3,
+  "characters": [
+    {
+      "cell_id": "A1",
+      "name": "Mochi",
+      "profession": "Bác sĩ",
+      "status": "CRIMINAL",
+      "clue_id": "CL01"
+    },
+    {
+      "cell_id": "B1",
+      "name": "Biscuit",
+      "profession": "Thợ làm bánh",
+      "status": "CRIMINAL",
+      "clue_id": "CL02"
+    },
+    {
+      "cell_id": "C1",
+      "name": "Pip",
+      "profession": "Giáo viên",
+      "status": "INNOCENT",
+      "clue_id": "CL03"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Marlowe",
+      "profession": "Thủ thư",
+      "status": "INNOCENT",
+      "clue_id": "CL04"
+    },
+    {
+      "cell_id": "B2",
+      "name": "Olive",
+      "profession": "Đầu bếp",
+      "status": "CRIMINAL",
+      "clue_id": "CL05"
+    },
+    {
+      "cell_id": "C2",
+      "name": "Bao",
+      "profession": "Thợ đồng hồ",
+      "status": "INNOCENT",
+      "clue_id": "CL06"
+    },
+    {
+      "cell_id": "A3",
+      "name": "Nutmeg",
+      "profession": "Họa sĩ",
+      "status": "INNOCENT",
+      "clue_id": "CL07"
+    },
+    {
+      "cell_id": "B3",
+      "name": "Clover",
+      "profession": "Làm vườn",
+      "status": "INNOCENT",
+      "clue_id": "CL08"
+    },
+    {
+      "cell_id": "C3",
+      "name": "Pudding",
+      "profession": "Nhạc công",
+      "status": "INNOCENT",
+      "clue_id": "CL09"
+    }
+  ],
+  "clues": [
+    {
+      "clue_id": "CL01",
+      "type": "AT_MOST",
+      "k": 3,
+      "region": {
+        "type": "COLUMN",
+        "index": "A"
+      }
+    },
+    {
+      "clue_id": "CL02",
+      "type": "DIFFERENT",
+      "cells": [
+        "A1",
+        "B3"
+      ]
+    },
+    {
+      "clue_id": "CL03",
+      "type": "SAME",
+      "cells": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "clue_id": "CL04",
+      "type": "DIFFERENT",
+      "cells": [
+        "B1",
+        "C3"
+      ]
+    },
+    {
+      "clue_id": "CL05",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "NEIGHBORS",
+        "cell": "B2"
+      },
+      "operator": "EQ",
+      "right_region": {
+        "type": "COLUMN",
+        "index": "B"
+      }
+    },
+    {
+      "clue_id": "CL06",
+      "type": "FACT",
+      "cell": "A1",
+      "status": "CRIMINAL"
+    },
+    {
+      "clue_id": "CL07",
+      "type": "DIFFERENT",
+      "cells": [
+        "A1",
+        "B3"
+      ]
+    },
+    {
+      "clue_id": "CL08",
+      "type": "DIFFERENT",
+      "cells": [
+        "B2",
+        "C1"
+      ]
+    },
+    {
+      "clue_id": "CL09",
+      "type": "COUNT_COMPARE",
+      "left_region": {
+        "type": "NEIGHBORS",
+        "cell": "C2"
+      },
+      "operator": "GT",
+      "right_region": {
+        "type": "ROW",
+        "index": 3
+      }
+    }
+  ],
+  "initial_revealed": [
+    "C1",
+    "C3"
+  ]
+}
