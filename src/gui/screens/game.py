@@ -39,6 +39,9 @@ class GamePage(Felt):
         self.timer = QTimer(self)
         self.timer.setInterval(800)
         self.timer.timeout.connect(self._auto_tick)
+        self.result_timer = QTimer(self)
+        self.result_timer.setSingleShot(True)
+        self.result_timer.timeout.connect(self._show_result)
         self._build()
         QShortcut(QKeySequence("H"), self, self.do_hint)
         QShortcut(QKeySequence("Esc"), self, self._escape)
@@ -152,6 +155,7 @@ class GamePage(Felt):
 
     def _fresh(self, state: PublicState) -> None:
         self.timer.stop()
+        self.result_timer.stop()
         self.totals = Summary(0, 0, 0, 0, 0, 0.0)
         self.state, self.selected, self.focus_ids, self._hint = state, None, [], None
         self.board.set_puzzle(state.size, state.characters)
@@ -400,12 +404,19 @@ class GamePage(Felt):
             sound.play("solved")
             self._set_pill(AutoStatus.SOLVED)
             self.bar.set("SOLVED", "SOLVED", f"Đã giải xong {len(self.state.characters)} nhân vật", "Mọi verdict đều được DPLL chứng minh, không đoán")
-            QTimer.singleShot(450, self._show_result)
+            self.result_timer.start(450)
 
     def _show_result(self) -> None:
+        self.result_timer.stop()
+        if not self.isVisible() or self.status != AutoStatus.SOLVED:
+            return
         self.totals.steps = len(self.backend.trace())
         choice = show_result(self.window(), self.totals)
         if choice == "again":
             self._fresh(self.backend.restart())
         elif choice == "other":
             self.goPicker.emit()
+
+    def hideEvent(self, event) -> None:
+        self.result_timer.stop()
+        super().hideEvent(event)
