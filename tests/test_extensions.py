@@ -79,3 +79,17 @@ def test_count_compare_with_overlapping_regions(encode_count_compare):
         actual = satisfies_cnf(clauses, {1: a1, 2: b1, 3: c1})
         expected = a1 and not c1
         assert actual == expected, f"A1={a1}, B1={b1}, C1={c1}"
+
+
+@pytest.mark.parametrize("kind,params", [
+    ("PARITY", {"parity":"INVALID", "region":{"type":"ROW","index":1}}),
+    ("PARITY", {"region":{"type":"ROW","index":1}}),
+    ("COUNT_COMPARE", {"operator":"INVALID"}),
+    ("COUNT_COMPARE", {"operator":"EQ"}),
+])
+def test_encoder_extension_api_rejects_invalid_params(kind, params):
+    from src.contracts.models import Clue
+    from src.contracts.errors import SchemaValidationError
+    from src.logic.kb_builder import CNFEncoder
+    with pytest.raises(SchemaValidationError):
+        CNFEncoder(3).encode_clue(Clue("invalid", kind, params))

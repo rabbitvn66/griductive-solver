@@ -75,18 +75,18 @@ def test_stuck_puzzle_exits_one_and_is_not_reported_as_solved(tmp_path):
     assert "STUCK" in text and "SOLVED" not in text
 
 
-def test_inconsistent_public_state_exits_three(tmp_path):
+def test_false_initial_clue_is_rejected_before_solving(tmp_path):
     bad = Clue("CL_A1", "FACT", {"cell": "A1", "status": "INNOCENT"})   # A1 lật sẵn là CRIMINAL
     puzzle = replace(PUZZLE_A, puzzle_id="bad", clue_of={**PUZZLE_A.clue_of, "A1": bad})
     code, text = cli([write_puzzle(puzzle, tmp_path / "bad.json")])
-    assert code == 3 and "INCONSISTENT" in text
+    assert code == 5 and "PuzzleValidationError" in text
 
 
-def test_hidden_solution_contradiction_exits_four(tmp_path):
+def test_false_hidden_solution_is_rejected_before_solving(tmp_path):
     sol = {**PUZZLE_A.solution, "B1": Status.CRIMINAL}                 # clue chứng minh B1 INNOCENT
     puzzle = replace(PUZZLE_A, puzzle_id="bad_hidden", solution=sol)
     code, text = cli([write_puzzle(puzzle, tmp_path / "h.json")])
-    assert code == 4 and "PuzzleValidationError" in text
+    assert code == 5 and "PuzzleValidationError" in text
 
 
 def test_trace_file_is_written_as_valid_json(tmp_path):

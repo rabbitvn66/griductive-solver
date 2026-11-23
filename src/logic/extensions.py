@@ -1,11 +1,14 @@
 from itertools import product
 from src.logic.regions import resolve_region
 from operator import eq, ge, gt, le, lt
+from src.contracts.errors import SchemaValidationError
 
 def encode_parity(params, alloc, size) -> list[list[int]]:
     """Encode whether a region has an even or odd number of criminals."""
 
-    cells = resolve_region(params["region"], size)
+    if not isinstance(params, dict) or params.get("parity") not in ("ODD", "EVEN"):
+        raise SchemaValidationError("PARITY requires parity EVEN or ODD")
+    cells = resolve_region(params.get("region"), size)
     variables = [alloc.primary(cell) for cell in cells]
     target = 1 if params["parity"] == "ODD" else 0
 
@@ -27,8 +30,10 @@ def encode_parity(params, alloc, size) -> list[list[int]]:
     return clauses
 
 def encode_count_compare(params, alloc, size) -> list[list[int]]:
-    left_cells = resolve_region(params["left_region"], size)
-    right_cells = resolve_region(params["right_region"], size)
+    if not isinstance(params, dict) or params.get("operator") not in ("EQ", "LT", "LE", "GT", "GE"):
+        raise SchemaValidationError("COUNT_COMPARE requires EQ, LT, LE, GT or GE")
+    left_cells = resolve_region(params.get("left_region"), size)
+    right_cells = resolve_region(params.get("right_region"), size)
 
     left_vars = [alloc.primary(cell) for cell in left_cells]
     right_vars = [alloc.primary(cell) for cell in right_cells]
