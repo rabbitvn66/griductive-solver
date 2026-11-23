@@ -251,6 +251,38 @@ def test_manual_flow_hint_verdict_and_rejection(window):
     assert g.dock.pages.currentIndex() == 2 and g.focus_ids  # ô đã lật: hiện manh mối + tô vùng
 
 
+def test_real_team_backend_manual_and_auto_flow(window):
+    """TV5: exercise the actual GUI with the team's Engine/Agent/DPLL."""
+    from tests.test_adapter import make_adapter, DATA
+
+    backend = make_adapter()
+    assert backend.is_mock is False
+    window.backend = window.game.backend = backend
+    window.open_puzzle(str(DATA / "puzzle_01.json"))
+    game = window.game
+    hint = backend.hint()
+    assert hint is not None
+    game.do_hint()
+    game.do_hint()
+    game.select(hint.cell_id)
+    before = game.state
+    opposite = Status.INNOCENT if hint.verdict == Status.CRIMINAL else Status.CRIMINAL
+    game.submit(opposite)
+    assert game.bar.chip.text() == "CONTRADICTED"
+    assert game.state == before
+    game.submit(hint.verdict)
+    assert game.bar.chip.text() == "ACCEPTED" and game.state.step == 1
+    game.toggle_auto()
+    game.timer.stop()
+    for _ in range(game.state.size ** 2):
+        if game.status != AutoStatus.RUNNING:
+            break
+        game._auto_tick()
+    assert game.status == AutoStatus.SOLVED
+    assert all(c.revealed for c in game.state.characters)
+    assert backend.trace()
+
+
 def test_auto_solve_to_solved_shows_result(window):
     window.open_puzzle(P["demo_3x3"])
     g = window.game
@@ -548,7 +580,8 @@ def test_card_flip_runs_only_for_newly_revealed(animated):
     b.update_people(people)
     card = b.cards[k]
     assert card.flip < 1.0
-    QTest.qWait(550)
+    animation = card.anims["flip"]
+    animation.setCurrentTime(animation.duration())
     assert card.flip == 1.0
 
 
@@ -915,3 +948,25 @@ def test_hint_target_has_solid_violet_inner_ring_and_no_outer_ring(window):
     b.set_hint(None)
     dashed = QColor(b.grab().toImage().pixelColor(int(r.left() + 2 * s), int(r.top() + r.height() * .5)))
     assert dashed.blue() > dashed.green() + 30 or dashed.lightness() > 150    # vòng đứt chàm hoặc kẽ hở, không phải viền vàng
+
+
+
+def test_result_timer_is_cancelled_when_restart_or_window_closes(window):
+    window.open_puzzle(P["demo_3x3"])
+    game = window.game
+    game.toggle_auto()
+    game.timer.stop()
+    while game.status == AutoStatus.RUNNING:
+        game._auto_tick()
+    assert game.result_timer.isActive()
+    game._fresh(game.backend.restart())
+    assert not game.result_timer.isActive()
+    game._maybe_finished()  # Not solved; cannot schedule a result.
+    assert not game.result_timer.isActive()
+    game.toggle_auto()
+    game.timer.stop()
+    while game.status == AutoStatus.RUNNING:
+        game._auto_tick()
+    assert game.result_timer.isActive()
+    window.hide()
+    assert not game.result_timer.isActive()

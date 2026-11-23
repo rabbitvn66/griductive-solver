@@ -12,6 +12,8 @@ def validate_clue_truth(puzzle: dict, evaluator) -> None:
 
     # Iterate over Clue objects, not their IDs, including initially hidden clues.
     for clue in puzzle["clues_by_id"].values():
+        if clue.type == "FLAVOR":
+            continue  # Narrative text has no logical truth value.
         if not evaluator.evaluate(clue, assignment, puzzle["size"]):
             raise PuzzleValidationError(
                 f"Clue {clue.clue_id} is false under the stored solution"

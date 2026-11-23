@@ -179,6 +179,11 @@ def run(
 
 
 def main() -> None:
+    # Windows terminals and redirected output can default to cp1252, which
+    # cannot represent Vietnamese summaries and setup errors.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     sys.exit(run())
 
 
