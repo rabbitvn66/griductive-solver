@@ -98,3 +98,12 @@ class ExperimentResult:
     deduction_steps: int
     runtime_ms: float
     outcome: str
+    variant: str = "shortcut"
+    mode: str = "step"
+    repeat: int = 1
+    error: str | None = None
+    agent_sat_calls: int = 0
+    verifier_sat_calls: int = 0
+    reveal_waves: int = 0
+    solve_runtime_ms: float = 0.0
+    validation_ms: float = 0.0

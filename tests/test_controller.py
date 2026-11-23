@@ -48,6 +48,13 @@ def build(tmp_path, puzzle, mode="step", solver_cls=BruteForceSolver):
     return engine, controller, agent_solver, verifier_solver
 
 
+def build_corrupted(tmp_path, puzzle, **kwargs):
+    """Deliberately bypass load validation to exercise runtime fault defenses."""
+    from unittest.mock import patch
+    with patch("src.game.engine.validate_clue_truth"):
+        return build(tmp_path, puzzle, **kwargs)
+
+
 def contradictory_clue_puzzle():
     """A1 (lật sẵn, CRIMINAL) kèm clue nói A1 INNOCENT: KB công khai UNSAT."""
     bad = Clue("CL_A1", "FACT", {"cell": "A1", "status": "INNOCENT"})
@@ -122,7 +129,7 @@ def test_accepted_verdict_reveals_only_that_cells_clue(tmp_path):
 
 
 def test_verdict_proved_but_contradicting_hidden_solution_is_a_hard_error(tmp_path):
-    engine, *_ = build(tmp_path, clue_contradicts_hidden_puzzle())
+    engine, *_ = build_corrupted(tmp_path, clue_contradicts_hidden_puzzle())
     before = engine.get_public_state()
     with pytest.raises(PuzzleValidationError):
         engine.submit_verdict("B1", Status.INNOCENT)
@@ -140,7 +147,7 @@ def test_invalid_actions_raise_and_leave_state_unchanged(tmp_path):
 
 
 def test_engine_reports_inconsistent_public_state_as_outcome(tmp_path):
-    engine, *_ = build(tmp_path, contradictory_clue_puzzle())
+    engine, *_ = build_corrupted(tmp_path, contradictory_clue_puzzle())
     before = engine.get_public_state()
     result = engine.submit_verdict("B1", Status.INNOCENT)
     assert result.outcome == VerdictOutcome.INCONSISTENT
@@ -261,7 +268,7 @@ def test_stuck_puzzle_returns_stuck_not_solved(tmp_path, mode):
 
 @pytest.mark.parametrize("mode", ["step", "wave"])
 def test_inconsistent_kb_returns_inconsistent_and_touches_nothing(tmp_path, mode):
-    engine, controller, *_ = build(tmp_path, contradictory_clue_puzzle(), mode=mode)
+    engine, controller, *_ = build_corrupted(tmp_path, contradictory_clue_puzzle(), mode=mode)
     before = engine.get_public_state()
     result = controller.run()
     assert result.status == AutoSolveStatus.INCONSISTENT
@@ -308,7 +315,7 @@ def test_programming_or_data_error_in_engine_is_reported_as_error(tmp_path):
 
 
 def test_hidden_solution_contradiction_surfaces_as_error(tmp_path):
-    engine, controller, *_ = build(tmp_path, clue_contradicts_hidden_puzzle())
+    engine, controller, *_ = build_corrupted(tmp_path, clue_contradicts_hidden_puzzle())
     before = engine.get_public_state()
     result = controller.run()
     assert result.status == AutoSolveStatus.ERROR and "PuzzleValidationError" in result.error

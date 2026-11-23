@@ -1,0 +1,890 @@
+{
+  "result": {
+    "puzzle_id": "puzzle_06",
+    "size": 4,
+    "primary_vars": 16,
+    "auxiliary_vars": 0,
+    "cnf_clauses": 179,
+    "sat_calls": 70,
+    "decisions": 55,
+    "propagations": 689,
+    "backtracks": 4,
+    "deduction_steps": 14,
+    "runtime_ms": 333.8340999907814,
+    "outcome": "SOLVED",
+    "variant": "shortcut",
+    "mode": "step",
+    "repeat": 3,
+    "error": null,
+    "agent_sat_calls": 42,
+    "verifier_sat_calls": 28,
+    "reveal_waves": 14,
+    "solve_runtime_ms": 21.86989999609068,
+    "validation_ms": 2.828500000759959
+  },
+  "trace": {
+    "puzzle_id": "puzzle_06",
+    "mode": "step",
+    "status": "SOLVED",
+    "error": null,
+    "solved_cells": 16,
+    "total_cells": 16,
+    "steps": [
+      {
+        "step": 1,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1"
+        ],
+        "cell_id": "A1",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 6,
+              "backtracks": 0,
+              "runtime_ms": 0.02989999484270811
+            }
+          },
+          {
+            "assumptions": [
+              -1
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 2,
+              "backtracks": 0,
+              "runtime_ms": 0.0048999791033566
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_A1"
+      },
+      {
+        "step": 2,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1"
+        ],
+        "cell_id": "C2",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 6,
+              "backtracks": 0,
+              "runtime_ms": 0.030499999411404133
+            }
+          },
+          {
+            "assumptions": [
+              -3
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 6,
+              "backtracks": 0,
+              "runtime_ms": 0.015600002370774746
+            }
+          },
+          {
+            "assumptions": [
+              -4
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 6,
+              "backtracks": 0,
+              "runtime_ms": 0.015700003132224083
+            }
+          },
+          {
+            "assumptions": [
+              5
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 6,
+              "backtracks": 0,
+              "runtime_ms": 0.025800021830946207
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 6,
+              "backtracks": 0,
+              "runtime_ms": 0.024100008886307478
+            }
+          },
+          {
+            "assumptions": [
+              -7
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 3,
+              "backtracks": 0,
+              "runtime_ms": 0.004600035026669502
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_C2"
+      },
+      {
+        "step": 3,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2"
+        ],
+        "cell_id": "B3",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 3,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.09460002183914185
+            }
+          },
+          {
+            "assumptions": [
+              -3
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.06699998630210757
+            }
+          },
+          {
+            "assumptions": [
+              -4
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.06960000609979033
+            }
+          },
+          {
+            "assumptions": [
+              5
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 3,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.09300000965595245
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 3,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.08620001608505845
+            }
+          },
+          {
+            "assumptions": [
+              9
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 3,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.10420003673061728
+            }
+          },
+          {
+            "assumptions": [
+              -10
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 7,
+              "backtracks": 2,
+              "runtime_ms": 0.06160000339150429
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_B3"
+      },
+      {
+        "step": 4,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3"
+        ],
+        "cell_id": "C3",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.06150000263005495
+            }
+          },
+          {
+            "assumptions": [
+              -3
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.03850000211969018
+            }
+          },
+          {
+            "assumptions": [
+              -4
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.04220003029331565
+            }
+          },
+          {
+            "assumptions": [
+              5
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.05859998054802418
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.05730002885684371
+            }
+          },
+          {
+            "assumptions": [
+              9
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 2,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.05759997293353081
+            }
+          },
+          {
+            "assumptions": [
+              -11
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 5,
+              "backtracks": 0,
+              "runtime_ms": 0.005299982149153948
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_C3"
+      },
+      {
+        "step": 5,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3"
+        ],
+        "cell_id": "C1",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 11,
+              "backtracks": 0,
+              "runtime_ms": 0.05420000525191426
+            }
+          },
+          {
+            "assumptions": [
+              -3
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.011300027836114168
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_C1"
+      },
+      {
+        "step": 6,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1"
+        ],
+        "cell_id": "D1",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.05319999763742089
+            }
+          },
+          {
+            "assumptions": [
+              -4
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.010500021744519472
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_D1"
+      },
+      {
+        "step": 7,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1"
+        ],
+        "cell_id": "A2",
+        "verdict": "INNOCENT",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.05549995694309473
+            }
+          },
+          {
+            "assumptions": [
+              5
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 8,
+              "backtracks": 0,
+              "runtime_ms": 0.006799993570894003
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_A2"
+      },
+      {
+        "step": 8,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2"
+        ],
+        "cell_id": "B2",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.07180002285167575
+            }
+          },
+          {
+            "assumptions": [
+              -6
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 10,
+              "backtracks": 0,
+              "runtime_ms": 0.013499986380338669
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_B2"
+      },
+      {
+        "step": 9,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2",
+          "CL_B2"
+        ],
+        "cell_id": "A3",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.06609997944906354
+            }
+          },
+          {
+            "assumptions": [
+              -9
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 11,
+              "backtracks": 0,
+              "runtime_ms": 0.011500029359012842
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_A3"
+      },
+      {
+        "step": 10,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2",
+          "CL_B2",
+          "CL_A3"
+        ],
+        "cell_id": "D3",
+        "verdict": "INNOCENT",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.07650000043213367
+            }
+          },
+          {
+            "assumptions": [
+              12
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 11,
+              "backtracks": 0,
+              "runtime_ms": 0.017900019884109497
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_D3"
+      },
+      {
+        "step": 11,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2",
+          "CL_B2",
+          "CL_A3",
+          "CL_D3"
+        ],
+        "cell_id": "A4",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 14,
+              "backtracks": 0,
+              "runtime_ms": 0.07719994755461812
+            }
+          },
+          {
+            "assumptions": [
+              -13
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.015500001609325409
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_A4"
+      },
+      {
+        "step": 12,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2",
+          "CL_B2",
+          "CL_A3",
+          "CL_D3",
+          "CL_A4"
+        ],
+        "cell_id": "B4",
+        "verdict": "INNOCENT",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 16,
+              "backtracks": 0,
+              "runtime_ms": 0.10869995458051562
+            }
+          },
+          {
+            "assumptions": [
+              14
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.028699985705316067
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_B4"
+      },
+      {
+        "step": 13,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2",
+          "CL_B2",
+          "CL_A3",
+          "CL_D3",
+          "CL_A4",
+          "CL_B4"
+        ],
+        "cell_id": "C4",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 16,
+              "backtracks": 0,
+              "runtime_ms": 0.08530000923201442
+            }
+          },
+          {
+            "assumptions": [
+              -15
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 14,
+              "backtracks": 0,
+              "runtime_ms": 0.018099963199347258
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_C4"
+      },
+      {
+        "step": 14,
+        "active_clue_ids": [
+          "CL_D2",
+          "CL_B1",
+          "CL_A1",
+          "CL_C2",
+          "CL_B3",
+          "CL_C3",
+          "CL_C1",
+          "CL_D1",
+          "CL_A2",
+          "CL_B2",
+          "CL_A3",
+          "CL_D3",
+          "CL_A4",
+          "CL_B4",
+          "CL_C4"
+        ],
+        "cell_id": "D4",
+        "verdict": "CRIMINAL",
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 16,
+              "backtracks": 0,
+              "runtime_ms": 0.08269998943433166
+            }
+          },
+          {
+            "assumptions": [
+              -16
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 15,
+              "backtracks": 0,
+              "runtime_ms": 0.017200014553964138
+            }
+          }
+        ],
+        "newly_revealed_clue_id": "CL_D4"
+      }
+    ],
+    "waves": [
+      {
+        "wave": 1,
+        "step_numbers": [
+          1
+        ],
+        "queries": []
+      },
+      {
+        "wave": 2,
+        "step_numbers": [
+          2
+        ],
+        "queries": []
+      },
+      {
+        "wave": 3,
+        "step_numbers": [
+          3
+        ],
+        "queries": []
+      },
+      {
+        "wave": 4,
+        "step_numbers": [
+          4
+        ],
+        "queries": []
+      },
+      {
+        "wave": 5,
+        "step_numbers": [
+          5
+        ],
+        "queries": []
+      },
+      {
+        "wave": 6,
+        "step_numbers": [
+          6
+        ],
+        "queries": []
+      },
+      {
+        "wave": 7,
+        "step_numbers": [
+          7
+        ],
+        "queries": []
+      },
+      {
+        "wave": 8,
+        "step_numbers": [
+          8
+        ],
+        "queries": []
+      },
+      {
+        "wave": 9,
+        "step_numbers": [
+          9
+        ],
+        "queries": []
+      },
+      {
+        "wave": 10,
+        "step_numbers": [
+          10
+        ],
+        "queries": []
+      },
+      {
+        "wave": 11,
+        "step_numbers": [
+          11
+        ],
+        "queries": []
+      },
+      {
+        "wave": 12,
+        "step_numbers": [
+          12
+        ],
+        "queries": []
+      },
+      {
+        "wave": 13,
+        "step_numbers": [
+          13
+        ],
+        "queries": []
+      },
+      {
+        "wave": 14,
+        "step_numbers": [
+          14
+        ],
+        "queries": []
+      }
+    ],
+    "final_queries": [],
+    "metrics": {
+      "agent": {
+        "sat_calls": 42,
+        "decisions": 39,
+        "propagations": 394,
+        "backtracks": 2,
+        "solver_ms": 1.9305000314489007
+      },
+      "verifier": {
+        "sat_calls": 28,
+        "decisions": 16,
+        "propagations": 295,
+        "backtracks": 2,
+        "solver_ms": 1.142699969932437
+      },
+      "steps": 14,
+      "waves": 14,
+      "runtime_ms": 21.86989999609068
+    }
+  }
+}

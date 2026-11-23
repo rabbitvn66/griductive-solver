@@ -3,11 +3,15 @@
 Owner: TV1
 Engine giữ hidden solution và clue chưa lật; chỉ PublicState được đưa ra ngoài.
 """
+from copy import deepcopy
+
 from src.contracts.enums import Status, VerdictOutcome
 from src.contracts.errors import InvalidActionError, PuzzleValidationError
 from src.contracts.models import CharacterPublic, PublicState, VerdictResult
 from src.game.loader import load_puzzle
 from src.logic.regions import parse_cell
+from src.game.validator import validate_clue_truth
+from src.verification.semantics import SemanticEvaluator
 
 
 class GameEngine:
@@ -24,7 +28,9 @@ class GameEngine:
 
     # ---------- vòng đời ----------
     def load(self, puzzle_path: str) -> PublicState:
-        self._puzzle = load_puzzle(puzzle_path)
+        puzzle = load_puzzle(puzzle_path)
+        validate_clue_truth(puzzle, SemanticEvaluator())
+        self._puzzle = puzzle
         self._by_cell = {c["cell_id"]: c for c in self._puzzle["characters"]}
         return self.restart()
 
@@ -51,14 +57,14 @@ class GameEngine:
                 chars.append(CharacterPublic(
                     cid, raw["name"], raw["profession"],
                     Status.UNKNOWN, False, None))
-        return PublicState(
+        return deepcopy(PublicState(
             puzzle_id=self._puzzle["puzzle_id"],
             size=size,
             characters=tuple(chars),
             revealed_clues=tuple(self._by_cell[c]["clue"] for c in self._reveal_order),
             proved_verdicts=dict(self._proved),
             step=self._step,
-        )
+        ))
 
     def is_solved(self) -> bool:
         self._require_loaded()
@@ -99,7 +105,7 @@ class GameEngine:
         return VerdictResult(
             VerdictOutcome.ACCEPTED,
             self.get_public_state(),
-            self._by_cell[cell_id]["clue"],
+            deepcopy(self._by_cell[cell_id]["clue"]),
         )
 
     def _require_loaded(self) -> None:
