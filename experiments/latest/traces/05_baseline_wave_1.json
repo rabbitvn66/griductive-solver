@@ -1,90 +1,64 @@
 {
   "result": {
     "puzzle_id": "puzzle_06",
-    "size": 4,
-    "primary_vars": 16,
+    "size": 5,
+    "primary_vars": 25,
     "auxiliary_vars": 0,
-    "cnf_clauses": 179,
-    "sat_calls": 81,
-    "decisions": 62,
-    "propagations": 759,
-    "backtracks": 8,
-    "deduction_steps": 14,
-    "runtime_ms": 327.6579999946989,
+    "cnf_clauses": 7093,
+    "sat_calls": 236,
+    "decisions": 1795,
+    "propagations": 4210,
+    "backtracks": 1509,
+    "deduction_steps": 23,
+    "runtime_ms": 5063.319599954411,
     "outcome": "SOLVED",
     "variant": "baseline",
     "mode": "wave",
     "repeat": 1,
     "error": null,
-    "agent_sat_calls": 50,
-    "verifier_sat_calls": 31,
-    "reveal_waves": 3,
-    "solve_runtime_ms": 41.3395999930799,
-    "validation_ms": 2.961499965749681
+    "agent_sat_calls": 178,
+    "verifier_sat_calls": 58,
+    "reveal_waves": 7,
+    "solve_runtime_ms": 4759.451800026,
+    "validation_ms": 85.64649999607354
   },
   "trace": {
     "puzzle_id": "puzzle_06",
     "mode": "wave",
     "status": "SOLVED",
     "error": null,
-    "solved_cells": 16,
-    "total_cells": 16,
+    "solved_cells": 25,
+    "total_cells": 25,
     "steps": [
       {
         "step": 1,
         "active_clue_ids": [
-          "CL_D2",
-          "CL_B1"
+          "CL_E4",
+          "CL_C5"
         ],
-        "cell_id": "A1",
-        "verdict": "CRIMINAL",
+        "cell_id": "B1",
+        "verdict": "INNOCENT",
         "queries": [],
-        "newly_revealed_clue_id": "CL_A1"
+        "newly_revealed_clue_id": "CL_B1"
       },
       {
         "step": 2,
         "active_clue_ids": [
-          "CL_D2",
-          "CL_B1"
+          "CL_E4",
+          "CL_C5"
         ],
-        "cell_id": "C2",
-        "verdict": "CRIMINAL",
+        "cell_id": "D2",
+        "verdict": "INNOCENT",
         "queries": [],
-        "newly_revealed_clue_id": "CL_C2"
+        "newly_revealed_clue_id": "CL_D2"
       },
       {
         "step": 3,
         "active_clue_ids": [
-          "CL_D2",
-          "CL_B1"
-        ],
-        "cell_id": "C3",
-        "verdict": "CRIMINAL",
-        "queries": [],
-        "newly_revealed_clue_id": "CL_C3"
-      },
-      {
-        "step": 4,
-        "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3"
-        ],
-        "cell_id": "C1",
-        "verdict": "CRIMINAL",
-        "queries": [],
-        "newly_revealed_clue_id": "CL_C1"
-      },
-      {
-        "step": 5,
-        "active_clue_ids": [
-          "CL_D2",
-          "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3"
+          "CL_D2"
         ],
         "cell_id": "D1",
         "verdict": "CRIMINAL",
@@ -92,41 +66,215 @@
         "newly_revealed_clue_id": "CL_D1"
       },
       {
-        "step": 6,
+        "step": 4,
         "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3"
+          "CL_D2"
         ],
-        "cell_id": "B2",
+        "cell_id": "D3",
         "verdict": "CRIMINAL",
         "queries": [],
-        "newly_revealed_clue_id": "CL_B2"
+        "newly_revealed_clue_id": "CL_D3"
+      },
+      {
+        "step": 5,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2"
+        ],
+        "cell_id": "D4",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_D4"
+      },
+      {
+        "step": 6,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2"
+        ],
+        "cell_id": "D5",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_D5"
       },
       {
         "step": 7,
         "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3"
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5"
         ],
-        "cell_id": "A3",
-        "verdict": "CRIMINAL",
+        "cell_id": "A1",
+        "verdict": "INNOCENT",
         "queries": [],
-        "newly_revealed_clue_id": "CL_A3"
+        "newly_revealed_clue_id": "CL_A1"
       },
       {
         "step": 8,
         "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5"
+        ],
+        "cell_id": "C1",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_C1"
+      },
+      {
+        "step": 9,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5"
+        ],
+        "cell_id": "C2",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_C2"
+      },
+      {
+        "step": 10,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5"
+        ],
+        "cell_id": "E2",
+        "verdict": "INNOCENT",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_E2"
+      },
+      {
+        "step": 11,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5"
+        ],
+        "cell_id": "B5",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_B5"
+      },
+      {
+        "step": 12,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
           "CL_A1",
+          "CL_C1",
           "CL_C2",
-          "CL_C3"
+          "CL_E2",
+          "CL_B5"
+        ],
+        "cell_id": "E1",
+        "verdict": "INNOCENT",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_E1"
+      },
+      {
+        "step": 13,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5"
+        ],
+        "cell_id": "A3",
+        "verdict": "INNOCENT",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_A3"
+      },
+      {
+        "step": 14,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3"
+        ],
+        "cell_id": "B2",
+        "verdict": "INNOCENT",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_B2"
+      },
+      {
+        "step": 15,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3"
         ],
         "cell_id": "B3",
         "verdict": "CRIMINAL",
@@ -134,27 +282,23 @@
         "newly_revealed_clue_id": "CL_B3"
       },
       {
-        "step": 9,
+        "step": 16,
         "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3"
-        ],
-        "cell_id": "A4",
-        "verdict": "CRIMINAL",
-        "queries": [],
-        "newly_revealed_clue_id": "CL_A4"
-      },
-      {
-        "step": 10,
-        "active_clue_ids": [
           "CL_D2",
-          "CL_B1",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
           "CL_A1",
+          "CL_C1",
           "CL_C2",
-          "CL_C3"
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3"
         ],
         "cell_id": "B4",
         "verdict": "INNOCENT",
@@ -162,20 +306,136 @@
         "newly_revealed_clue_id": "CL_B4"
       },
       {
-        "step": 11,
+        "step": 17,
         "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3",
-          "CL_C1",
+          "CL_D2",
           "CL_D1",
-          "CL_B2",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3"
+        ],
+        "cell_id": "A5",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_A5"
+      },
+      {
+        "step": 18,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3"
+        ],
+        "cell_id": "E5",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_E5"
+      },
+      {
+        "step": 19,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
           "CL_A3",
+          "CL_B2",
           "CL_B3",
+          "CL_B4",
+          "CL_A5",
+          "CL_E5"
+        ],
+        "cell_id": "A4",
+        "verdict": "INNOCENT",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_A4"
+      },
+      {
+        "step": 20,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3",
+          "CL_B2",
+          "CL_B3",
+          "CL_B4",
+          "CL_A5",
+          "CL_E5"
+        ],
+        "cell_id": "C4",
+        "verdict": "INNOCENT",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_C4"
+      },
+      {
+        "step": 21,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3",
+          "CL_B2",
+          "CL_B3",
+          "CL_B4",
+          "CL_A5",
+          "CL_E5",
           "CL_A4",
-          "CL_B4"
+          "CL_C4"
         ],
         "cell_id": "A2",
         "verdict": "INNOCENT",
@@ -183,67 +443,66 @@
         "newly_revealed_clue_id": "CL_A2"
       },
       {
-        "step": 12,
+        "step": 22,
         "active_clue_ids": [
-          "CL_D2",
+          "CL_E4",
+          "CL_C5",
           "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3",
-          "CL_C1",
+          "CL_D2",
           "CL_D1",
-          "CL_B2",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
           "CL_A3",
+          "CL_B2",
           "CL_B3",
+          "CL_B4",
+          "CL_A5",
+          "CL_E5",
           "CL_A4",
-          "CL_B4"
+          "CL_C4"
         ],
-        "cell_id": "D3",
+        "cell_id": "C3",
+        "verdict": "CRIMINAL",
+        "queries": [],
+        "newly_revealed_clue_id": "CL_C3"
+      },
+      {
+        "step": 23,
+        "active_clue_ids": [
+          "CL_E4",
+          "CL_C5",
+          "CL_B1",
+          "CL_D2",
+          "CL_D1",
+          "CL_D3",
+          "CL_D4",
+          "CL_D5",
+          "CL_A1",
+          "CL_C1",
+          "CL_C2",
+          "CL_E2",
+          "CL_B5",
+          "CL_E1",
+          "CL_A3",
+          "CL_B2",
+          "CL_B3",
+          "CL_B4",
+          "CL_A5",
+          "CL_E5",
+          "CL_A4",
+          "CL_C4"
+        ],
+        "cell_id": "E3",
         "verdict": "INNOCENT",
         "queries": [],
-        "newly_revealed_clue_id": "CL_D3"
-      },
-      {
-        "step": 13,
-        "active_clue_ids": [
-          "CL_D2",
-          "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3",
-          "CL_C1",
-          "CL_D1",
-          "CL_B2",
-          "CL_A3",
-          "CL_B3",
-          "CL_A4",
-          "CL_B4"
-        ],
-        "cell_id": "C4",
-        "verdict": "CRIMINAL",
-        "queries": [],
-        "newly_revealed_clue_id": "CL_C4"
-      },
-      {
-        "step": 14,
-        "active_clue_ids": [
-          "CL_D2",
-          "CL_B1",
-          "CL_A1",
-          "CL_C2",
-          "CL_C3",
-          "CL_C1",
-          "CL_D1",
-          "CL_B2",
-          "CL_A3",
-          "CL_B3",
-          "CL_A4",
-          "CL_B4"
-        ],
-        "cell_id": "D4",
-        "verdict": "CRIMINAL",
-        "queries": [],
-        "newly_revealed_clue_id": "CL_D4"
+        "newly_revealed_clue_id": "CL_E3"
       }
     ],
     "waves": [
@@ -251,30 +510,65 @@
         "wave": 1,
         "step_numbers": [
           1,
-          2,
-          3
+          2
         ],
         "queries": [
           {
             "assumptions": [],
             "result": "SAT",
             "stats": {
-              "decisions": 1,
-              "propagations": 6,
+              "decisions": 0,
+              "propagations": 4,
               "backtracks": 0,
-              "runtime_ms": 0.03679998917505145
+              "runtime_ms": 0.016000005416572094
             }
           },
           {
             "assumptions": [
               -1
             ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.011899974197149277
+            }
+          },
+          {
+            "assumptions": [
+              1
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.010299962013959885
+            }
+          },
+          {
+            "assumptions": [
+              -2
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 3,
+              "backtracks": 0,
+              "runtime_ms": 0.008299946784973145
+            }
+          },
+          {
+            "assumptions": [
+              2
+            ],
             "result": "UNSAT",
             "stats": {
               "decisions": 0,
               "propagations": 2,
               "backtracks": 0,
-              "runtime_ms": 0.006499991286545992
+              "runtime_ms": 0.003700028173625469
             }
           },
           {
@@ -284,9 +578,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 0,
-              "propagations": 6,
+              "propagations": 4,
               "backtracks": 0,
-              "runtime_ms": 0.020099978428333998
+              "runtime_ms": 0.008200062438845634
             }
           },
           {
@@ -296,9 +590,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 0,
-              "propagations": 6,
+              "propagations": 4,
               "backtracks": 0,
-              "runtime_ms": 0.014699995517730713
+              "runtime_ms": 0.0072999391704797745
             }
           },
           {
@@ -308,9 +602,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 0,
-              "propagations": 6,
+              "propagations": 4,
               "backtracks": 0,
-              "runtime_ms": 0.014599994756281376
+              "runtime_ms": 0.0071999384090304375
             }
           },
           {
@@ -320,9 +614,546 @@
             "result": "SAT",
             "stats": {
               "decisions": 0,
-              "propagations": 6,
+              "propagations": 4,
               "backtracks": 0,
-              "runtime_ms": 0.013400043826550245
+              "runtime_ms": 0.007100054062902927
+            }
+          },
+          {
+            "assumptions": [
+              -5
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007400056347250938
+            }
+          },
+          {
+            "assumptions": [
+              5
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007400056347250938
+            }
+          },
+          {
+            "assumptions": [
+              -6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0073999399319291115
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007200054824352264
+            }
+          },
+          {
+            "assumptions": [
+              -7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0078000593930482864
+            }
+          },
+          {
+            "assumptions": [
+              7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0074999406933784485
+            }
+          },
+          {
+            "assumptions": [
+              -8
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0068999361246824265
+            }
+          },
+          {
+            "assumptions": [
+              8
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.006500049494206905
+            }
+          },
+          {
+            "assumptions": [
+              -9
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 3,
+              "backtracks": 0,
+              "runtime_ms": 0.0065999338403344154
+            }
+          },
+          {
+            "assumptions": [
+              9
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 3,
+              "backtracks": 0,
+              "runtime_ms": 0.003200024366378784
+            }
+          },
+          {
+            "assumptions": [
+              -10
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0074999406933784485
+            }
+          },
+          {
+            "assumptions": [
+              10
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0073999399319291115
+            }
+          },
+          {
+            "assumptions": [
+              -11
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.006800051778554916
+            }
+          },
+          {
+            "assumptions": [
+              11
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.006700051017105579
+            }
+          },
+          {
+            "assumptions": [
+              -12
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.017299898900091648
+            }
+          },
+          {
+            "assumptions": [
+              12
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.014299992471933365
+            }
+          },
+          {
+            "assumptions": [
+              -13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.031100003980100155
+            }
+          },
+          {
+            "assumptions": [
+              13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.011599971912801266
+            }
+          },
+          {
+            "assumptions": [
+              -14
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.008999952115118504
+            }
+          },
+          {
+            "assumptions": [
+              14
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007899943739175797
+            }
+          },
+          {
+            "assumptions": [
+              -15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.008899951353669167
+            }
+          },
+          {
+            "assumptions": [
+              15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007899943739175797
+            }
+          },
+          {
+            "assumptions": [
+              -16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007600057870149612
+            }
+          },
+          {
+            "assumptions": [
+              16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007300055585801601
+            }
+          },
+          {
+            "assumptions": [
+              -17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.00800006091594696
+            }
+          },
+          {
+            "assumptions": [
+              17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007300055585801601
+            }
+          },
+          {
+            "assumptions": [
+              -18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0071999384090304375
+            }
+          },
+          {
+            "assumptions": [
+              18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0070999376475811005
+            }
+          },
+          {
+            "assumptions": [
+              -19
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.014399993233382702
+            }
+          },
+          {
+            "assumptions": [
+              19
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.008399947546422482
+            }
+          },
+          {
+            "assumptions": [
+              -21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0077999429777264595
+            }
+          },
+          {
+            "assumptions": [
+              21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007100054062902927
+            }
+          },
+          {
+            "assumptions": [
+              -22
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.00700005330145359
+            }
+          },
+          {
+            "assumptions": [
+              22
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0076999422162771225
+            }
+          },
+          {
+            "assumptions": [
+              -24
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.007200054824352264
+            }
+          },
+          {
+            "assumptions": [
+              24
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.006900052540004253
+            }
+          },
+          {
+            "assumptions": [
+              -25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.0075999414548277855
+            }
+          },
+          {
+            "assumptions": [
+              25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.00700005330145359
+            }
+          }
+        ]
+      },
+      {
+        "wave": 2,
+        "step_numbers": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.040499959141016006
+            }
+          },
+          {
+            "assumptions": [
+              -1
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.025999965146183968
+            }
+          },
+          {
+            "assumptions": [
+              1
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.020399922505021095
+            }
+          },
+          {
+            "assumptions": [
+              -3
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03469991497695446
+            }
+          },
+          {
+            "assumptions": [
+              3
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.039199949242174625
+            }
+          },
+          {
+            "assumptions": [
+              -4
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 4,
+              "backtracks": 0,
+              "runtime_ms": 0.004800036549568176
             }
           },
           {
@@ -332,9 +1163,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.024500011932104826
+              "runtime_ms": 0.03259989898651838
             }
           },
           {
@@ -344,9 +1175,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.022199994418770075
+              "runtime_ms": 0.0385999446734786
             }
           },
           {
@@ -356,9 +1187,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.025099958293139935
+              "runtime_ms": 0.034400029107928276
             }
           },
           {
@@ -368,45 +1199,57 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.029300048481673002
+              "runtime_ms": 0.03200001083314419
             }
           },
           {
             "assumptions": [
               -7
             ],
-            "result": "UNSAT",
+            "result": "SAT",
             "stats": {
-              "decisions": 0,
-              "propagations": 3,
+              "decisions": 1,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.0034999684430658817
+              "runtime_ms": 0.03339990507811308
             }
           },
           {
             "assumptions": [
-              -9
+              7
             ],
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.027699978090822697
+              "runtime_ms": 0.033100019209086895
             }
           },
           {
             "assumptions": [
-              9
+              -8
             ],
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.02340000355616212
+              "runtime_ms": 0.03430002834647894
+            }
+          },
+          {
+            "assumptions": [
+              8
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.034100026823580265
             }
           },
           {
@@ -416,9 +1259,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.022899999748915434
+              "runtime_ms": 0.033800024539232254
             }
           },
           {
@@ -428,21 +1271,33 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.02239999594166875
+              "runtime_ms": 0.03270001616328955
             }
           },
           {
             "assumptions": [
               -11
             ],
-            "result": "UNSAT",
+            "result": "SAT",
             "stats": {
-              "decisions": 0,
-              "propagations": 4,
+              "decisions": 1,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.0036999699659645557
+              "runtime_ms": 0.03250001464039087
+            }
+          },
+          {
+            "assumptions": [
+              11
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03290001768618822
             }
           },
           {
@@ -452,9 +1307,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.022299995180219412
+              "runtime_ms": 0.033899908885359764
             }
           },
           {
@@ -464,9 +1319,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.021899992134422064
+              "runtime_ms": 0.03220001235604286
             }
           },
           {
@@ -476,9 +1331,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.021799991372972727
+              "runtime_ms": 0.03200001083314419
             }
           },
           {
@@ -488,33 +1343,21 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.022199994418770075
+              "runtime_ms": 0.03260001540184021
             }
           },
           {
             "assumptions": [
               -14
             ],
-            "result": "SAT",
+            "result": "UNSAT",
             "stats": {
-              "decisions": 1,
-              "propagations": 6,
+              "decisions": 0,
+              "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.021499989088624716
-            }
-          },
-          {
-            "assumptions": [
-              14
-            ],
-            "result": "SAT",
-            "stats": {
-              "decisions": 1,
-              "propagations": 6,
-              "backtracks": 0,
-              "runtime_ms": 0.022099993657320738
+              "runtime_ms": 0.005199923180043697
             }
           },
           {
@@ -524,9 +1367,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.022199994418770075
+              "runtime_ms": 0.031800009310245514
             }
           },
           {
@@ -536,9 +1379,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.021899992134422064
+              "runtime_ms": 0.03359990660101175
             }
           },
           {
@@ -548,9 +1391,9 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
-              "propagations": 6,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.022300053387880325
+              "runtime_ms": 0.03320001997053623
             }
           },
           {
@@ -560,33 +1403,199 @@
             "result": "SAT",
             "stats": {
               "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03360002301633358
+            }
+          },
+          {
+            "assumptions": [
+              -17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03360002301633358
+            }
+          },
+          {
+            "assumptions": [
+              17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03370002377778292
+            }
+          },
+          {
+            "assumptions": [
+              -18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03379990812391043
+            }
+          },
+          {
+            "assumptions": [
+              18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03290001768618822
+            }
+          },
+          {
+            "assumptions": [
+              -19
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.022099993657320738
+              "runtime_ms": 0.005700043402612209
+            }
+          },
+          {
+            "assumptions": [
+              -21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03290001768618822
+            }
+          },
+          {
+            "assumptions": [
+              21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.032800016924738884
+            }
+          },
+          {
+            "assumptions": [
+              -22
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.018200022168457508
+            }
+          },
+          {
+            "assumptions": [
+              22
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.019000028260052204
+            }
+          },
+          {
+            "assumptions": [
+              -24
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 7,
+              "backtracks": 0,
+              "runtime_ms": 0.006399932317435741
+            }
+          },
+          {
+            "assumptions": [
+              -25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03450002986937761
+            }
+          },
+          {
+            "assumptions": [
+              25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 9,
+              "backtracks": 0,
+              "runtime_ms": 0.03460003063082695
             }
           }
         ]
       },
       {
-        "wave": 2,
+        "wave": 3,
         "step_numbers": [
-          4,
-          5,
-          6,
           7,
           8,
           9,
-          10
+          10,
+          11
         ],
         "queries": [
           {
             "assumptions": [],
             "result": "SAT",
             "stats": {
-              "decisions": 2,
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.03760005347430706
+            }
+          },
+          {
+            "assumptions": [
+              -1
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 12,
+              "backtracks": 0,
+              "runtime_ms": 0.02989999484270811
+            }
+          },
+          {
+            "assumptions": [
+              1
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
               "propagations": 10,
               "backtracks": 0,
-              "runtime_ms": 0.3907000063918531
+              "runtime_ms": 0.012199976481497288
             }
           },
           {
@@ -598,19 +1607,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.027799978852272034
-            }
-          },
-          {
-            "assumptions": [
-              -4
-            ],
-            "result": "UNSAT",
-            "stats": {
-              "decisions": 0,
-              "propagations": 5,
-              "backtracks": 0,
-              "runtime_ms": 0.015500001609325409
+              "runtime_ms": 0.00870006624609232
             }
           },
           {
@@ -619,10 +1616,10 @@
             ],
             "result": "SAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 10,
+              "decisions": 0,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.10190001921728253
+              "runtime_ms": 0.028699985705316067
             }
           },
           {
@@ -631,46 +1628,118 @@
             ],
             "result": "SAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 10,
+              "decisions": 0,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.09859999408945441
+              "runtime_ms": 0.02820009831339121
             }
           },
           {
             "assumptions": [
               -6
             ],
-            "result": "UNSAT",
+            "result": "SAT",
             "stats": {
               "decisions": 0,
-              "propagations": 6,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.01680001150816679
+              "runtime_ms": 0.028099981136620045
             }
           },
           {
             "assumptions": [
-              -9
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.027300091460347176
+            }
+          },
+          {
+            "assumptions": [
+              -7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.028099981136620045
+            }
+          },
+          {
+            "assumptions": [
+              7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.026899971999228
+            }
+          },
+          {
+            "assumptions": [
+              -8
             ],
             "result": "UNSAT",
             "stats": {
               "decisions": 0,
-              "propagations": 7,
+              "propagations": 11,
               "backtracks": 0,
-              "runtime_ms": 0.017099955584853888
+              "runtime_ms": 0.01079996582120657
             }
           },
           {
             "assumptions": [
               -10
             ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 12,
+              "backtracks": 0,
+              "runtime_ms": 0.026499968953430653
+            }
+          },
+          {
+            "assumptions": [
+              10
+            ],
             "result": "UNSAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 11,
-              "backtracks": 2,
-              "runtime_ms": 0.14560000272467732
+              "decisions": 0,
+              "propagations": 12,
+              "backtracks": 0,
+              "runtime_ms": 0.011899974197149277
+            }
+          },
+          {
+            "assumptions": [
+              -11
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.02659996971487999
+            }
+          },
+          {
+            "assumptions": [
+              11
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.026700086891651154
             }
           },
           {
@@ -679,10 +1748,10 @@
             ],
             "result": "SAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 10,
+              "decisions": 0,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.08249998791143298
+              "runtime_ms": 0.027999980375170708
             }
           },
           {
@@ -691,46 +1760,34 @@
             ],
             "result": "SAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 10,
+              "decisions": 0,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.07489998824894428
+              "runtime_ms": 0.02729997504502535
             }
           },
           {
             "assumptions": [
               -13
             ],
-            "result": "UNSAT",
+            "result": "SAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 11,
-              "backtracks": 2,
-              "runtime_ms": 0.04719995195046067
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.027699978090822697
             }
           },
           {
             "assumptions": [
-              -14
+              13
             ],
             "result": "SAT",
             "stats": {
-              "decisions": 1,
-              "propagations": 10,
+              "decisions": 0,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.06150000263005495
-            }
-          },
-          {
-            "assumptions": [
-              14
-            ],
-            "result": "UNSAT",
-            "stats": {
-              "decisions": 2,
-              "propagations": 11,
-              "backtracks": 2,
-              "runtime_ms": 0.040899962186813354
+              "runtime_ms": 0.027799978852272034
             }
           },
           {
@@ -739,10 +1796,10 @@
             ],
             "result": "SAT",
             "stats": {
-              "decisions": 2,
-              "propagations": 10,
+              "decisions": 0,
+              "propagations": 13,
               "backtracks": 0,
-              "runtime_ms": 0.07189996540546417
+              "runtime_ms": 0.033100019209086895
             }
           },
           {
@@ -750,99 +1807,6 @@
               15
             ],
             "result": "SAT",
-            "stats": {
-              "decisions": 2,
-              "propagations": 10,
-              "backtracks": 0,
-              "runtime_ms": 0.08069997420534492
-            }
-          },
-          {
-            "assumptions": [
-              -16
-            ],
-            "result": "SAT",
-            "stats": {
-              "decisions": 2,
-              "propagations": 10,
-              "backtracks": 0,
-              "runtime_ms": 0.07000000914558768
-            }
-          },
-          {
-            "assumptions": [
-              16
-            ],
-            "result": "SAT",
-            "stats": {
-              "decisions": 2,
-              "propagations": 10,
-              "backtracks": 0,
-              "runtime_ms": 0.18050003563985229
-            }
-          }
-        ]
-      },
-      {
-        "wave": 3,
-        "step_numbers": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "queries": [
-          {
-            "assumptions": [],
-            "result": "SAT",
-            "stats": {
-              "decisions": 0,
-              "propagations": 16,
-              "backtracks": 0,
-              "runtime_ms": 0.11520000407472253
-            }
-          },
-          {
-            "assumptions": [
-              -5
-            ],
-            "result": "SAT",
-            "stats": {
-              "decisions": 0,
-              "propagations": 15,
-              "backtracks": 0,
-              "runtime_ms": 0.17460004892200232
-            }
-          },
-          {
-            "assumptions": [
-              5
-            ],
-            "result": "UNSAT",
-            "stats": {
-              "decisions": 0,
-              "propagations": 12,
-              "backtracks": 0,
-              "runtime_ms": 0.040599959902465343
-            }
-          },
-          {
-            "assumptions": [
-              -12
-            ],
-            "result": "SAT",
-            "stats": {
-              "decisions": 0,
-              "propagations": 15,
-              "backtracks": 0,
-              "runtime_ms": 0.09099999442696571
-            }
-          },
-          {
-            "assumptions": [
-              12
-            ],
-            "result": "UNSAT",
             "stats": {
               "decisions": 0,
               "propagations": 13,
@@ -852,26 +1816,886 @@
           },
           {
             "assumptions": [
-              -15
+              -16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.028099981136620045
+            }
+          },
+          {
+            "assumptions": [
+              16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.027499976567924023
+            }
+          },
+          {
+            "assumptions": [
+              -17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.026600086130201817
+            }
+          },
+          {
+            "assumptions": [
+              17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.02719997428357601
+            }
+          },
+          {
+            "assumptions": [
+              -18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.026999972760677338
+            }
+          },
+          {
+            "assumptions": [
+              18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.025600078515708447
+            }
+          },
+          {
+            "assumptions": [
+              -21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.02559996210038662
+            }
+          },
+          {
+            "assumptions": [
+              21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.02559996210038662
+            }
+          },
+          {
+            "assumptions": [
+              -22
             ],
             "result": "UNSAT",
             "stats": {
               "decisions": 0,
-              "propagations": 15,
+              "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.023300002794712782
+              "runtime_ms": 0.00870006624609232
+            }
+          },
+          {
+            "assumptions": [
+              -25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.026099965907633305
+            }
+          },
+          {
+            "assumptions": [
+              25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.02610008232295513
+            }
+          }
+        ]
+      },
+      {
+        "wave": 4,
+        "step_numbers": [
+          12,
+          13
+        ],
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 33,
+              "propagations": 34,
+              "backtracks": 26,
+              "runtime_ms": 80.60240000486374
+            }
+          },
+          {
+            "assumptions": [
+              -5
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 33,
+              "propagations": 33,
+              "backtracks": 26,
+              "runtime_ms": 79.68439999967813
+            }
+          },
+          {
+            "assumptions": [
+              5
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 14,
+              "backtracks": 0,
+              "runtime_ms": 1.42990006133914
+            }
+          },
+          {
+            "assumptions": [
+              -6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 17,
+              "propagations": 26,
+              "backtracks": 11,
+              "runtime_ms": 46.19370005093515
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 63,
+              "propagations": 61,
+              "backtracks": 58,
+              "runtime_ms": 137.58430001325905
+            }
+          },
+          {
+            "assumptions": [
+              -7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 17,
+              "propagations": 26,
+              "backtracks": 11,
+              "runtime_ms": 43.19130000658333
+            }
+          },
+          {
+            "assumptions": [
+              7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 63,
+              "propagations": 61,
+              "backtracks": 58,
+              "runtime_ms": 138.5816999245435
+            }
+          },
+          {
+            "assumptions": [
+              -11
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 33,
+              "propagations": 33,
+              "backtracks": 26,
+              "runtime_ms": 75.03559999167919
+            }
+          },
+          {
+            "assumptions": [
+              11
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 13,
+              "backtracks": 0,
+              "runtime_ms": 0.0320998951792717
+            }
+          },
+          {
+            "assumptions": [
+              -12
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 46,
+              "propagations": 45,
+              "backtracks": 42,
+              "runtime_ms": 103.34280005190521
+            }
+          },
+          {
+            "assumptions": [
+              12
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 32,
+              "propagations": 34,
+              "backtracks": 26,
+              "runtime_ms": 71.83729996904731
+            }
+          },
+          {
+            "assumptions": [
+              -13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 16,
+              "propagations": 26,
+              "backtracks": 11,
+              "runtime_ms": 41.33540007751435
+            }
+          },
+          {
+            "assumptions": [
+              13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 79,
+              "propagations": 64,
+              "backtracks": 74,
+              "runtime_ms": 173.0332999723032
+            }
+          },
+          {
+            "assumptions": [
+              -15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 46,
+              "propagations": 45,
+              "backtracks": 42,
+              "runtime_ms": 100.97190004307777
+            }
+          },
+          {
+            "assumptions": [
+              15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 17,
+              "propagations": 25,
+              "backtracks": 11,
+              "runtime_ms": 42.91780001949519
             }
           },
           {
             "assumptions": [
               -16
             ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 17,
+              "propagations": 26,
+              "backtracks": 11,
+              "runtime_ms": 40.95489997416735
+            }
+          },
+          {
+            "assumptions": [
+              16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 63,
+              "propagations": 61,
+              "backtracks": 58,
+              "runtime_ms": 136.8761999765411
+            }
+          },
+          {
+            "assumptions": [
+              -17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 16,
+              "propagations": 26,
+              "backtracks": 11,
+              "runtime_ms": 37.984900060109794
+            }
+          },
+          {
+            "assumptions": [
+              17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 32,
+              "propagations": 34,
+              "backtracks": 26,
+              "runtime_ms": 74.47630004025996
+            }
+          },
+          {
+            "assumptions": [
+              -18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 17,
+              "propagations": 26,
+              "backtracks": 11,
+              "runtime_ms": 41.98159999214113
+            }
+          },
+          {
+            "assumptions": [
+              18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 63,
+              "propagations": 61,
+              "backtracks": 58,
+              "runtime_ms": 138.86010006535798
+            }
+          },
+          {
+            "assumptions": [
+              -21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 31,
+              "propagations": 35,
+              "backtracks": 26,
+              "runtime_ms": 69.95179993100464
+            }
+          },
+          {
+            "assumptions": [
+              21
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 32,
+              "propagations": 34,
+              "backtracks": 26,
+              "runtime_ms": 71.95390004198998
+            }
+          },
+          {
+            "assumptions": [
+              -25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 31,
+              "propagations": 35,
+              "backtracks": 26,
+              "runtime_ms": 73.90880002640188
+            }
+          },
+          {
+            "assumptions": [
+              25
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 32,
+              "propagations": 34,
+              "backtracks": 26,
+              "runtime_ms": 72.4845000077039
+            }
+          }
+        ]
+      },
+      {
+        "wave": 5,
+        "step_numbers": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 63,
+              "propagations": 68,
+              "backtracks": 58,
+              "runtime_ms": 143.01870006602257
+            }
+          },
+          {
+            "assumptions": [
+              -6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 31,
+              "propagations": 52,
+              "backtracks": 27,
+              "runtime_ms": 77.53319991752505
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 34,
+              "propagations": 55,
+              "backtracks": 30,
+              "runtime_ms": 85.06060007493943
+            }
+          },
+          {
+            "assumptions": [
+              -7
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 23,
+              "propagations": 36,
+              "backtracks": 19,
+              "runtime_ms": 56.75109999720007
+            }
+          },
+          {
+            "assumptions": [
+              7
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 38,
+              "propagations": 47,
+              "backtracks": 38,
+              "runtime_ms": 83.83100002538413
+            }
+          },
+          {
+            "assumptions": [
+              -12
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 22,
+              "propagations": 35,
+              "backtracks": 22,
+              "runtime_ms": 49.846600042656064
+            }
+          },
+          {
+            "assumptions": [
+              -13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 19,
+              "propagations": 33,
+              "backtracks": 16,
+              "runtime_ms": 48.135400051251054
+            }
+          },
+          {
+            "assumptions": [
+              13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 46,
+              "propagations": 55,
+              "backtracks": 42,
+              "runtime_ms": 104.44950009696186
+            }
+          },
+          {
+            "assumptions": [
+              -15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 22,
+              "propagations": 35,
+              "backtracks": 19,
+              "runtime_ms": 53.57630003709346
+            }
+          },
+          {
+            "assumptions": [
+              15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 43,
+              "propagations": 53,
+              "backtracks": 39,
+              "runtime_ms": 102.72760002408177
+            }
+          },
+          {
+            "assumptions": [
+              -16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 31,
+              "propagations": 52,
+              "backtracks": 27,
+              "runtime_ms": 75.9521999862045
+            }
+          },
+          {
+            "assumptions": [
+              16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 34,
+              "propagations": 55,
+              "backtracks": 30,
+              "runtime_ms": 83.7529000127688
+            }
+          },
+          {
+            "assumptions": [
+              -17
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 15,
+              "propagations": 30,
+              "backtracks": 11,
+              "runtime_ms": 38.635200005955994
+            }
+          },
+          {
+            "assumptions": [
+              17
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 46,
+              "propagations": 53,
+              "backtracks": 46,
+              "runtime_ms": 100.17549991607666
+            }
+          },
+          {
+            "assumptions": [
+              -18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 31,
+              "propagations": 52,
+              "backtracks": 27,
+              "runtime_ms": 77.39180000498891
+            }
+          },
+          {
+            "assumptions": [
+              18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 34,
+              "propagations": 55,
+              "backtracks": 30,
+              "runtime_ms": 85.75480000581592
+            }
+          },
+          {
+            "assumptions": [
+              -21
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 22,
+              "propagations": 35,
+              "backtracks": 22,
+              "runtime_ms": 47.72660008165985
+            }
+          },
+          {
+            "assumptions": [
+              -25
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 22,
+              "propagations": 35,
+              "backtracks": 22,
+              "runtime_ms": 48.22029999922961
+            }
+          }
+        ]
+      },
+      {
+        "wave": 6,
+        "step_numbers": [
+          19,
+          20
+        ],
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 9.732299949973822
+            }
+          },
+          {
+            "assumptions": [
+              -6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 8.472000015899539
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 8.705700049176812
+            }
+          },
+          {
+            "assumptions": [
+              -13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 6.852600025013089
+            }
+          },
+          {
+            "assumptions": [
+              13
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 6.93979999050498
+            }
+          },
+          {
+            "assumptions": [
+              -15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 8.047599927522242
+            }
+          },
+          {
+            "assumptions": [
+              15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 7.120199967175722
+            }
+          },
+          {
+            "assumptions": [
+              -16
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 23,
+              "backtracks": 0,
+              "runtime_ms": 9.840999962761998
+            }
+          },
+          {
+            "assumptions": [
+              16
+            ],
             "result": "UNSAT",
             "stats": {
               "decisions": 0,
-              "propagations": 15,
+              "propagations": 21,
               "backtracks": 0,
-              "runtime_ms": 0.03029999788850546
+              "runtime_ms": 0.052699935622513294
+            }
+          },
+          {
+            "assumptions": [
+              -18
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 1,
+              "propagations": 23,
+              "backtracks": 0,
+              "runtime_ms": 14.26640001591295
+            }
+          },
+          {
+            "assumptions": [
+              18
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 21,
+              "backtracks": 0,
+              "runtime_ms": 0.06939994636923075
+            }
+          }
+        ]
+      },
+      {
+        "wave": 7,
+        "step_numbers": [
+          21,
+          22,
+          23
+        ],
+        "queries": [
+          {
+            "assumptions": [],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 25,
+              "backtracks": 0,
+              "runtime_ms": 6.9926000433042645
+            }
+          },
+          {
+            "assumptions": [
+              -6
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 6.575800012797117
+            }
+          },
+          {
+            "assumptions": [
+              6
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 23,
+              "backtracks": 0,
+              "runtime_ms": 1.3898999895900488
+            }
+          },
+          {
+            "assumptions": [
+              -13
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 1.3730000937357545
+            }
+          },
+          {
+            "assumptions": [
+              -15
+            ],
+            "result": "SAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 5.237000063061714
+            }
+          },
+          {
+            "assumptions": [
+              15
+            ],
+            "result": "UNSAT",
+            "stats": {
+              "decisions": 0,
+              "propagations": 24,
+              "backtracks": 0,
+              "runtime_ms": 1.4353999868035316
             }
           }
         ]
@@ -880,22 +2704,22 @@
     "final_queries": [],
     "metrics": {
       "agent": {
-        "sat_calls": 50,
-        "decisions": 44,
-        "propagations": 407,
-        "backtracks": 6,
-        "solver_ms": 2.5620997766964138
+        "sat_calls": 178,
+        "decisions": 1439,
+        "propagations": 3067,
+        "backtracks": 1226,
+        "solver_ms": 3363.2238000864163
       },
       "verifier": {
-        "sat_calls": 31,
-        "decisions": 18,
-        "propagations": 352,
-        "backtracks": 2,
-        "solver_ms": 3.9307998376898468
+        "sat_calls": 58,
+        "decisions": 356,
+        "propagations": 1143,
+        "backtracks": 283,
+        "solver_ms": 905.8043002150953
       },
-      "steps": 14,
-      "waves": 3,
-      "runtime_ms": 41.3395999930799
+      "steps": 23,
+      "waves": 7,
+      "runtime_ms": 4759.451800026
     }
   }
 }

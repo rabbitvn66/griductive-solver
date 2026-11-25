@@ -22,7 +22,7 @@ from src.main import load_default_solver, make_controller, make_session  # noqa:
 DATA = Path(__file__).resolve().parents[1] / "data" / "puzzles"
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 SOLVABLE = ["puzzle_01", "puzzle_02", "puzzle_03", "puzzle_04", "puzzle_05", "puzzle_06"]
-STUCK = ["puzzle_07_unsolvable"]
+STUCK = ["puzzle_07_unsolvable"]  # Unique, but not sequentially solvable.
 DEMO = ["demo_3x3", "demo_4x4", "demo_stuck_3x3", "gui_5x5_a", "gui_5x5_b"]  # fixtures của GUI (5x5 dự phòng cho bộ của TV2)
 
 
@@ -30,6 +30,22 @@ def make_adapter(puzzle_dir=DATA, validator=True) -> GameBackendAdapter:
     engine, agent, verifier = make_session(load_default_solver)
     v = PuzzleValidator(CNFEncoder, load_default_solver()) if validator else None
     return GameBackendAdapter(engine, agent, verifier, CNFEncoder, load_puzzle, v, puzzle_dir)
+
+
+@pytest.mark.parametrize("name,message", [
+    ("demo_error_01_multiple_solutions", "exactly one solution"),
+    ("demo_error_02_false_clue", "false under the stored solution"),
+])
+def test_demo_errors_are_listed_but_rejected_without_replacing_game(name, message):
+    backend = make_adapter(validator=False)
+    infos = backend.puzzles()
+    assert len(infos) == 8
+    info = next(info for info in infos if info.puzzle_id == name)
+    assert not info.error  # Schema passes, so the user can click Open.
+    before = backend.load(str(DATA / "puzzle_01.json"))
+    with pytest.raises(PuzzleValidationError, match=message):
+        backend.load(info.path)
+    assert backend._engine.get_public_state() == before
 
 
 def drive(be: GameBackendAdapter, path: str):
@@ -47,7 +63,7 @@ def drive(be: GameBackendAdapter, path: str):
 
 @pytest.mark.parametrize("name", SOLVABLE + STUCK + DEMO)
 def test_auto_step_matches_controller_run(name):
-    path = str((FIXTURES if name in DEMO else DATA) / f"{name}.json")
+    path = str((FIXTURES if name in DEMO + STUCK else DATA) / f"{name}.json")
     ref = make_controller(path, "step", load_default_solver).run()
     steps, status, last = drive(make_adapter(validator=False), path)
     assert status.value == ref.status.value
@@ -108,7 +124,7 @@ def test_puzzles_lists_files_and_load_rejects_bad_or_ambiguous(tmp_path):
     assert infos["bad"].error and infos["bad"].error_kind == "SchemaValidationError"
     be = make_adapter()
     with pytest.raises(PuzzleValidationError):
-        be.load(str(DATA / "puzzle_08_notunique.json"))
+        be.load(str(FIXTURES / "puzzle_08_notunique.json"))
     with pytest.raises(SchemaValidationError):
         be.load(str(tmp_path / "bad.json"))
 

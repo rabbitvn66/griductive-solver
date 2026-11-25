@@ -38,7 +38,7 @@ pytest
 
 ## Thực nghiệm
 
-Sau khi kiểm tra GUI, chạy toàn bộ 8 puzzle bằng cùng bốn cấu hình
+Chạy toàn bộ 6 puzzle chính thức bằng cùng bốn cấu hình
 (`baseline`/`shortcut` × `step`/`wave`), mỗi cấu hình lặp 3 lần:
 
 ```powershell
@@ -48,7 +48,29 @@ Sau khi kiểm tra GUI, chạy toàn bộ 8 puzzle bằng cùng bốn cấu hìn
 Có thể truyền danh sách file JSON ngay sau tên module để chọn bộ puzzle khác.
 Mỗi case chạy trong process riêng; CSV được cập nhật sau từng case và giữ cả
 `STUCK`, `INVALID` (không duy nhất nghiệm), `ERROR`, `INCONSISTENT`, `TIMEOUT`.
-Puzzle có clue sai với đáp án ẩn bị từ chối ngay khi nạp.
+Puzzle hợp lệ phải có đúng một nghiệm theo toàn bộ clue (không dùng status ẩn
+để cố định nghiệm). `GameEngine.load` kiểm tra schema, tính đúng của clue và
+duy nhất nghiệm trước khi thay đổi trạng thái; CLI, GUI và thực nghiệm đều dùng
+luồng này. Solver kiểm định được tiêm riêng, không tính vào Agent hay verifier.
+Duy nhất nghiệm và khả năng giải tuần tự là hai thuộc tính khác nhau: `--check`
+kiểm tra thêm khả năng giải từ các thẻ lật ban đầu mà không đoán.
+
+Bộ chính thức: `puzzle_01`–`02` là 3×3, `03`–`04` là 4×4, `05`–`06` là 5×5.
+Mỗi puzzle có tối đa một FLAVOR (0–11,1%); toàn bộ bộ dữ liệu có đủ FACT,
+EXACTLY, AT_LEAST, AT_MOST, SAME, DIFFERENT, PARITY, COUNT_COMPARE và FLAVOR.
+Mỗi puzzle có đúng một FACT: 11,1% ở 3×3, 6,25% ở 4×4 và 4% ở 5×5;
+toàn bộ bộ dữ liệu có 6 FACT trên 100 clue (6%). Các FACT được giảm bớt được
+thay bằng quan hệ giữa các ô, parity, đếm chính xác và so sánh số lượng.
+Riêng `puzzle_06` có đủ cả chín loại. Hai puzzle lỗi cũ nằm tại
+`tests/fixtures/puzzle_07_unsolvable.json` và `puzzle_08_notunique.json`, dùng
+để kiểm tra STUCK (duy nhất nghiệm nhưng không giải tuần tự được) và từ chối
+đầu vào nhiều nghiệm; chúng không nằm trong bộ thực nghiệm mặc định.
+
+GUI hiển thị thêm hai case demo trong `data/demo_errors` bên cạnh sáu puzzle:
+`demo_error_01_multiple_solutions` có nhiều nghiệm;
+`demo_error_02_false_clue` có clue trái với đáp án lưu trong file.
+Chọn từng case rồi bấm **Mở puzzle** để xem thông báo từ chối; ván đang chơi
+vẫn được giữ nguyên. Hai case này không thuộc bộ thực nghiệm mặc định.
 
 Kết quả:
 
@@ -69,6 +91,12 @@ thống kê median riêng các lần SOLVED.
 `baseline` tắt model shortcut ở cả Agent lẫn verifier; `shortcut` dùng model
 của KB để bỏ truy vấn giả thiết đã biết SAT. Hai cấu hình dùng cùng DPLL và
 encoder, cùng bộ puzzle được kiểm tra hash trước mỗi lần chạy.
+
+Kết quả bộ chính thức hiện tại (`experiments/latest`, lặp 3 lần): **72/72 SOLVED**.
+Mỗi cấu hình có 18 case. Tổng SAT calls của baseline/step, baseline/wave,
+shortcut/step, shortcut/wave lần lượt là **2526, 2199, 1665, 1401**.
+Đây là kết quả của sáu puzzle được chọn; không suy rộng thời gian chạy sang
+mọi puzzle cùng kích thước.
 
 ## Nhóm
 | TV | Module chính |

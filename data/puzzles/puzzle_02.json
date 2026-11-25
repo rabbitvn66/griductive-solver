@@ -104,8 +104,9 @@
     },
     {
       "clue_id": "CL_A2",
-      "type": "FLAVOR",
-      "text": "Vé của bạn bao gồm phần âm nhạc, chứ không kèm một bức chân dung vẽ bằng dụng cụ gõ còn ướt."
+      "type": "FACT",
+      "cell": "A3",
+      "status": "CRIMINAL"
     },
     {
       "clue_id": "CL_B2",
@@ -122,8 +123,11 @@
     },
     {
       "clue_id": "CL_C2",
-      "type": "FLAVOR",
-      "text": "Tôi chuyên lên dây đàn piano. Tuyển cọ vẽ vào ban nhạc thì nằm ngoài chuyên môn của tôi."
+      "type": "SAME",
+      "cells": [
+        "C3",
+        "B3"
+      ]
     },
     {
       "clue_id": "CL_A3",
@@ -140,8 +144,16 @@
     },
     {
       "clue_id": "CL_B3",
-      "type": "FLAVOR",
-      "text": "Lịch của tay trống giờ ghi: 'Chờ lớp sơn xanh khô đã.'"
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "B1",
+          "C1"
+        ]
+      },
+      "k": 1
     },
     {
       "type": "AT_LEAST",

@@ -61,10 +61,12 @@ def make_session(
     encoder_factory: Callable[[int], Any] = CNFEncoder,
 ) -> tuple[GameEngine, LogicAgent, EntailmentVerdictVerifier]:
     """Engine (chưa load puzzle) + Agent + verifier. Agent và verifier có solver riêng để
-    số liệu SAT của hai bên không lẫn nhau (verifier được tạo trước)."""
+    số liệu SAT của hai bên không lẫn nhau (verifier được tạo trước).
+    Solver thứ ba chỉ kiểm định duy nhất nghiệm khi Engine.load, ngoài gameplay."""
     verifier = EntailmentVerdictVerifier(encoder_factory, solver_factory())
-    engine = GameEngine(verifier)
     agent = LogicAgent(encoder_factory, solver_factory())
+    validator = PuzzleValidator(encoder_factory, solver_factory())
+    engine = GameEngine(verifier, check_uniqueness=validator.check_uniqueness)
     return engine, agent, verifier
 
 
@@ -90,8 +92,7 @@ def launch_gui(solver_factory: Callable[[], Any], encoder_factory: Callable[[int
             f"Không mở được GUI (cần PySide6: pip install -r requirements.txt). Chi tiết: {exc}"
         ) from exc
     engine, agent, verifier = make_session(solver_factory, encoder_factory)
-    validator = PuzzleValidator(encoder_factory, solver_factory())
-    return run_gui(GameBackendAdapter(engine, agent, verifier, encoder_factory, load_puzzle, validator))
+    return run_gui(GameBackendAdapter(engine, agent, verifier, encoder_factory, load_puzzle))
 
 
 def format_summary(result: AutoSolveResult) -> str:

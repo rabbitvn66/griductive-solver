@@ -4,13 +4,13 @@
     "size": 3,
     "primary_vars": 9,
     "auxiliary_vars": 0,
-    "cnf_clauses": 79,
+    "cnf_clauses": 86,
     "sat_calls": 25,
     "decisions": 0,
     "propagations": 155,
     "backtracks": 0,
     "deduction_steps": 7,
-    "runtime_ms": 263.6103999684565,
+    "runtime_ms": 237.5826999777928,
     "outcome": "SOLVED",
     "variant": "shortcut",
     "mode": "wave",
@@ -19,8 +19,8 @@
     "agent_sat_calls": 11,
     "verifier_sat_calls": 14,
     "reveal_waves": 2,
-    "solve_runtime_ms": 6.394699972588569,
-    "validation_ms": 1.9808000070042908
+    "solve_runtime_ms": 7.08939996547997,
+    "validation_ms": 2.2655000211670995
   },
   "trace": {
     "puzzle_id": "puzzle_02",
@@ -136,7 +136,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.03139994805678725
+              "runtime_ms": 0.0295999925583601
             }
           },
           {
@@ -148,7 +148,7 @@
               "decisions": 0,
               "propagations": 2,
               "backtracks": 0,
-              "runtime_ms": 0.006599992047995329
+              "runtime_ms": 0.006299931555986404
             }
           },
           {
@@ -160,7 +160,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.02929999027401209
+              "runtime_ms": 0.024900073185563087
             }
           },
           {
@@ -172,7 +172,7 @@
               "decisions": 0,
               "propagations": 3,
               "backtracks": 0,
-              "runtime_ms": 0.004400033503770828
+              "runtime_ms": 0.004399917088449001
             }
           },
           {
@@ -184,7 +184,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.009200011845678091
+              "runtime_ms": 0.009299954399466515
             }
           },
           {
@@ -196,7 +196,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.025800021830946207
+              "runtime_ms": 0.021399930119514465
             }
           },
           {
@@ -208,7 +208,7 @@
               "decisions": 0,
               "propagations": 4,
               "backtracks": 0,
-              "runtime_ms": 0.0037999707274138927
+              "runtime_ms": 0.004700035788118839
             }
           },
           {
@@ -220,7 +220,7 @@
               "decisions": 0,
               "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.0048999791033566
+              "runtime_ms": 0.004899920895695686
             }
           }
         ]
@@ -239,7 +239,7 @@
               "decisions": 0,
               "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.06149994442239404
+              "runtime_ms": 0.05989999044686556
             }
           },
           {
@@ -251,7 +251,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.01969997538253665
+              "runtime_ms": 0.02019992098212242
             }
           },
           {
@@ -263,7 +263,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.018700025975704193
+              "runtime_ms": 0.019399914890527725
             }
           }
         ]
@@ -276,18 +276,18 @@
         "decisions": 0,
         "propagations": 65,
         "backtracks": 0,
-        "solver_ms": 0.21529989317059517
+        "solver_ms": 0.2049995819106698
       },
       "verifier": {
         "sat_calls": 14,
         "decisions": 0,
         "propagations": 90,
         "backtracks": 0,
-        "solver_ms": 0.4167001461610198
+        "solver_ms": 0.5144000751897693
       },
       "steps": 7,
       "waves": 2,
-      "runtime_ms": 6.394699972588569
+      "runtime_ms": 7.08939996547997
     }
   }
 }

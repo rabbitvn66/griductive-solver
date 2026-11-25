@@ -1,39 +1,31 @@
 {
-  "created_utc": "2026-11-23T08:17:19.666044+00:00",
+  "created_utc": "2026-11-25T11:41:32.387452+00:00",
   "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
   "platform": "Windows-11-10.0.26200-SP0",
   "puzzles": [
     {
       "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_01.json",
-      "sha256": "48b94f7f04dff45024ab1821400e04f34bb9732cc59f040f9faafe3be4cd6b2f"
+      "sha256": "615d102c92061e69b0c1ffa357a650fa140c90dcb040ded00fc7f980ddcf81cf"
     },
     {
       "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_02.json",
-      "sha256": "ecdb3a276ba2b3491bff5003498d3d93c5d0cf6cee648dc63808eabca9f5d13e"
+      "sha256": "dc8b889e4b4023d40562a7559d4321a8b55f5dee5ef72439781c56e53d7a5902"
     },
     {
       "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_03.json",
-      "sha256": "b0b05116733dc6b09942d16b0d5ec352cc80f491747818846ae76e614825422f"
+      "sha256": "c0ed96bdc50ba8a43a6469d19cf059fa5e89bab854de7f26149788457efb383b"
     },
     {
       "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_04.json",
-      "sha256": "75368cd5e6eb117d8bff200019786c776bb9892fdad843c25fca622324c96bbe"
+      "sha256": "dcef5a4e39fc2a443af0c08031d38b2880d5612408b530d43288d33a1ccff0c3"
     },
     {
       "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_05.json",
-      "sha256": "d0e0f4ae9af5a7794859b8ea707b45091e4416f973c98a322f18ae27dc0f10ad"
+      "sha256": "750643cbac8526b5c34079eec4b2abea409010d117e2d63d7e5f6155b93b8cff"
     },
     {
       "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_06.json",
-      "sha256": "98085f0074fe8124a7b45f24f20f7e20c2a87d3faa0a3048ccc7368db6e181f9"
-    },
-    {
-      "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_07_unsolvable.json",
-      "sha256": "dd7e7efeb92933a37a479a6067eac637660ca497e467a21f19da946c0c682b4a"
-    },
-    {
-      "path": "D:\\GitHub\\griductive-solver\\data\\puzzles\\puzzle_08_notunique.json",
-      "sha256": "576a93171626f9a971c884f4315179f2bdcbec1fcad4bac7acafd03c49b35540"
+      "sha256": "26bdb691a8961d89d18f7139c726f4e06053f80f3377025633729e2cf7b4671d"
     }
   ],
   "variants": [
@@ -51,7 +43,7 @@
     "src\\agent\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "src\\agent\\deduction.py": "83118b40b51ec73dbaa9bf38ba191dc64a4d0a7a8f534398cf19952deb7ad3b8",
     "src\\agent\\entailment.py": "f364cd925c3e7b3c1a4c0640e0992bfe6c18e7afda02131e8522c210ad651b25",
-    "src\\agent\\uniqueness.py": "cf18d033de3db9e8d6f58882fab5e9a5e17143e82e6722308f0708a1208ca9a1",
+    "src\\agent\\uniqueness.py": "24bdd8729c379c8c9f04898998eeb3ec1a2b4d97d83d8fee69fdf17fb282e7d3",
     "src\\agent\\verifier.py": "3c666e053141066a11b241487d644c5790b9aea43233a49610366d696cea20d2",
     "src\\contracts\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "src\\contracts\\enums.py": "8efa39ac00dbc917a26aff47829def6b5ad0387a8cd613e4ede1d70fd49b7263",
@@ -61,12 +53,12 @@
     "src\\controller\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "src\\controller\\controller.py": "63b57bbd586134545afbdbbb4c94dfd89e235b67254365b9a048ebbf7f525aab",
     "src\\game\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "src\\game\\engine.py": "016467b885181c81ca284bfacf78d388f184ca05421a6372fdda7c8ffc9e19f6",
+    "src\\game\\engine.py": "9b91ea83ed7deda76c6d3c3d295e68c92b87fdc3f8a5ea9fc14361de51b0a7a4",
     "src\\game\\loader.py": "a052e58eab08e3a109419928ef93f97bc286da1c1f24d562ae4d267fee11a2ee",
     "src\\game\\validator.py": "fd339b774aff8f1d3cf27d6969ac6a8fa9cd08c9d7513ae9f0f6dfc8ed04de09",
     "src\\game\\verifier.py": "2f99807ed5ff575fbbde9f0c274e151fd944b86570281ee7d22778bf92d78a42",
     "src\\gui\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "src\\gui\\adapter.py": "f7ad846bc02a232e42e158f10b21ff4faf7d432317f8cab320e84dbb38db9d0b",
+    "src\\gui\\adapter.py": "ef85f32baa09341dc886f81c333af0390d8118b1cb4411e4ef0faad4b0d5a72e",
     "src\\gui\\animals.py": "ef5ef780ddd7900e9ca8ea537b3f13a00c5dba3ca791d5cf50c40c920516e77a",
     "src\\gui\\app.py": "06c09ded778dabe68029acf50c92eb21d8d2706c63f225cf7b58ad3304f24068",
     "src\\gui\\backend.py": "fe99f6a43c3e15615cd3cc3361e60ed193a590092c911cad9a0ef855128855a5",
@@ -101,13 +93,13 @@
     "src\\logic\\kb_builder.py": "aebddbccc563a97e2a085715aac77b428050c96918430f0ebc44f36a68505445",
     "src\\logic\\regions.py": "4be4bd95ecd685a549482213b3d4acb0ee9f3e0a543f6588a408f5216a8a1380",
     "src\\logic\\variables.py": "8d44a34460023b73a1830ee40259777514eb411a190855a74c917bc7cf223dd2",
-    "src\\main.py": "98ca3df7944e63ef9efcebf986d566d3625056b68d8df62fb149449fe4f4a60a",
+    "src\\main.py": "296d62c18304f08b7b039381df6afeaad9a09aba53493d3c0844c849db453e91",
     "src\\mock\\__init__.py": "617e27da231a413f4472aeb2f9d9f13f7c7e9aa4b8bc8d997ccf209cabdfde68",
     "src\\mock\\mock_backend.py": "7626a5d5dde081f925b6e81e500ccdb7f2f93d2943d89364e94ed5027b256e90",
     "src\\sat\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "src\\sat\\dpll.py": "0670d5d9326dff6c7389f3e148e2f15f1efcba5858a8a17f01148d76abe12d78",
     "src\\verification\\__init__.py": "b59c8d9e88384a91a3c086beb86a25cdd6979aa6fe6376cedaf0645308ee8a28",
-    "src\\verification\\experiments.py": "8b2bbee9c6141bd315e15d277e0772a65d5bfca4539958f69f11afb3af845c1f",
+    "src\\verification\\experiments.py": "97ecfc47416fdc688f26d07031cd240f10a8bbb6e8c2ebe64211581285eeb9a2",
     "src\\verification\\semantics.py": "30137d3be8554e74598de320d124f639683457040a16368ed3998b36d9551601"
   },
   "metric_definitions": {

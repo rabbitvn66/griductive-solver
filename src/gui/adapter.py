@@ -18,6 +18,7 @@ from ..contracts.models import PublicState, SATQueryTrace
 from .backend import AutoReply, AutoStatus, Check, HintReply, KBStats, PuzzleInfo, QueryRow, TraceStep, VerdictReply
 
 DEFAULT_DIR = Path(__file__).resolve().parents[2] / "data" / "puzzles"
+DEMO_ERROR_DIR = DEFAULT_DIR.parent / "demo_errors"
 
 
 class GameBackendAdapter:
@@ -43,7 +44,10 @@ class GameBackendAdapter:
     # ---------- Load / Restart ----------
     def puzzles(self) -> list[PuzzleInfo]:
         out = []
-        for f in sorted(self._dir.glob("*.json")):
+        paths = sorted(self._dir.glob("*.json"))
+        if self._dir.resolve() == DEFAULT_DIR.resolve():
+            paths += sorted(DEMO_ERROR_DIR.glob("*.json"))
+        for f in paths:
             try:
                 d = self._load_puzzle(str(f))
                 out.append(PuzzleInfo(str(f), d["puzzle_id"], d["size"], len(d["characters"]), clues=len(d["clues_by_id"])))
