@@ -63,6 +63,12 @@ Riêng `puzzle_06` có đủ cả chín loại. Hai puzzle lỗi cũ nằm tại
 để kiểm tra STUCK (duy nhất nghiệm nhưng không giải tuần tự được) và từ chối
 đầu vào nhiều nghiệm; chúng không nằm trong bộ thực nghiệm mặc định.
 
+GUI hiển thị thêm hai case demo trong `data/demo_errors` bên cạnh sáu puzzle:
+`demo_error_01_multiple_solutions` có nhiều nghiệm;
+`demo_error_02_false_clue` có clue trái với đáp án lưu trong file.
+Chọn từng case rồi bấm **Mở puzzle** để xem thông báo từ chối; ván đang chơi
+vẫn được giữ nguyên. Hai case này không thuộc bộ thực nghiệm mặc định.
+
 Kết quả:
 
 - `results.csv`: metrics và outcome cho từng puzzle/cấu hình/lần lặp.

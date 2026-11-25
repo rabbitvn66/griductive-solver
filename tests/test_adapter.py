@@ -32,6 +32,22 @@ def make_adapter(puzzle_dir=DATA, validator=True) -> GameBackendAdapter:
     return GameBackendAdapter(engine, agent, verifier, CNFEncoder, load_puzzle, v, puzzle_dir)
 
 
+@pytest.mark.parametrize("name,message", [
+    ("demo_error_01_multiple_solutions", "exactly one solution"),
+    ("demo_error_02_false_clue", "false under the stored solution"),
+])
+def test_demo_errors_are_listed_but_rejected_without_replacing_game(name, message):
+    backend = make_adapter(validator=False)
+    infos = backend.puzzles()
+    assert len(infos) == 8
+    info = next(info for info in infos if info.puzzle_id == name)
+    assert not info.error  # Schema passes, so the user can click Open.
+    before = backend.load(str(DATA / "puzzle_01.json"))
+    with pytest.raises(PuzzleValidationError, match=message):
+        backend.load(info.path)
+    assert backend._engine.get_public_state() == before
+
+
 def drive(be: GameBackendAdapter, path: str):
     be.load(path)
     steps, status = [], None
