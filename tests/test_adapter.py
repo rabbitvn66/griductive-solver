@@ -22,7 +22,7 @@ from src.main import load_default_solver, make_controller, make_session  # noqa:
 DATA = Path(__file__).resolve().parents[1] / "data" / "puzzles"
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 SOLVABLE = ["puzzle_01", "puzzle_02", "puzzle_03", "puzzle_04", "puzzle_05", "puzzle_06"]
-STUCK = ["puzzle_07_unsolvable"]
+STUCK = ["puzzle_07_unsolvable"]  # Unique, but not sequentially solvable.
 DEMO = ["demo_3x3", "demo_4x4", "demo_stuck_3x3", "gui_5x5_a", "gui_5x5_b"]  # fixtures của GUI (5x5 dự phòng cho bộ của TV2)
 
 
@@ -47,7 +47,7 @@ def drive(be: GameBackendAdapter, path: str):
 
 @pytest.mark.parametrize("name", SOLVABLE + STUCK + DEMO)
 def test_auto_step_matches_controller_run(name):
-    path = str((FIXTURES if name in DEMO else DATA) / f"{name}.json")
+    path = str((FIXTURES if name in DEMO + STUCK else DATA) / f"{name}.json")
     ref = make_controller(path, "step", load_default_solver).run()
     steps, status, last = drive(make_adapter(validator=False), path)
     assert status.value == ref.status.value
@@ -108,7 +108,7 @@ def test_puzzles_lists_files_and_load_rejects_bad_or_ambiguous(tmp_path):
     assert infos["bad"].error and infos["bad"].error_kind == "SchemaValidationError"
     be = make_adapter()
     with pytest.raises(PuzzleValidationError):
-        be.load(str(DATA / "puzzle_08_notunique.json"))
+        be.load(str(FIXTURES / "puzzle_08_notunique.json"))
     with pytest.raises(SchemaValidationError):
         be.load(str(tmp_path / "bad.json"))
 

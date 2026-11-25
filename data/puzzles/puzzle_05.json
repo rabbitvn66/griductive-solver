@@ -1,253 +1,453 @@
 {
   "puzzle_id": "puzzle_05",
-  "size": 4,
+  "size": 5,
   "characters": [
     {
       "cell_id": "A1",
-      "name": "Anya",
-      "profession": "Brewer",
+      "name": "Ada",
+      "profession": "Restorer",
       "status": "CRIMINAL",
       "clue_id": "CL_A1"
     },
     {
       "cell_id": "B1",
       "name": "Bea",
-      "profession": "Fitter",
-      "status": "CRIMINAL",
+      "profession": "Thợ may",
+      "status": "INNOCENT",
       "clue_id": "CL_B1"
     },
     {
       "cell_id": "C1",
-      "name": "Cole",
-      "profession": "Brewer",
-      "status": "CRIMINAL",
+      "name": "Bella",
+      "profession": "Guard",
+      "status": "INNOCENT",
       "clue_id": "CL_C1"
     },
     {
       "cell_id": "D1",
-      "name": "Dean",
-      "profession": "Artist",
+      "name": "Cashew",
+      "profession": "Làm vườn",
       "status": "CRIMINAL",
       "clue_id": "CL_D1"
     },
     {
-      "cell_id": "A2",
-      "name": "Emma",
-      "profession": "Host",
+      "cell_id": "E1",
+      "name": "Dean",
+      "profession": "Leader",
       "status": "INNOCENT",
+      "clue_id": "CL_E1"
+    },
+    {
+      "cell_id": "A2",
+      "name": "Evan",
+      "profession": "Vendor",
+      "status": "CRIMINAL",
       "clue_id": "CL_A2"
     },
     {
       "cell_id": "B2",
-      "name": "Franz",
-      "profession": "Judge",
-      "status": "CRIMINAL",
+      "name": "Finn",
+      "profession": "Thợ làm bánh",
+      "status": "INNOCENT",
       "clue_id": "CL_B2"
     },
     {
       "cell_id": "C2",
-      "name": "Grant",
-      "profession": "Fitter",
-      "status": "CRIMINAL",
+      "name": "Franz",
+      "profession": "Thợ may",
+      "status": "INNOCENT",
       "clue_id": "CL_C2"
     },
     {
       "cell_id": "D2",
-      "name": "Hazel",
-      "profession": "Fitter",
+      "name": "Hannah",
+      "profession": "Painter",
       "status": "CRIMINAL",
       "clue_id": "CL_D2"
     },
     {
+      "cell_id": "E2",
+      "name": "Hazel",
+      "profession": "Vendor",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E2"
+    },
+    {
       "cell_id": "A3",
-      "name": "Ike",
-      "profession": "Judge",
+      "name": "Ian",
+      "profession": "Brewer",
       "status": "INNOCENT",
       "clue_id": "CL_A3"
     },
     {
       "cell_id": "B3",
-      "name": "Jade",
-      "profession": "Taster",
-      "status": "INNOCENT",
+      "name": "Ike",
+      "profession": "Thợ gốm",
+      "status": "CRIMINAL",
       "clue_id": "CL_B3"
     },
     {
       "cell_id": "C3",
-      "name": "Karl",
-      "profession": "Brewer",
-      "status": "CRIMINAL",
+      "name": "Jade",
+      "profession": "Họa sĩ",
+      "status": "INNOCENT",
       "clue_id": "CL_C3"
     },
     {
       "cell_id": "D3",
-      "name": "Lucy",
-      "profession": "Artist",
+      "name": "James",
+      "profession": "Painter",
       "status": "CRIMINAL",
       "clue_id": "CL_D3"
     },
     {
+      "cell_id": "E3",
+      "name": "Jonas",
+      "profession": "Phi công",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E3"
+    },
+    {
       "cell_id": "A4",
-      "name": "Milo",
-      "profession": "Taster",
+      "name": "Karl",
+      "profession": "Giáo viên",
       "status": "INNOCENT",
       "clue_id": "CL_A4"
     },
     {
       "cell_id": "B4",
-      "name": "Nina",
-      "profession": "Taster",
-      "status": "INNOCENT",
+      "name": "Milo",
+      "profession": "Nhạc công",
+      "status": "CRIMINAL",
       "clue_id": "CL_B4"
     },
     {
       "cell_id": "C4",
-      "name": "Otis",
-      "profession": "Fitter",
+      "name": "Ned",
+      "profession": "Thủ thư",
       "status": "INNOCENT",
       "clue_id": "CL_C4"
     },
     {
       "cell_id": "D4",
-      "name": "Paul",
-      "profession": "Host",
+      "name": "Nina",
+      "profession": "Nhạc công",
       "status": "INNOCENT",
       "clue_id": "CL_D4"
+    },
+    {
+      "cell_id": "E4",
+      "name": "Noah",
+      "profession": "Clerk",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E4"
+    },
+    {
+      "cell_id": "A5",
+      "name": "Nutmeg",
+      "profession": "Taster",
+      "status": "CRIMINAL",
+      "clue_id": "CL_A5"
+    },
+    {
+      "cell_id": "B5",
+      "name": "Olive",
+      "profession": "Thợ may",
+      "status": "INNOCENT",
+      "clue_id": "CL_B5"
+    },
+    {
+      "cell_id": "C5",
+      "name": "Pip",
+      "profession": "Coach",
+      "status": "INNOCENT",
+      "clue_id": "CL_C5"
+    },
+    {
+      "cell_id": "D5",
+      "name": "Pudding",
+      "profession": "Fitter",
+      "status": "CRIMINAL",
+      "clue_id": "CL_D5"
+    },
+    {
+      "cell_id": "E5",
+      "name": "Sesame",
+      "profession": "Thợ mộc",
+      "status": "CRIMINAL",
+      "clue_id": "CL_E5"
     }
   ],
   "clues": [
     {
-      "clue_id": "CL_A1",
-      "type": "FLAVOR",
-      "text": "Ấm trà đã đặt bàn rồi. Tôi thật khâm phục sự tận tâm của nó với trà."
+      "type": "PARITY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "A4"
+      },
+      "parity": "ODD",
+      "clue_id": "CL_A1"
     },
     {
-      "clue_id": "CL_B1",
-      "type": "FLAVOR",
-      "text": "Tôi đã sửa nắp ấm. Giờ trông nó đã sẵn sàng gọi món."
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "A2",
+          "B2",
+          "A3"
+        ]
+      },
+      "k": 2,
+      "clue_id": "CL_B1"
     },
     {
-      "clue_id": "CL_C1",
-      "type": "FLAVOR",
-      "text": "Vị khách mới nhất quyết đòi được hâm nóng trước khi ngồi xuống."
+      "type": "AT_LEAST",
+      "region": {
+        "type": "COLUMN",
+        "index": "E"
+      },
+      "k": 3,
+      "clue_id": "CL_C1"
     },
     {
-      "clue_id": "CL_D1",
-      "type": "FLAVOR",
-      "text": "Bức chân dung trên thực đơn khiến chiếc ấm trà trông thật sang trọng."
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "E1",
+          "C3"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_D1"
     },
     {
-      "clue_id": "CL_A2",
-      "type": "FLAVOR",
-      "text": "Một bàn cho ấm trà à? Được chứ. Nó có mang theo tách không?"
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "D4",
+          "C5"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_E1"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "E1"
+      },
+      "k": 3,
+      "clue_id": "CL_A2"
+    },
+    {
+      "type": "SAME",
+      "cells": [
+        "E2",
+        "D5"
+      ],
+      "clue_id": "CL_B2"
     },
     {
       "type": "AT_MOST",
       "region": {
         "type": "EXPLICIT",
         "cells": [
-          "A3",
+          "C2",
           "B3",
           "A4",
           "C4",
-          "D4"
+          "B5",
+          "C5"
         ]
       },
-      "k": 0,
-      "clue_id": "CL_B2"
+      "k": 1,
+      "clue_id": "CL_C2"
     },
     {
-      "clue_id": "CL_C2",
-      "type": "SAME",
-      "cells": [
-        "B2",
-        "C3"
-      ]
-    },
-    {
-      "clue_id": "CL_D2",
-      "type": "SAME",
-      "cells": [
-        "C1",
-        "D3"
-      ]
-    },
-    {
-      "clue_id": "CL_A3",
-      "type": "EXACTLY",
-      "k": 4,
-      "region": {
-        "type": "NEIGHBORS",
-        "cell": "C3"
-      }
-    },
-    {
-      "clue_id": "CL_B3",
-      "type": "DIFFERENT",
-      "cells": [
-        "B1",
-        "A2"
-      ]
-    },
-    {
-      "clue_id": "CL_C3",
-      "type": "FLAVOR",
-      "text": "Tôi vừa phục vụ trà cho một chiếc ấm trà. Về mặt nghề nghiệp, chuyện này thật khó hiểu."
-    },
-    {
-      "clue_id": "CL_D3",
       "type": "AT_LEAST",
-      "k": 3,
       "region": {
         "type": "EXPLICIT",
         "cells": [
           "A1",
-          "B1",
-          "C2",
-          "A4"
+          "B3",
+          "D3",
+          "A4",
+          "C4"
         ]
-      }
-    },
-    {
-      "clue_id": "CL_A4",
-      "type": "FLAVOR",
-      "text": "Tôi gợi ý một loại trà hoa. Chiếc ấm lại thích thứ đang có sẵn trong bụng mình hơn."
-    },
-    {
-      "clue_id": "CL_B4",
-      "type": "FLAVOR",
-      "text": "Nhận xét của nó về hương vị rất ngắn gọn: 'Xin châm thêm.'"
-    },
-    {
-      "clue_id": "CL_C4",
-      "type": "COUNT_COMPARE",
-      "left_region": {
-        "type": "ROW",
-        "index": 1
       },
-      "operator": "GT",
-      "right_region": {
-        "type": "ROW",
-        "index": 2
-      }
+      "k": 3,
+      "clue_id": "CL_D2"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "D1"
+      },
+      "k": 2,
+      "clue_id": "CL_E2"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "B1",
+          "C1",
+          "A2",
+          "D2",
+          "C4",
+          "D5"
+        ]
+      },
+      "k": 2,
+      "clue_id": "CL_A3"
     },
     {
       "type": "PARITY",
       "region": {
         "type": "EXPLICIT",
         "cells": [
-          "A2",
-          "A3",
-          "B3",
-          "B4",
-          "D4"
+          "D2",
+          "E5"
         ]
       },
       "parity": "EVEN",
+      "clue_id": "CL_B3"
+    },
+    {
+      "type": "SAME",
+      "cells": [
+        "B2",
+        "B1"
+      ],
+      "clue_id": "CL_C3"
+    },
+    {
+      "type": "DIFFERENT",
+      "cells": [
+        "A2",
+        "B5"
+      ],
+      "clue_id": "CL_D3"
+    },
+    {
+      "type": "DIFFERENT",
+      "cells": [
+        "C5",
+        "E2"
+      ],
+      "clue_id": "CL_E3"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "A4"
+      },
+      "k": 3,
+      "clue_id": "CL_A4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "ROW",
+        "index": 3
+      },
+      "k": 3,
+      "clue_id": "CL_B4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "D1",
+          "D2",
+          "D5"
+        ]
+      },
+      "k": 3,
+      "clue_id": "CL_C4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "COLUMN",
+        "index": "E"
+      },
+      "k": 4,
       "clue_id": "CL_D4"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "ROW",
+        "index": 2
+      },
+      "k": 3,
+      "clue_id": "CL_E4"
+    },
+    {
+      "type": "FACT",
+      "cell": "E1",
+      "status": "INNOCENT",
+      "clue_id": "CL_A5"
+    },
+    {
+      "type": "FACT",
+      "cell": "A2",
+      "status": "CRIMINAL",
+      "clue_id": "CL_B5"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C2",
+          "B4",
+          "C4",
+          "A5",
+          "C5"
+        ]
+      },
+      "k": 2,
+      "clue_id": "CL_C5"
+    },
+    {
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "C3",
+          "B5"
+        ]
+      },
+      "k": 0,
+      "clue_id": "CL_D5"
+    },
+    {
+      "type": "AT_LEAST",
+      "region": {
+        "type": "NEIGHBORS",
+        "cell": "B5"
+      },
+      "k": 2,
+      "clue_id": "CL_E5"
     }
   ],
   "initial_revealed": [
-    "B2"
+    "B1",
+    "D5"
   ]
 }

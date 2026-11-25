@@ -10,13 +10,19 @@ from src.contracts.errors import InvalidActionError, PuzzleValidationError
 from src.contracts.models import CharacterPublic, PublicState, VerdictResult
 from src.game.loader import load_puzzle
 from src.logic.regions import parse_cell
-from src.game.validator import validate_clue_truth
+from src.game.validator import validate_clue_truth, validate_unique_solution
 from src.verification.semantics import SemanticEvaluator
 
 
 class GameEngine:
-    def __init__(self, verifier=None):
+    def __init__(self, verifier=None, check_uniqueness=None):
+        """Inject the offline checker from the composition root.
+
+        The optional form supports isolated engine tests without a SAT backend;
+        production sessions always supply a dedicated uniqueness checker.
+        """
         self._verifier = verifier
+        self._check_uniqueness = check_uniqueness
         self._puzzle = None
         self._by_cell: dict = {}
         self._reveal_order: list[str] = []
@@ -30,6 +36,8 @@ class GameEngine:
     def load(self, puzzle_path: str) -> PublicState:
         puzzle = load_puzzle(puzzle_path)
         validate_clue_truth(puzzle, SemanticEvaluator())
+        if self._check_uniqueness is not None:
+            validate_unique_solution(puzzle, self._check_uniqueness)
         self._puzzle = puzzle
         self._by_cell = {c["cell_id"]: c for c in self._puzzle["characters"]}
         return self.restart()

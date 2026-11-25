@@ -55,6 +55,7 @@ def _run_worker(path, variant, mode, repeat, connection):
     from src.agent.uniqueness import PuzzleValidator
     from src.agent.verifier import EntailmentVerdictVerifier
     from src.contracts.enums import VerdictOutcome
+    from src.contracts.errors import PuzzleValidationError
     from src.controller.controller import AutoSolveController
     from src.game.engine import GameEngine
     from src.game.loader import load_puzzle
@@ -123,24 +124,23 @@ def _run_worker(path, variant, mode, repeat, connection):
         publish()
         shortcut = variant == "shortcut"
         verifier = EntailmentVerdictVerifier(MeasuredEncoder, MeasuredSolver("verifier"), shortcut)
-        engine = MeasuredEngine(verifier)
-        agent = LogicAgent(MeasuredEncoder, MeasuredSolver("agent"), shortcut)
-        initial = engine.load(path)  # schema and truth checks, before gameplay
-        MeasuredEncoder(initial.size).build_kb(initial)
         validator = PuzzleValidator(CNFEncoder, DPLLSolver())
-        if not validator.check_uniqueness(list(full["clues_by_id"].values()), full["size"]):
-            row.outcome, row.error = "INVALID", "Complete clue set does not have exactly one solution"
-        else:
-            row.validation_ms = (perf_counter() - started) * 1000
-            solving_started = perf_counter()
-            result = MeasuredController(engine, agent, mode, verifier).run()
-            row.solve_runtime_ms = result.metrics.runtime_ms
-            row.reveal_waves = result.metrics.waves
-            row.deduction_steps = result.metrics.steps
-            row.outcome, row.error = result.status.value, result.error
-            # Include the final KB, even when no further deduction query is made.
-            MeasuredEncoder(result.final_state.size).build_kb(result.final_state)
-            trace = result.to_dict()
+        engine = MeasuredEngine(verifier, check_uniqueness=validator.check_uniqueness)
+        agent = LogicAgent(MeasuredEncoder, MeasuredSolver("agent"), shortcut)
+        initial = engine.load(path)  # schema, truth and uniqueness, before gameplay
+        MeasuredEncoder(initial.size).build_kb(initial)
+        row.validation_ms = (perf_counter() - started) * 1000
+        solving_started = perf_counter()
+        result = MeasuredController(engine, agent, mode, verifier).run()
+        row.solve_runtime_ms = result.metrics.runtime_ms
+        row.reveal_waves = result.metrics.waves
+        row.deduction_steps = result.metrics.steps
+        row.outcome, row.error = result.status.value, result.error
+        # Include the final KB, even when no further deduction query is made.
+        MeasuredEncoder(result.final_state.size).build_kb(result.final_state)
+        trace = result.to_dict()
+    except PuzzleValidationError as exc:
+        row.outcome, row.error = "INVALID", f"{type(exc).__name__}: {exc}"
     except Exception as exc:
         row.outcome, row.error = "ERROR", f"{type(exc).__name__}: {exc}"
     finally:
