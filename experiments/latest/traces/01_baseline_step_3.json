@@ -4,13 +4,13 @@
     "size": 3,
     "primary_vars": 9,
     "auxiliary_vars": 0,
-    "cnf_clauses": 79,
+    "cnf_clauses": 82,
     "sat_calls": 50,
     "decisions": 0,
     "propagations": 324,
     "backtracks": 0,
     "deduction_steps": 7,
-    "runtime_ms": 250.62960002105683,
+    "runtime_ms": 393.07270001154393,
     "outcome": "SOLVED",
     "variant": "baseline",
     "mode": "step",
@@ -19,8 +19,8 @@
     "agent_sat_calls": 31,
     "verifier_sat_calls": 19,
     "reveal_waves": 7,
-    "solve_runtime_ms": 17.988500010687858,
-    "validation_ms": 5.004399979952723
+    "solve_runtime_ms": 11.88840001123026,
+    "validation_ms": 2.538600005209446
   },
   "trace": {
     "puzzle_id": "puzzle_02",
@@ -46,7 +46,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.14109996845945716
+              "runtime_ms": 0.06019999273121357
             }
           },
           {
@@ -58,7 +58,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.06620003841817379
+              "runtime_ms": 0.05560001591220498
             }
           },
           {
@@ -70,7 +70,7 @@
               "decisions": 0,
               "propagations": 2,
               "backtracks": 0,
-              "runtime_ms": 0.01379998866468668
+              "runtime_ms": 0.011699972674250603
             }
           }
         ],
@@ -93,7 +93,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.08460000390186906
+              "runtime_ms": 0.025900022592395544
             }
           },
           {
@@ -105,7 +105,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.07420004112645984
+              "runtime_ms": 0.023100001271814108
             }
           },
           {
@@ -117,7 +117,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.05019997479394078
+              "runtime_ms": 0.02139998832717538
             }
           },
           {
@@ -129,7 +129,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.05040003452450037
+              "runtime_ms": 0.02139998832717538
             }
           },
           {
@@ -141,7 +141,7 @@
               "decisions": 0,
               "propagations": 3,
               "backtracks": 0,
-              "runtime_ms": 0.013999990187585354
+              "runtime_ms": 0.003600027412176132
             }
           }
         ],
@@ -165,7 +165,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.13649999164044857
+              "runtime_ms": 0.08440000237897038
             }
           },
           {
@@ -177,7 +177,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.10950001887977123
+              "runtime_ms": 0.07289997301995754
             }
           },
           {
@@ -189,7 +189,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.11699995957314968
+              "runtime_ms": 0.0771000050008297
             }
           },
           {
@@ -201,7 +201,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.10579999070614576
+              "runtime_ms": 0.05789997521787882
             }
           },
           {
@@ -213,7 +213,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.030800001695752144
+              "runtime_ms": 0.015300000086426735
             }
           }
         ],
@@ -238,7 +238,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.19589997828006744
+              "runtime_ms": 0.08299999171867967
             }
           },
           {
@@ -250,7 +250,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.2598999999463558
+              "runtime_ms": 0.08579995483160019
             }
           },
           {
@@ -262,7 +262,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.16589998267591
+              "runtime_ms": 0.07150002056732774
             }
           },
           {
@@ -274,7 +274,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.12209999840706587
+              "runtime_ms": 0.07930002175271511
             }
           },
           {
@@ -286,7 +286,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.12929999502375722
+              "runtime_ms": 0.10359997395426035
             }
           },
           {
@@ -298,7 +298,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.109999964479357
+              "runtime_ms": 0.14139997074380517
             }
           },
           {
@@ -310,7 +310,7 @@
               "decisions": 0,
               "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.012299977242946625
+              "runtime_ms": 0.017000013031065464
             }
           }
         ],
@@ -336,7 +336,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.05390000296756625
+              "runtime_ms": 0.06470002699643373
             }
           },
           {
@@ -348,7 +348,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.05080003757029772
+              "runtime_ms": 0.06280001252889633
             }
           },
           {
@@ -360,7 +360,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.05339999916031957
+              "runtime_ms": 0.06530003156512976
             }
           },
           {
@@ -372,7 +372,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.05069997860118747
+              "runtime_ms": 0.07589999586343765
             }
           },
           {
@@ -384,7 +384,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.05189998773857951
+              "runtime_ms": 0.051499984692782164
             }
           },
           {
@@ -396,7 +396,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.05100003909319639
+              "runtime_ms": 0.13910001143813133
             }
           },
           {
@@ -408,7 +408,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.00589998671784997
+              "runtime_ms": 0.018099963199347258
             }
           }
         ],
@@ -435,7 +435,7 @@
               "decisions": 0,
               "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.05709996912628412
+              "runtime_ms": 0.05959998816251755
             }
           },
           {
@@ -447,7 +447,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.019000028260052204
+              "runtime_ms": 0.01910002902150154
             }
           }
         ],
@@ -475,7 +475,7 @@
               "decisions": 0,
               "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.05540001438930631
+              "runtime_ms": 0.05830003647133708
             }
           },
           {
@@ -487,7 +487,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.018700025975704193
+              "runtime_ms": 0.007199996616691351
             }
           }
         ],
@@ -552,18 +552,18 @@
         "decisions": 0,
         "propagations": 204,
         "backtracks": 0,
-        "solver_ms": 2.457299968227744
+        "solver_ms": 1.7336999881081283
       },
       "verifier": {
         "sat_calls": 19,
         "decisions": 0,
         "propagations": 120,
         "backtracks": 0,
-        "solver_ms": 0.9217000333592296
+        "solver_ms": 0.6350999465212226
       },
       "steps": 7,
       "waves": 7,
-      "runtime_ms": 17.988500010687858
+      "runtime_ms": 11.88840001123026
     }
   }
 }

@@ -128,7 +128,7 @@ def test_suite_keeps_same_inputs_and_all_failure_outcomes(tmp_path, monkeypatch)
 def test_nonunique_puzzle_is_retained_as_invalid():
     from pathlib import Path
     from src.verification.experiments import run_case
-    path = Path(__file__).resolve().parents[1]/"data/puzzles/puzzle_08_notunique.json"
+    path = Path(__file__).resolve().parent/"fixtures/puzzle_08_notunique.json"
     row = run_case(path)
     assert row.outcome == "INVALID" and row.size == 3
     assert row.sat_calls == 0 and row.error

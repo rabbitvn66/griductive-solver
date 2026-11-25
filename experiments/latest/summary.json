@@ -3,56 +3,48 @@
     "variant": "baseline",
     "mode": "step",
     "outcomes": {
-      "SOLVED": 18,
-      "STUCK": 3,
-      "INVALID": 3
+      "SOLVED": 18
     },
-    "total_sat_calls": 1605,
-    "total_decisions": 2247,
-    "total_propagations": 14169,
-    "total_backtracks": 471,
-    "median_solve_runtime_ms_solved": 21.674799994798377
+    "total_sat_calls": 2580,
+    "total_decisions": 8007,
+    "total_propagations": 35094,
+    "total_backtracks": 3978,
+    "median_solve_runtime_ms_solved": 80.25569998426363
   },
   {
     "variant": "baseline",
     "mode": "wave",
     "outcomes": {
-      "SOLVED": 18,
-      "STUCK": 3,
-      "INVALID": 3
+      "SOLVED": 18
     },
-    "total_sat_calls": 1176,
-    "total_decisions": 1332,
-    "total_propagations": 9975,
-    "total_backtracks": 669,
-    "median_solve_runtime_ms_solved": 17.305550019955263
+    "total_sat_calls": 2199,
+    "total_decisions": 7140,
+    "total_propagations": 27999,
+    "total_backtracks": 4779,
+    "median_solve_runtime_ms_solved": 42.66129998723045
   },
   {
     "variant": "shortcut",
     "mode": "step",
     "outcomes": {
-      "SOLVED": 18,
-      "STUCK": 3,
-      "INVALID": 3
+      "SOLVED": 18
     },
-    "total_sat_calls": 1107,
-    "total_decisions": 1413,
-    "total_propagations": 10116,
-    "total_backtracks": 456,
-    "median_solve_runtime_ms_solved": 16.547850013012066
+    "total_sat_calls": 1692,
+    "total_decisions": 4941,
+    "total_propagations": 23478,
+    "total_backtracks": 2772,
+    "median_solve_runtime_ms_solved": 49.51325000729412
   },
   {
     "variant": "shortcut",
     "mode": "wave",
     "outcomes": {
-      "SOLVED": 18,
-      "STUCK": 3,
-      "INVALID": 3
+      "SOLVED": 18
     },
-    "total_sat_calls": 819,
-    "total_decisions": 1005,
-    "total_propagations": 7173,
-    "total_backtracks": 615,
-    "median_solve_runtime_ms_solved": 16.287449980154634
+    "total_sat_calls": 1401,
+    "total_decisions": 4530,
+    "total_propagations": 18372,
+    "total_backtracks": 3333,
+    "median_solve_runtime_ms_solved": 43.03339999751188
   }
 ]

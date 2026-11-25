@@ -4,13 +4,13 @@
     "size": 3,
     "primary_vars": 9,
     "auxiliary_vars": 0,
-    "cnf_clauses": 41,
+    "cnf_clauses": 45,
     "sat_calls": 38,
     "decisions": 22,
-    "propagations": 242,
+    "propagations": 244,
     "backtracks": 13,
     "deduction_steps": 8,
-    "runtime_ms": 227.7887999662198,
+    "runtime_ms": 282.4432999477722,
     "outcome": "SOLVED",
     "variant": "shortcut",
     "mode": "step",
@@ -19,8 +19,8 @@
     "agent_sat_calls": 22,
     "verifier_sat_calls": 16,
     "reveal_waves": 8,
-    "solve_runtime_ms": 8.830800012219697,
-    "validation_ms": 2.116899995598942
+    "solve_runtime_ms": 12.90470000822097,
+    "validation_ms": 2.080499951262027
   },
   "trace": {
     "puzzle_id": "puzzle_01",
@@ -45,7 +45,7 @@
               "decisions": 0,
               "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.012499978765845299
+              "runtime_ms": 0.011699972674250603
             }
           },
           {
@@ -57,7 +57,7 @@
               "decisions": 0,
               "propagations": 1,
               "backtracks": 0,
-              "runtime_ms": 0.004699977580457926
+              "runtime_ms": 0.004499976057559252
             }
           }
         ],
@@ -79,7 +79,7 @@
               "decisions": 0,
               "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.020499981474131346
+              "runtime_ms": 0.015099998563528061
             }
           },
           {
@@ -91,7 +91,7 @@
               "decisions": 0,
               "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.017000013031065464
+              "runtime_ms": 0.01610000617802143
             }
           },
           {
@@ -103,7 +103,7 @@
               "decisions": 0,
               "propagations": 2,
               "backtracks": 0,
-              "runtime_ms": 0.007800001185387373
+              "runtime_ms": 0.006699992809444666
             }
           }
         ],
@@ -126,7 +126,7 @@
               "decisions": 5,
               "propagations": 8,
               "backtracks": 3,
-              "runtime_ms": 0.08829997386783361
+              "runtime_ms": 0.0906999921426177
             }
           },
           {
@@ -138,7 +138,7 @@
               "decisions": 5,
               "propagations": 8,
               "backtracks": 3,
-              "runtime_ms": 0.09550002869218588
+              "runtime_ms": 0.11170003563165665
             }
           },
           {
@@ -150,7 +150,7 @@
               "decisions": 2,
               "propagations": 7,
               "backtracks": 2,
-              "runtime_ms": 0.038300000596791506
+              "runtime_ms": 0.026300025638192892
             }
           }
         ],
@@ -174,7 +174,7 @@
               "decisions": 1,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.04309997893869877
+              "runtime_ms": 0.03920000744983554
             }
           },
           {
@@ -186,7 +186,7 @@
               "decisions": 1,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.03330002073198557
+              "runtime_ms": 0.033699965570122004
             }
           },
           {
@@ -198,7 +198,7 @@
               "decisions": 0,
               "propagations": 5,
               "backtracks": 0,
-              "runtime_ms": 0.007300055585801601
+              "runtime_ms": 0.00689999433234334
             }
           }
         ],
@@ -223,7 +223,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.022899999748915434
+              "runtime_ms": 0.023500004317611456
             }
           },
           {
@@ -235,7 +235,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.019400031305849552
+              "runtime_ms": 0.021400046534836292
             }
           },
           {
@@ -245,9 +245,9 @@
             "result": "UNSAT",
             "stats": {
               "decisions": 0,
-              "propagations": 5,
+              "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.006099988240748644
+              "runtime_ms": 0.006700051017105579
             }
           }
         ],
@@ -273,7 +273,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.021700048819184303
+              "runtime_ms": 0.02729997504502535
             }
           },
           {
@@ -285,7 +285,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.01910002902150154
+              "runtime_ms": 0.027500034775584936
             }
           },
           {
@@ -297,7 +297,7 @@
               "decisions": 0,
               "propagations": 6,
               "backtracks": 0,
-              "runtime_ms": 0.007399998139590025
+              "runtime_ms": 0.00890000956133008
             }
           }
         ],
@@ -324,7 +324,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.021600048057734966
+              "runtime_ms": 0.038700003642588854
             }
           },
           {
@@ -336,7 +336,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.019700033590197563
+              "runtime_ms": 0.029499991796910763
             }
           },
           {
@@ -348,7 +348,7 @@
               "decisions": 0,
               "propagations": 7,
               "backtracks": 0,
-              "runtime_ms": 0.008400005754083395
+              "runtime_ms": 0.012399978004395962
             }
           }
         ],
@@ -376,7 +376,7 @@
               "decisions": 0,
               "propagations": 9,
               "backtracks": 0,
-              "runtime_ms": 0.024500011932104826
+              "runtime_ms": 0.054100004490464926
             }
           },
           {
@@ -388,7 +388,7 @@
               "decisions": 0,
               "propagations": 8,
               "backtracks": 0,
-              "runtime_ms": 0.009800016414374113
+              "runtime_ms": 0.020799983758479357
             }
           }
         ],
@@ -458,20 +458,20 @@
       "agent": {
         "sat_calls": 22,
         "decisions": 14,
-        "propagations": 143,
+        "propagations": 144,
         "backtracks": 8,
-        "solver_ms": 0.5489002214744687
+        "solver_ms": 0.6334000499919057
       },
       "verifier": {
         "sat_calls": 16,
         "decisions": 8,
-        "propagations": 99,
+        "propagations": 100,
         "backtracks": 5,
-        "solver_ms": 0.36299991188570857
+        "solver_ms": 0.4626999143511057
       },
       "steps": 8,
       "waves": 8,
-      "runtime_ms": 8.830800012219697
+      "runtime_ms": 12.90470000822097
     }
   }
 }

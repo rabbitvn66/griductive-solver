@@ -47,7 +47,8 @@ def test_agent_and_verifier_get_separate_solvers_so_metrics_do_not_mix(tmp_path)
     out = io.StringIO()
     code = run([write_puzzle(PUZZLE_A, tmp_path / "a.json")],
                solver_factory=factory, encoder_factory=FakeEncoder, out=out)
-    verifier_solver, agent_solver = created                # thứ tự tạo: verifier rồi agent
+    verifier_solver, agent_solver, validation_solver = created
+    assert validation_solver.call_count == 2
     assert code == 0 and verifier_solver is not agent_solver
     assert verifier_solver.call_count > 0 and agent_solver.call_count > 0
     assert (f"SAT call agent={agent_solver.call_count} "
@@ -69,10 +70,10 @@ def test_both_modes_solve_and_report_their_mode(tmp_path, mode):
         assert "3 wave" in text
 
 
-def test_stuck_puzzle_exits_one_and_is_not_reported_as_solved(tmp_path):
+def test_nonunique_puzzle_is_rejected_without_check_flag(tmp_path):
     code, text = cli([write_puzzle(PUZZLE_STUCK, tmp_path / "s.json")])
-    assert code == 1
-    assert "STUCK" in text and "SOLVED" not in text
+    assert code == EXIT_SETUP_ERROR
+    assert "exactly one solution" in text and "STUCK" not in text
 
 
 def test_false_initial_clue_is_rejected_before_solving(tmp_path):

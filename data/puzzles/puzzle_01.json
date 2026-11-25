@@ -108,13 +108,15 @@
     },
     {
       "clue_id": "CL_A2",
-      "type": "FLAVOR",
-      "text": "Tôi đã sơn một ô đỗ xe. Thật ra, chỉ cần một con tem là đủ chỗ rồi."
+      "type": "FACT",
+      "cell": "C2",
+      "status": "CRIMINAL"
     },
     {
       "clue_id": "CL_B2",
-      "type": "FLAVOR",
-      "text": "Nó làm phẳng mặt băng rất đẹp, miễn là tảng băng vừa trong hộp cơm."
+      "type": "FACT",
+      "cell": "B3",
+      "status": "CRIMINAL"
     },
     {
       "type": "AT_LEAST",
@@ -132,13 +134,15 @@
     },
     {
       "clue_id": "CL_A3",
-      "type": "FLAVOR",
-      "text": "Xin chào đón thành viên nhỏ bé nhất của đội bảo trì."
+      "type": "FACT",
+      "cell": "A1",
+      "status": "CRIMINAL"
     },
     {
       "clue_id": "CL_B3",
-      "type": "FLAVOR",
-      "text": "Tôi dạy trượt băng. Chiếc mô hình này vừa xin học riêng."
+      "type": "FACT",
+      "cell": "C1",
+      "status": "CRIMINAL"
     },
     {
       "clue_id": "CL_C3",

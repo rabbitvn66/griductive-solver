@@ -6,8 +6,8 @@ Hai thuộc tính khác nhau (contract §19.5):
   UNIQUE_SOLUTION        toàn bộ clue có đúng một nghiệm.
   SEQUENTIALLY_SOLVABLE  từ trạng thái ban đầu giải được không đoán tới khi SOLVED.
 
-Chỉ dùng trong pipeline kiểm định puzzle trước khi chơi. Gameplay không được gọi
-(contract §12, §19.3): check_uniqueness nhận TOÀN BỘ clue, kể cả clue chưa lật.
+Dùng trước khi chơi, bao gồm callback được composition root tiêm vào Engine.load.
+Agent gameplay không gọi kiểm định này: nó nhận TOÀN BỘ clue, kể cả clue chưa lật.
 
 Module này không import Game Engine hay Controller. check_sequentially_solvable
 nhận một auto_solver_factory từ ngoài, nên validator không bao giờ tự đọc dữ liệu
