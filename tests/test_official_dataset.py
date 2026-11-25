@@ -21,6 +21,7 @@ def test_official_dataset_sizes_ids_and_clue_coverage():
     for path, puzzle in zip(paths, puzzles):
         assert puzzle["puzzle_id"] == path.stem
         assert sum(c.type == "FLAVOR" for c in puzzle["clues_by_id"].values()) <= 1
+        assert sum(c.type == "FACT" for c in puzzle["clues_by_id"].values()) <= 1
     assert any(p["size"] == 5 and {c.type for c in p["clues_by_id"].values()} == kinds
                for p in puzzles)
 

@@ -404,10 +404,12 @@
       "clue_id": "CL_A5"
     },
     {
-      "type": "FACT",
-      "cell": "A2",
-      "status": "CRIMINAL",
-      "clue_id": "CL_B5"
+      "clue_id": "CL_B5",
+      "type": "DIFFERENT",
+      "cells": [
+        "A2",
+        "B1"
+      ]
     },
     {
       "type": "EXACTLY",

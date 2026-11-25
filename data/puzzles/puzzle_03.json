@@ -174,21 +174,37 @@
     },
     {
       "clue_id": "CL_C2",
-      "type": "FACT",
-      "cell": "B3",
-      "status": "CRIMINAL"
+      "type": "DIFFERENT",
+      "cells": [
+        "B3",
+        "D4"
+      ]
     },
     {
       "clue_id": "CL_D2",
-      "type": "FACT",
-      "cell": "D3",
-      "status": "CRIMINAL"
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "B1",
+          "D3"
+        ]
+      },
+      "k": 2
     },
     {
       "clue_id": "CL_A3",
-      "type": "FACT",
-      "cell": "B4",
-      "status": "CRIMINAL"
+      "type": "PARITY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "B1",
+          "B4"
+        ]
+      },
+      "parity": "EVEN"
     },
     {
       "clue_id": "CL_B3",
@@ -209,9 +225,22 @@
     },
     {
       "clue_id": "CL_D3",
-      "type": "FACT",
-      "cell": "D4",
-      "status": "INNOCENT"
+      "type": "COUNT_COMPARE",
+      "operator": "EQ",
+      "left_region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "D4"
+        ]
+      },
+      "right_region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "B1",
+          "B2"
+        ]
+      }
     },
     {
       "clue_id": "CL_A4",
@@ -243,9 +272,11 @@
     },
     {
       "clue_id": "CL_C4",
-      "type": "FACT",
-      "cell": "B1",
-      "status": "INNOCENT"
+      "type": "SAME",
+      "cells": [
+        "B1",
+        "D4"
+      ]
     },
     {
       "clue_id": "CL_D4",
