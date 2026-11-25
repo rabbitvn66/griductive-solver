@@ -5,11 +5,11 @@
     "outcomes": {
       "SOLVED": 18
     },
-    "total_sat_calls": 2580,
-    "total_decisions": 8007,
-    "total_propagations": 35094,
-    "total_backtracks": 3978,
-    "median_solve_runtime_ms_solved": 80.25569998426363
+    "total_sat_calls": 2526,
+    "total_decisions": 7755,
+    "total_propagations": 35058,
+    "total_backtracks": 4038,
+    "median_solve_runtime_ms_solved": 64.49149997206405
   },
   {
     "variant": "baseline",
@@ -19,9 +19,9 @@
     },
     "total_sat_calls": 2199,
     "total_decisions": 7140,
-    "total_propagations": 27999,
+    "total_propagations": 28011,
     "total_backtracks": 4779,
-    "median_solve_runtime_ms_solved": 42.66129998723045
+    "median_solve_runtime_ms_solved": 41.557550022844225
   },
   {
     "variant": "shortcut",
@@ -29,11 +29,11 @@
     "outcomes": {
       "SOLVED": 18
     },
-    "total_sat_calls": 1692,
-    "total_decisions": 4941,
-    "total_propagations": 23478,
-    "total_backtracks": 2772,
-    "median_solve_runtime_ms_solved": 49.51325000729412
+    "total_sat_calls": 1665,
+    "total_decisions": 4827,
+    "total_propagations": 23526,
+    "total_backtracks": 2832,
+    "median_solve_runtime_ms_solved": 49.01900002732873
   },
   {
     "variant": "shortcut",
@@ -43,8 +43,8 @@
     },
     "total_sat_calls": 1401,
     "total_decisions": 4530,
-    "total_propagations": 18372,
+    "total_propagations": 18381,
     "total_backtracks": 3333,
-    "median_solve_runtime_ms_solved": 43.03339999751188
+    "median_solve_runtime_ms_solved": 34.81879999162629
   }
 ]

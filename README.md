@@ -58,6 +58,9 @@ kiểm tra thêm khả năng giải từ các thẻ lật ban đầu mà không 
 Bộ chính thức: `puzzle_01`–`02` là 3×3, `03`–`04` là 4×4, `05`–`06` là 5×5.
 Mỗi puzzle có tối đa một FLAVOR (0–11,1%); toàn bộ bộ dữ liệu có đủ FACT,
 EXACTLY, AT_LEAST, AT_MOST, SAME, DIFFERENT, PARITY, COUNT_COMPARE và FLAVOR.
+Mỗi puzzle có đúng một FACT: 11,1% ở 3×3, 6,25% ở 4×4 và 4% ở 5×5;
+toàn bộ bộ dữ liệu có 6 FACT trên 100 clue (6%). Các FACT được giảm bớt được
+thay bằng quan hệ giữa các ô, parity, đếm chính xác và so sánh số lượng.
 Riêng `puzzle_06` có đủ cả chín loại. Hai puzzle lỗi cũ nằm tại
 `tests/fixtures/puzzle_07_unsolvable.json` và `puzzle_08_notunique.json`, dùng
 để kiểm tra STUCK (duy nhất nghiệm nhưng không giải tuần tự được) và từ chối
@@ -91,7 +94,7 @@ encoder, cùng bộ puzzle được kiểm tra hash trước mỗi lần chạy.
 
 Kết quả bộ chính thức hiện tại (`experiments/latest`, lặp 3 lần): **72/72 SOLVED**.
 Mỗi cấu hình có 18 case. Tổng SAT calls của baseline/step, baseline/wave,
-shortcut/step, shortcut/wave lần lượt là **2580, 2199, 1692, 1401**.
+shortcut/step, shortcut/wave lần lượt là **2526, 2199, 1665, 1401**.
 Đây là kết quả của sáu puzzle được chọn; không suy rộng thời gian chạy sang
 mọi puzzle cùng kích thước.
 

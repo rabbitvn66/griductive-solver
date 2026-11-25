@@ -123,9 +123,11 @@
     },
     {
       "clue_id": "CL_C2",
-      "type": "FACT",
-      "cell": "C3",
-      "status": "INNOCENT"
+      "type": "SAME",
+      "cells": [
+        "C3",
+        "B3"
+      ]
     },
     {
       "clue_id": "CL_A3",
@@ -142,9 +144,16 @@
     },
     {
       "clue_id": "CL_B3",
-      "type": "FACT",
-      "cell": "B1",
-      "status": "INNOCENT"
+      "type": "EXACTLY",
+      "region": {
+        "type": "EXPLICIT",
+        "cells": [
+          "A1",
+          "B1",
+          "C1"
+        ]
+      },
+      "k": 1
     },
     {
       "type": "AT_LEAST",
