@@ -1,0 +1,3972 @@
+{
+  "events": [
+    [
+      "build",
+      0,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          }
+        ],
+        "proved_verdicts": {},
+        "step": 0
+      }
+    ],
+    [
+      "solve",
+      0,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      0,
+      [
+        -1
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      3,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          }
+        ],
+        "proved_verdicts": {},
+        "step": 0
+      }
+    ],
+    [
+      "solve",
+      3,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      3,
+      [
+        -1
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      6,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL"
+        },
+        "step": 1
+      }
+    ],
+    [
+      "solve",
+      6,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      6,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      6,
+      [
+        2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      6,
+      [
+        -3
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      11,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL"
+        },
+        "step": 1
+      }
+    ],
+    [
+      "solve",
+      11,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      11,
+      [
+        -3
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      14,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL"
+        },
+        "step": 2
+      }
+    ],
+    [
+      "solve",
+      14,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      14,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      14,
+      [
+        2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      14,
+      [
+        -4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      14,
+      [
+        4
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      20,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL"
+        },
+        "step": 2
+      }
+    ],
+    [
+      "solve",
+      20,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      20,
+      [
+        -4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      20,
+      [
+        4
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      24,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT"
+        },
+        "step": 3
+      }
+    ],
+    [
+      "solve",
+      24,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      24,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      24,
+      [
+        2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      24,
+      [
+        -5
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      29,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT"
+        },
+        "step": 3
+      }
+    ],
+    [
+      "solve",
+      29,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      29,
+      [
+        -5
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      32,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL"
+        },
+        "step": 4
+      }
+    ],
+    [
+      "solve",
+      32,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      32,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      32,
+      [
+        2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      32,
+      [
+        -7
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      37,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL"
+        },
+        "step": 4
+      }
+    ],
+    [
+      "solve",
+      37,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      37,
+      [
+        -7
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      40,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 2
+              }
+            }
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_A3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 2
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL",
+          "A3": "CRIMINAL"
+        },
+        "step": 5
+      }
+    ],
+    [
+      "solve",
+      40,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        2
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      44,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 2
+              }
+            }
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_A3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 2
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL",
+          "A3": "CRIMINAL"
+        },
+        "step": 5
+      }
+    ],
+    [
+      "solve",
+      44,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      44,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      44,
+      [
+        2
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      48,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2",
+                    "C2",
+                    "A3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 2
+              }
+            }
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_A3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 2
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2",
+                  "C2",
+                  "A3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL",
+          "A3": "CRIMINAL",
+          "B1": "INNOCENT"
+        },
+        "step": 6
+      }
+    ],
+    [
+      "solve",
+      48,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      48,
+      [
+        -8
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      51,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2",
+                    "C2",
+                    "A3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 2
+              }
+            }
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_A3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 2
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2",
+                  "C2",
+                  "A3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL",
+          "A3": "CRIMINAL",
+          "B1": "INNOCENT"
+        },
+        "step": 6
+      }
+    ],
+    [
+      "solve",
+      51,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      51,
+      [
+        -8
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      54,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2",
+                    "C2",
+                    "A3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 2
+              }
+            }
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_A3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 2
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2",
+                  "C2",
+                  "A3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL",
+          "A3": "CRIMINAL",
+          "B1": "INNOCENT",
+          "B3": "CRIMINAL"
+        },
+        "step": 7
+      }
+    ],
+    [
+      "solve",
+      54,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      54,
+      [
+        -9
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      57,
+      {
+        "puzzle_id": "puzzle_01",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Abel",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Brian",
+            "profession": "Tester",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2",
+                    "C2",
+                    "A3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Vendor",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "C1",
+                    "A2"
+                  ]
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B2",
+                    "A3"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Eliza",
+            "profession": "Painter",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "C2",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Faye",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "B3",
+                  "C3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Grant",
+            "profession": "Tester",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "C1",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 4
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Emcee",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 2
+              }
+            }
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Coach",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Painter",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C2",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "C1",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 4
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+            }
+          },
+          {
+            "clue_id": "CL_C1",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2"
+                ]
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "C2",
+              "status": "CRIMINAL"
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "B3",
+                "C3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_A3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 2
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "C1",
+                  "A2",
+                  "C2",
+                  "A3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "A1": "CRIMINAL",
+          "C1": "CRIMINAL",
+          "A2": "INNOCENT",
+          "B2": "CRIMINAL",
+          "A3": "CRIMINAL",
+          "B1": "INNOCENT",
+          "B3": "CRIMINAL"
+        },
+        "step": 7
+      }
+    ],
+    [
+      "solve",
+      57,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      57,
+      [
+        -9
+      ],
+      "UNSAT"
+    ]
+  ],
+  "final": {
+    "puzzle_id": "puzzle_01",
+    "size": 3,
+    "characters": [
+      {
+        "cell_id": "A1",
+        "name": "Abel",
+        "profession": "Coach",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_A1",
+          "type": "FLAVOR",
+          "params": {
+            "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+          }
+        }
+      },
+      {
+        "cell_id": "B1",
+        "name": "Brian",
+        "profession": "Tester",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_B1",
+          "type": "PARITY",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "C1",
+                "A2",
+                "C2",
+                "A3",
+                "C3"
+              ]
+            },
+            "parity": "EVEN"
+          }
+        }
+      },
+      {
+        "cell_id": "C1",
+        "name": "Cara",
+        "profession": "Vendor",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_C1",
+          "type": "COUNT_COMPARE",
+          "params": {
+            "left_region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "C1",
+                "A2"
+              ]
+            },
+            "operator": "LT",
+            "right_region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "B2",
+                "A3"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "cell_id": "A2",
+        "name": "Eliza",
+        "profession": "Painter",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_A2",
+          "type": "FACT",
+          "params": {
+            "cell": "C2",
+            "status": "CRIMINAL"
+          }
+        }
+      },
+      {
+        "cell_id": "B2",
+        "name": "Faye",
+        "profession": "Tester",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_B2",
+          "type": "SAME",
+          "params": {
+            "cells": [
+              "B3",
+              "C3"
+            ]
+          }
+        }
+      },
+      {
+        "cell_id": "C2",
+        "name": "Grant",
+        "profession": "Tester",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_C2",
+          "type": "AT_LEAST",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "A1",
+                "C1",
+                "B3",
+                "C3"
+              ]
+            },
+            "k": 4
+          }
+        }
+      },
+      {
+        "cell_id": "A3",
+        "name": "Ian",
+        "profession": "Emcee",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_A3",
+          "type": "EXACTLY",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "A1",
+                "B1",
+                "C1"
+              ]
+            },
+            "k": 2
+          }
+        }
+      },
+      {
+        "cell_id": "B3",
+        "name": "James",
+        "profession": "Coach",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_B3",
+          "type": "PARITY",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "A1",
+                "B1",
+                "C1"
+              ]
+            },
+            "parity": "EVEN"
+          }
+        }
+      },
+      {
+        "cell_id": "C3",
+        "name": "Kate",
+        "profession": "Painter",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_C3",
+          "type": "AT_MOST",
+          "params": {
+            "k": 3,
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "A1",
+                "B1",
+                "C2",
+                "B3"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "revealed_clues": [
+      {
+        "clue_id": "CL_C2",
+        "type": "AT_LEAST",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "A1",
+              "C1",
+              "B3",
+              "C3"
+            ]
+          },
+          "k": 4
+        }
+      },
+      {
+        "clue_id": "CL_A1",
+        "type": "FLAVOR",
+        "params": {
+          "text": "Chiếc máy làm phẳng băng tí hon này cần một màn khởi động thật hoành tráng."
+        }
+      },
+      {
+        "clue_id": "CL_C1",
+        "type": "COUNT_COMPARE",
+        "params": {
+          "left_region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "C1",
+              "A2"
+            ]
+          },
+          "operator": "LT",
+          "right_region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "B2",
+              "A3"
+            ]
+          }
+        }
+      },
+      {
+        "clue_id": "CL_A2",
+        "type": "FACT",
+        "params": {
+          "cell": "C2",
+          "status": "CRIMINAL"
+        }
+      },
+      {
+        "clue_id": "CL_B2",
+        "type": "SAME",
+        "params": {
+          "cells": [
+            "B3",
+            "C3"
+          ]
+        }
+      },
+      {
+        "clue_id": "CL_A3",
+        "type": "EXACTLY",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "A1",
+              "B1",
+              "C1"
+            ]
+          },
+          "k": 2
+        }
+      },
+      {
+        "clue_id": "CL_B1",
+        "type": "PARITY",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "C1",
+              "A2",
+              "C2",
+              "A3",
+              "C3"
+            ]
+          },
+          "parity": "EVEN"
+        }
+      },
+      {
+        "clue_id": "CL_B3",
+        "type": "PARITY",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "A1",
+              "B1",
+              "C1"
+            ]
+          },
+          "parity": "EVEN"
+        }
+      },
+      {
+        "clue_id": "CL_C3",
+        "type": "AT_MOST",
+        "params": {
+          "k": 3,
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "A1",
+              "B1",
+              "C2",
+              "B3"
+            ]
+          }
+        }
+      }
+    ],
+    "proved_verdicts": {
+      "A1": "CRIMINAL",
+      "C1": "CRIMINAL",
+      "A2": "INNOCENT",
+      "B2": "CRIMINAL",
+      "A3": "CRIMINAL",
+      "B1": "INNOCENT",
+      "B3": "CRIMINAL",
+      "C3": "CRIMINAL"
+    },
+    "step": 8
+  },
+  "verdicts": [
+    [
+      "A1",
+      "CRIMINAL"
+    ],
+    [
+      "C1",
+      "CRIMINAL"
+    ],
+    [
+      "A2",
+      "INNOCENT"
+    ],
+    [
+      "B2",
+      "CRIMINAL"
+    ],
+    [
+      "A3",
+      "CRIMINAL"
+    ],
+    [
+      "B1",
+      "INNOCENT"
+    ],
+    [
+      "B3",
+      "CRIMINAL"
+    ],
+    [
+      "C3",
+      "CRIMINAL"
+    ]
+  ]
+}

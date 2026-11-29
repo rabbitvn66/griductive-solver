@@ -1,0 +1,49 @@
+puzzle_id,size,primary_vars,auxiliary_vars,cnf_clauses,sat_calls,decisions,propagations,backtracks,deduction_steps,runtime_ms,outcome,variant,mode,repeat,error,agent_sat_calls,verifier_sat_calls,reveal_waves,solve_runtime_ms,validation_ms
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,239.74240000825375,INVALID,baseline,step,1,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,3.8156999507918954
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,235.11790006887168,INVALID,baseline,step,1,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.3081999495625496
+puzzle_07_unsolvable,3,9,0,1,17,0,17,0,0,194.02749999426305,STUCK,baseline,step,1,,17,0,0,0.7056000176817179,1.8141999607905746
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,179.4844000833109,INVALID,baseline,step,1,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.5285999979823828
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,191.5531000122428,INVALID,baseline,step,2,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.5682000666856766
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,203.97889998275787,INVALID,baseline,step,2,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.2759000528603792
+puzzle_07_unsolvable,3,9,0,1,17,0,17,0,0,183.13499994110316,STUCK,baseline,step,2,,17,0,0,0.7600999670103192,1.8126999493688345
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,212.33430004213005,INVALID,baseline,step,2,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.6435000579804182
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,188.92410001717508,INVALID,baseline,step,3,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.6140000661835074
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,175.679299980402,INVALID,baseline,step,3,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.0781000601127744
+puzzle_07_unsolvable,3,9,0,1,17,0,17,0,0,190.1611000066623,STUCK,baseline,step,3,,17,0,0,0.7981000235304236,1.953899976797402
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,192.10959994234145,INVALID,baseline,step,3,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.762600033544004
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,183.3106999984011,INVALID,baseline,wave,1,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.5081999590620399
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,179.51739998534322,INVALID,baseline,wave,1,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.0631999466568232
+puzzle_07_unsolvable,3,9,0,1,17,0,17,0,0,190.89239998720586,STUCK,baseline,wave,1,,17,0,0,0.7814000127837062,1.9513999577611685
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,177.981200045906,INVALID,baseline,wave,1,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.5054000541567802
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,181.2008999986574,INVALID,baseline,wave,2,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.4974999940022826
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,174.23120001330972,INVALID,baseline,wave,2,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.097499975003302
+puzzle_07_unsolvable,3,9,0,1,17,0,17,0,0,212.8098999382928,STUCK,baseline,wave,2,,17,0,0,0.7601999677717686,1.8688999116420746
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,192.65219999942929,INVALID,baseline,wave,2,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.6335999825969338
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,197.9746000142768,INVALID,baseline,wave,3,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.5279999934136868
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,209.95079993736,INVALID,baseline,wave,3,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.5276999911293387
+puzzle_07_unsolvable,3,9,0,1,17,0,17,0,0,187.2519999742508,STUCK,baseline,wave,3,,17,0,0,1.583700068295002,2.059800084680319
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,190.56869996711612,INVALID,baseline,wave,3,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,2.1118000149726868
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,197.0242999959737,INVALID,shortcut,step,1,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.5641000354662538
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,198.0930999852717,INVALID,shortcut,step,1,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.303300028666854
+puzzle_07_unsolvable,3,9,0,1,9,0,9,0,0,205.9265999123454,STUCK,shortcut,step,1,,9,0,0,0.6151999114081264,2.917499979957938
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,219.72459997050464,INVALID,shortcut,step,1,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.4791000867262483
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,182.58280004374683,INVALID,shortcut,step,2,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.653800019994378
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,186.2492999061942,INVALID,shortcut,step,2,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.1247999500483274
+puzzle_07_unsolvable,3,9,0,1,9,0,9,0,0,191.36170006822795,STUCK,shortcut,step,2,,9,0,0,0.598000013269484,2.1847999887540936
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,189.48790000285953,INVALID,shortcut,step,2,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.5215000603348017
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,178.6121999612078,INVALID,shortcut,step,3,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.4775000745430589
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,184.71970001701266,INVALID,shortcut,step,3,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.1495000217109919
+puzzle_07_unsolvable,3,9,0,1,9,0,9,0,0,183.1266999943182,STUCK,shortcut,step,3,,9,0,0,0.6161999190226197,2.5017999578267336
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,176.24289996456355,INVALID,shortcut,step,3,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.689000055193901
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,183.6662000278011,INVALID,shortcut,wave,1,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.5521999448537827
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,216.22729999944568,INVALID,shortcut,wave,1,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.1481000110507011
+puzzle_07_unsolvable,3,9,0,1,9,0,9,0,0,211.62299998104572,STUCK,shortcut,wave,1,,9,0,0,1.0207000887021422,3.2118000090122223
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,189.14120004046708,INVALID,shortcut,wave,1,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.8149999668821692
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,200.8582999696955,INVALID,shortcut,wave,2,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.5550999669358134
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,197.03290006145835,INVALID,shortcut,wave,2,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.3270999770611525
+puzzle_07_unsolvable,3,9,0,1,9,0,9,0,0,185.38860010448843,STUCK,shortcut,wave,2,,9,0,0,0.5788999842479825,1.880600000731647
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,218.04619999602437,INVALID,shortcut,wave,2,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.6114999307319522
+demo_error_01_multiple_solutions,3,0,0,0,0,0,0,0,0,197.56190001498908,INVALID,shortcut,wave,3,PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution,0,0,0,0.0,1.6282000578939915
+demo_error_02_false_clue,3,0,0,0,0,0,0,0,0,191.8110999977216,INVALID,shortcut,wave,3,PuzzleValidationError: Clue CL_A2 is false under the stored solution,0,0,0,0.0,1.142099965363741
+puzzle_07_unsolvable,3,9,0,1,9,0,9,0,0,186.0659000230953,STUCK,shortcut,wave,3,,9,0,0,0.5853000329807401,1.9284000154584646
+puzzle_08_notunique,3,0,0,0,0,0,0,0,0,203.47249996848404,INVALID,shortcut,wave,3,PuzzleValidationError: Puzzle puzzle_08_notunique does not have exactly one solution,0,0,0,0.0,1.5637000324204564

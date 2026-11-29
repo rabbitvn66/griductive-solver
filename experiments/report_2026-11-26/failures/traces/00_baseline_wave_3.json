@@ -1,0 +1,26 @@
+{
+  "result": {
+    "puzzle_id": "demo_error_01_multiple_solutions",
+    "size": 3,
+    "primary_vars": 0,
+    "auxiliary_vars": 0,
+    "cnf_clauses": 0,
+    "sat_calls": 0,
+    "decisions": 0,
+    "propagations": 0,
+    "backtracks": 0,
+    "deduction_steps": 0,
+    "runtime_ms": 197.9746000142768,
+    "outcome": "INVALID",
+    "variant": "baseline",
+    "mode": "wave",
+    "repeat": 3,
+    "error": "PuzzleValidationError: Puzzle demo_error_01_multiple_solutions does not have exactly one solution",
+    "agent_sat_calls": 0,
+    "verifier_sat_calls": 0,
+    "reveal_waves": 0,
+    "solve_runtime_ms": 0.0,
+    "validation_ms": 1.5279999934136868
+  },
+  "trace": null
+}
