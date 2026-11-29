@@ -15,10 +15,11 @@ from typing import Any, Callable
 from src.agent.entailment import EntailmentChecker
 from src.agent.uniqueness import PuzzleValidator
 from src.contracts.enums import Status
-from src.contracts.models import Clue, PublicState, SATQueryTrace
+from src.contracts.models import Clue, PublicState
+from src.contracts.trace import TraceRecorder
 
 
-class LogicAgent:
+class LogicAgent(TraceRecorder):
     def __init__(
         self,
         encoder_factory: Callable[[int], Any],
@@ -27,23 +28,7 @@ class LogicAgent:
     ):
         self._checker = EntailmentChecker(encoder_factory, solver, use_model_shortcut)
         self._validator = PuzzleValidator(encoder_factory, solver)
-        self._trace: list[SATQueryTrace] = []     # SAT query kể từ lần take_trace trước
-        self._taken = 0                           # số query đã được take_trace lấy đi
-
-    # ---------- trace ----------
-    def take_trace(self) -> list[SATQueryTrace]:
-        """Trả mọi SATQueryTrace tích lũy từ lần gọi trước rồi xóa chúng.
-
-        Controller gọi sau mỗi bước để lấp DeductionStep.queries.
-        """
-        taken, self._trace = self._trace, []
-        self._taken += len(taken)
-        return taken
-
-    @property
-    def total_sat_calls(self) -> int:
-        """Tổng số SAT call thật của agent từ lúc tạo (cho experiments)."""
-        return self._taken + len(self._trace)
+        super().__init__()
 
     # ---------- API theo contract ----------
     def classify_all(self, state: PublicState) -> dict[str, Status]:

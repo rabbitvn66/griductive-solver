@@ -14,10 +14,11 @@ from typing import Any, Callable
 from src.agent.entailment import EntailmentChecker
 from src.contracts.enums import Status, VerdictOutcome
 from src.contracts.errors import InconsistentKBError
-from src.contracts.models import PublicState, SATQueryTrace
+from src.contracts.models import PublicState
+from src.contracts.trace import TraceRecorder
 
 
-class EntailmentVerdictVerifier:
+class EntailmentVerdictVerifier(TraceRecorder):
     def __init__(
         self,
         encoder_factory: Callable[[int], Any],
@@ -25,8 +26,7 @@ class EntailmentVerdictVerifier:
         use_model_shortcut: bool = True,
     ):
         self._checker = EntailmentChecker(encoder_factory, solver, use_model_shortcut)
-        self._trace: list[SATQueryTrace] = []
-        self._taken = 0
+        super().__init__()
 
     def check(self, state: PublicState, cell_id: str, verdict: Status) -> VerdictOutcome:
         """Đối chiếu verdict đề xuất với những gì KB chứng minh được.
@@ -48,13 +48,3 @@ class EntailmentVerdictVerifier:
         if proved == Status.UNKNOWN:
             return VerdictOutcome.NOT_PROVABLE
         return VerdictOutcome.CONTRADICTED
-
-    # ---------- trace (cùng quy ước với LogicAgent) ----------
-    def take_trace(self) -> list[SATQueryTrace]:
-        taken, self._trace = self._trace, []
-        self._taken += len(taken)
-        return taken
-
-    @property
-    def total_sat_calls(self) -> int:
-        return self._taken + len(self._trace)

@@ -17,6 +17,7 @@ from typing import Any, Callable
 
 from src.contracts.enums import SATStatus
 from src.contracts.models import CNFFormula, Clue, SATQueryTrace, SATResult
+from src.contracts.trace import TraceRecorder
 
 
 def _all_cells(size: int) -> list[str]:
@@ -24,7 +25,7 @@ def _all_cells(size: int) -> list[str]:
     return [f"{chr(ord('A') + c)}{r}" for r in range(1, size + 1) for c in range(size)]
 
 
-class PuzzleValidator:
+class PuzzleValidator(TraceRecorder):
     def __init__(
         self,
         encoder_factory: Callable[[int], Any],
@@ -39,18 +40,7 @@ class PuzzleValidator:
         self._encoder_factory = encoder_factory
         self._solver = solver
         self._auto_solver_factory = auto_solver_factory
-        self._trace: list[SATQueryTrace] = []
-        self._taken = 0
-
-    # ---------- trace (cùng quy ước với LogicAgent) ----------
-    def take_trace(self) -> list[SATQueryTrace]:
-        taken, self._trace = self._trace, []
-        self._taken += len(taken)
-        return taken
-
-    @property
-    def total_sat_calls(self) -> int:
-        return self._taken + len(self._trace)
+        super().__init__()
 
     def _solve(self, formula: CNFFormula) -> SATResult:
         result = self._solver.solve(formula, [])
