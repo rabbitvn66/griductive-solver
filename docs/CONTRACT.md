@@ -1,3 +1,3 @@
-# Team Implementation Contract v1.0
+# Tài liệu triển khai
 
-(Dán nội dung contract của nhóm vào đây.)
+Xem [kiến trúc hệ thống](architecture.md) và [các vấn đề đã ghi nhận về contract](contract-issues.md).

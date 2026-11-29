@@ -42,18 +42,20 @@ Chạy toàn bộ 6 puzzle chính thức bằng cùng bốn cấu hình
 (`baseline`/`shortcut` × `step`/`wave`), mỗi cấu hình lặp 3 lần:
 
 ```powershell
-.\.venv\Scripts\python.exe -m src.verification.experiments --repeats 3 --timeout 30 --output experiments/latest
+.\.venv\Scripts\python.exe -m src.verification.experiments --repeats 3 --timeout 60 --output experiments/latest
 ```
 
 Có thể truyền danh sách file JSON ngay sau tên module để chọn bộ puzzle khác.
 Mỗi case chạy trong process riêng; CSV được cập nhật sau từng case và giữ cả
-`STUCK`, `INVALID` (không duy nhất nghiệm), `ERROR`, `INCONSISTENT`, `TIMEOUT`.
+`STUCK`, `INVALID` (ví dụ nhiều nghiệm hoặc clue sai), `ERROR`, `INCONSISTENT`, `TIMEOUT`.
 Puzzle hợp lệ phải có đúng một nghiệm theo toàn bộ clue (không dùng status ẩn
 để cố định nghiệm). `GameEngine.load` kiểm tra schema, tính đúng của clue và
 duy nhất nghiệm trước khi thay đổi trạng thái; CLI, GUI và thực nghiệm đều dùng
 luồng này. Solver kiểm định được tiêm riêng, không tính vào Agent hay verifier.
-Duy nhất nghiệm và khả năng giải tuần tự là hai thuộc tính khác nhau: `--check`
-kiểm tra thêm khả năng giải từ các thẻ lật ban đầu mà không đoán.
+CLI đã kiểm tra nghiệm duy nhất khi nạp puzzle. Với `--check`, CLI báo
+`unique=True` sau khi nạp thành công và lấy `sequentially_solvable` từ kết quả
+Auto Solve. Giá trị này là `True` nếu kết quả là `SOLVED`, và là `False` với
+các kết quả khác.
 
 Bộ chính thức: `puzzle_01`–`02` là 3×3, `03`–`04` là 4×4, `05`–`06` là 5×5.
 Mỗi puzzle có tối đa một FLAVOR (0–11,1%); toàn bộ bộ dữ liệu có đủ FACT,
@@ -71,6 +73,12 @@ GUI hiển thị thêm hai case demo trong `data/demo_errors` bên cạnh sáu p
 `demo_error_02_false_clue` có clue trái với đáp án lưu trong file.
 Chọn từng case rồi bấm **Mở puzzle** để xem thông báo từ chối; ván đang chơi
 vẫn được giữ nguyên. Hai case này không thuộc bộ thực nghiệm mặc định.
+
+Chạy riêng bộ failure gồm bốn puzzle trên:
+
+```bash
+python -m src.verification.experiments tests/fixtures/puzzle_07_unsolvable.json tests/fixtures/puzzle_08_notunique.json data/demo_errors/demo_error_01_multiple_solutions.json data/demo_errors/demo_error_02_false_clue.json --repeats 1 --timeout 60 --output experiments/failure
+```
 
 Mỗi lần chạy tạo một thư mục con `run-*` trong đường dẫn `--output` và in
 đường dẫn thực tế. Thư mục đó chứa:
