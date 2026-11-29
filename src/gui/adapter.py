@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from ..contracts.enums import SATStatus, Status, VerdictOutcome
-from ..contracts.errors import InconsistentKBError, ProjectError, PuzzleValidationError
+from ..contracts.errors import InconsistentKBError, ProjectError
 from ..contracts.models import PublicState, SATQueryTrace
 from .backend import AutoReply, AutoStatus, Check, HintReply, KBStats, PuzzleInfo, QueryRow, TraceStep, VerdictReply
 
@@ -31,12 +31,10 @@ class GameBackendAdapter:
         verifier: Any,
         encoder_factory: Callable[[int], Any],
         load_puzzle: Callable[[str], dict],
-        validator: Any = None,
         puzzle_dir: Path | str = DEFAULT_DIR,
     ):
-        """validator: PuzzleValidator (tùy chọn); có thì load() từ chối puzzle không duy nhất nghiệm."""
         self._engine, self._agent, self._verifier = engine, agent, verifier
-        self._encoder_factory, self._load_puzzle, self._validator = encoder_factory, load_puzzle, validator
+        self._encoder_factory, self._load_puzzle = encoder_factory, load_puzzle
         self._dir = Path(puzzle_dir)
         self._steps: list[TraceStep] = []
         self._cell_of: dict[int, str] = {}
@@ -56,10 +54,6 @@ class GameBackendAdapter:
         return out
 
     def load(self, path: str) -> PublicState:
-        if self._validator is not None:
-            full = self._load_puzzle(path)
-            if not self._validator.check_uniqueness(list(full["clues_by_id"].values()), full["size"]):
-                raise PuzzleValidationError("Puzzle phải có đúng một nghiệm, nhưng bộ manh mối này có nhiều hơn một")
         return self._reset(self._engine.load(path))
 
     def restart(self) -> PublicState:

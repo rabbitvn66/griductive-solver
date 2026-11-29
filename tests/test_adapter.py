@@ -16,7 +16,6 @@ from src.game.loader import load_puzzle  # noqa: E402
 from src.gui.adapter import GameBackendAdapter  # noqa: E402
 from src.gui.backend import AutoStatus  # noqa: E402
 from src.logic.kb_builder import CNFEncoder  # noqa: E402
-from src.agent.uniqueness import PuzzleValidator  # noqa: E402
 from src.main import load_default_solver, make_controller, make_session  # noqa: E402
 
 DATA = Path(__file__).resolve().parents[1] / "data" / "puzzles"
@@ -26,10 +25,9 @@ STUCK = ["puzzle_07_unsolvable"]  # Unique, but not sequentially solvable.
 DEMO = ["demo_3x3", "demo_4x4", "demo_stuck_3x3", "gui_5x5_a", "gui_5x5_b"]  # fixtures của GUI (5x5 dự phòng cho bộ của TV2)
 
 
-def make_adapter(puzzle_dir=DATA, validator=True) -> GameBackendAdapter:
+def make_adapter(puzzle_dir=DATA) -> GameBackendAdapter:
     engine, agent, verifier = make_session(load_default_solver)
-    v = PuzzleValidator(CNFEncoder, load_default_solver()) if validator else None
-    return GameBackendAdapter(engine, agent, verifier, CNFEncoder, load_puzzle, v, puzzle_dir)
+    return GameBackendAdapter(engine, agent, verifier, CNFEncoder, load_puzzle, puzzle_dir=puzzle_dir)
 
 
 @pytest.mark.parametrize("name,message", [
@@ -37,7 +35,7 @@ def make_adapter(puzzle_dir=DATA, validator=True) -> GameBackendAdapter:
     ("demo_error_02_false_clue", "false under the stored solution"),
 ])
 def test_demo_errors_are_listed_but_rejected_without_replacing_game(name, message):
-    backend = make_adapter(validator=False)
+    backend = make_adapter()
     infos = backend.puzzles()
     assert len(infos) == 8
     info = next(info for info in infos if info.puzzle_id == name)
@@ -65,7 +63,7 @@ def drive(be: GameBackendAdapter, path: str):
 def test_auto_step_matches_controller_run(name):
     path = str((FIXTURES if name in DEMO + STUCK else DATA) / f"{name}.json")
     ref = make_controller(path, "step", load_default_solver).run()
-    steps, status, last = drive(make_adapter(validator=False), path)
+    steps, status, last = drive(make_adapter(), path)
     assert status.value == ref.status.value
     assert steps == [(s.cell_id, s.verdict, s.newly_revealed_clue_id) for s in ref.steps]
     assert (status == AutoStatus.STUCK) == (ref.status.value == "STUCK")
