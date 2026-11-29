@@ -1,0 +1,26 @@
+\subsection{Kết quả chi tiết và khả năng tái lập}
+
+Dữ liệu của lần chạy báo cáo được lưu trực tiếp trong
+\path{experiments/report_2026-11-26/main/} (72 lượt bộ chính) và
+\path{experiments/report_2026-11-26/failures/} (48 lượt bộ bổ sung).
+Mỗi thư mục gồm \path{results.csv}, \path{summary.json},
+\path{manifest.json} và \path{traces/}; runner không tạo thêm thư mục con
+\texttt{run-*}. Các tệp \path{audit.json}, \path{pytest.txt} và các bảng
+tổng hợp của đợt đo này nằm trong \path{experiments/report_2026-11-26/}.
+
+Dữ liệu ablation được lưu riêng tại \path{experiments/ablation_2026-11-27/},
+gồm \path{results.csv} của 72 lượt replay, \path{manifest.json}, các tệp
+\path{*_workload.json}, \path{projection_checks.json},
+\path{live_auxiliary_checks.json}, \path{audit.json}, \path{pytest.txt}
+và các bảng tổng hợp, trong đó \path{full_table.md} giữ số liệu của đủ
+24 tổ hợp puzzle/cấu hình. Các tệp này lưu kết quả kiểm tra tương đương,
+kiểm tra tích hợp và khối lượng truy vấn tham chiếu, tách biệt với kết quả
+Auto Solve của bộ chính.
+
+Gói nộp kèm mã nguồn, puzzle, các tệp dữ liệu trên và các script
+\path{tools/analyze_report_experiments.py},
+\path{tools/run_ablation.py}, \path{tools/summarize_ablation.py},
+\path{tools/plot_report_experiments.py} để kiểm tra và tái lập theo hướng dẫn
+chạy của báo cáo. Khi tái lập, đối chiếu SHA-256 của input và mã nguồn trong
+manifest, giữ nguyên cấu hình và định nghĩa chỉ số; thời gian chạy có thể
+thay đổi theo máy và tải hệ thống.

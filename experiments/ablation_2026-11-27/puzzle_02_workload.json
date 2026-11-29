@@ -1,0 +1,3825 @@
+{
+  "events": [
+    [
+      "build",
+      0,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          }
+        ],
+        "proved_verdicts": {},
+        "step": 0
+      }
+    ],
+    [
+      "solve",
+      0,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      0,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      0,
+      [
+        2
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      4,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          }
+        ],
+        "proved_verdicts": {},
+        "step": 0
+      }
+    ],
+    [
+      "solve",
+      4,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      4,
+      [
+        -2
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      4,
+      [
+        2
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      8,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT"
+        },
+        "step": 1
+      }
+    ],
+    [
+      "solve",
+      8,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      8,
+      [
+        -4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      8,
+      [
+        4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      8,
+      [
+        -5
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      8,
+      [
+        5
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      14,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT"
+        },
+        "step": 1
+      }
+    ],
+    [
+      "solve",
+      14,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      14,
+      [
+        -5
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      14,
+      [
+        5
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      18,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT"
+        },
+        "step": 2
+      }
+    ],
+    [
+      "solve",
+      18,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      18,
+      [
+        -4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      18,
+      [
+        4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      18,
+      [
+        -6
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      18,
+      [
+        6
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      24,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT"
+        },
+        "step": 2
+      }
+    ],
+    [
+      "solve",
+      24,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      24,
+      [
+        -6
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      24,
+      [
+        6
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      28,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT"
+        },
+        "step": 3
+      }
+    ],
+    [
+      "solve",
+      28,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      28,
+      [
+        -4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      28,
+      [
+        4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      28,
+      [
+        -7
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      28,
+      [
+        7
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      28,
+      [
+        -8
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      28,
+      [
+        8
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      36,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT"
+        },
+        "step": 3
+      }
+    ],
+    [
+      "solve",
+      36,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      36,
+      [
+        -8
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      36,
+      [
+        8
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      40,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 1
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 1
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT",
+          "B3": "INNOCENT"
+        },
+        "step": 4
+      }
+    ],
+    [
+      "solve",
+      40,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        -4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        4
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        -7
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        7
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        -9
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      40,
+      [
+        9
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      48,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 1
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 1
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT",
+          "B3": "INNOCENT"
+        },
+        "step": 4
+      }
+    ],
+    [
+      "solve",
+      48,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      48,
+      [
+        -9
+      ],
+      "SAT"
+    ],
+    [
+      "solve",
+      48,
+      [
+        9
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      52,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 1
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C3",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "A2",
+                    "A3"
+                  ]
+                },
+                "k": 3
+              }
+            }
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 1
+            }
+          },
+          {
+            "clue_id": "CL_C3",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "A2",
+                  "A3"
+                ]
+              },
+              "k": 3
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT",
+          "B3": "INNOCENT",
+          "C3": "INNOCENT"
+        },
+        "step": 5
+      }
+    ],
+    [
+      "solve",
+      52,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      52,
+      [
+        -4
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      55,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 1
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C3",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "A2",
+                    "A3"
+                  ]
+                },
+                "k": 3
+              }
+            }
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 1
+            }
+          },
+          {
+            "clue_id": "CL_C3",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "A2",
+                  "A3"
+                ]
+              },
+              "k": 3
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT",
+          "B3": "INNOCENT",
+          "C3": "INNOCENT"
+        },
+        "step": 5
+      }
+    ],
+    [
+      "solve",
+      55,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      55,
+      [
+        -4
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      58,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "A3",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 1
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C3",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "A2",
+                    "A3"
+                  ]
+                },
+                "k": 3
+              }
+            }
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 1
+            }
+          },
+          {
+            "clue_id": "CL_C3",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "A2",
+                  "A3"
+                ]
+              },
+              "k": 3
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "A3",
+              "status": "CRIMINAL"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT",
+          "B3": "INNOCENT",
+          "C3": "INNOCENT",
+          "A2": "CRIMINAL"
+        },
+        "step": 6
+      }
+    ],
+    [
+      "solve",
+      58,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      58,
+      [
+        -7
+      ],
+      "UNSAT"
+    ],
+    [
+      "build",
+      61,
+      {
+        "puzzle_id": "puzzle_02",
+        "size": 3,
+        "characters": [
+          {
+            "cell_id": "A1",
+            "name": "Ada",
+            "profession": "Leader",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A1",
+              "type": "AT_MOST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "C1",
+                    "B2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "k": 0
+              }
+            }
+          },
+          {
+            "cell_id": "B1",
+            "name": "Bea",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B1",
+              "type": "FLAVOR",
+              "params": {
+                "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+              }
+            }
+          },
+          {
+            "cell_id": "C1",
+            "name": "Cara",
+            "profession": "Host",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C1",
+              "type": "PARITY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "B1",
+                    "B2",
+                    "C2",
+                    "B3",
+                    "C3"
+                  ]
+                },
+                "parity": "EVEN"
+              }
+            }
+          },
+          {
+            "cell_id": "A2",
+            "name": "Evan",
+            "profession": "Clerk",
+            "status": "CRIMINAL",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_A2",
+              "type": "FACT",
+              "params": {
+                "cell": "A3",
+                "status": "CRIMINAL"
+              }
+            }
+          },
+          {
+            "cell_id": "B2",
+            "name": "Finn",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B2",
+              "type": "COUNT_COMPARE",
+              "params": {
+                "left_region": {
+                  "type": "COLUMN",
+                  "index": "B"
+                },
+                "operator": "LT",
+                "right_region": {
+                  "type": "COLUMN",
+                  "index": "A"
+                }
+              }
+            }
+          },
+          {
+            "cell_id": "C2",
+            "name": "Gwen",
+            "profession": "Tuner",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C2",
+              "type": "SAME",
+              "params": {
+                "cells": [
+                  "C3",
+                  "B3"
+                ]
+              }
+            }
+          },
+          {
+            "cell_id": "A3",
+            "name": "Ian",
+            "profession": "Artist",
+            "status": "UNKNOWN",
+            "revealed": false,
+            "clue": null
+          },
+          {
+            "cell_id": "B3",
+            "name": "James",
+            "profession": "Manager",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_B3",
+              "type": "EXACTLY",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "B1",
+                    "C1"
+                  ]
+                },
+                "k": 1
+              }
+            }
+          },
+          {
+            "cell_id": "C3",
+            "name": "Kate",
+            "profession": "Leader",
+            "status": "INNOCENT",
+            "revealed": true,
+            "clue": {
+              "clue_id": "CL_C3",
+              "type": "AT_LEAST",
+              "params": {
+                "region": {
+                  "type": "EXPLICIT",
+                  "cells": [
+                    "A1",
+                    "A2",
+                    "A3"
+                  ]
+                },
+                "k": 3
+              }
+            }
+          }
+        ],
+        "revealed_clues": [
+          {
+            "clue_id": "CL_C1",
+            "type": "PARITY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "B2",
+                  "C2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "parity": "EVEN"
+            }
+          },
+          {
+            "clue_id": "CL_A1",
+            "type": "AT_MOST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "B1",
+                  "C1",
+                  "B2",
+                  "B3",
+                  "C3"
+                ]
+              },
+              "k": 0
+            }
+          },
+          {
+            "clue_id": "CL_B1",
+            "type": "FLAVOR",
+            "params": {
+              "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+            }
+          },
+          {
+            "clue_id": "CL_B2",
+            "type": "COUNT_COMPARE",
+            "params": {
+              "left_region": {
+                "type": "COLUMN",
+                "index": "B"
+              },
+              "operator": "LT",
+              "right_region": {
+                "type": "COLUMN",
+                "index": "A"
+              }
+            }
+          },
+          {
+            "clue_id": "CL_C2",
+            "type": "SAME",
+            "params": {
+              "cells": [
+                "C3",
+                "B3"
+              ]
+            }
+          },
+          {
+            "clue_id": "CL_B3",
+            "type": "EXACTLY",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "B1",
+                  "C1"
+                ]
+              },
+              "k": 1
+            }
+          },
+          {
+            "clue_id": "CL_C3",
+            "type": "AT_LEAST",
+            "params": {
+              "region": {
+                "type": "EXPLICIT",
+                "cells": [
+                  "A1",
+                  "A2",
+                  "A3"
+                ]
+              },
+              "k": 3
+            }
+          },
+          {
+            "clue_id": "CL_A2",
+            "type": "FACT",
+            "params": {
+              "cell": "A3",
+              "status": "CRIMINAL"
+            }
+          }
+        ],
+        "proved_verdicts": {
+          "B1": "INNOCENT",
+          "B2": "INNOCENT",
+          "C2": "INNOCENT",
+          "B3": "INNOCENT",
+          "C3": "INNOCENT",
+          "A2": "CRIMINAL"
+        },
+        "step": 6
+      }
+    ],
+    [
+      "solve",
+      61,
+      [],
+      "SAT"
+    ],
+    [
+      "solve",
+      61,
+      [
+        -7
+      ],
+      "UNSAT"
+    ]
+  ],
+  "final": {
+    "puzzle_id": "puzzle_02",
+    "size": 3,
+    "characters": [
+      {
+        "cell_id": "A1",
+        "name": "Ada",
+        "profession": "Leader",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_A1",
+          "type": "AT_MOST",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "B1",
+                "C1",
+                "B2",
+                "B3",
+                "C3"
+              ]
+            },
+            "k": 0
+          }
+        }
+      },
+      {
+        "cell_id": "B1",
+        "name": "Bea",
+        "profession": "Manager",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_B1",
+          "type": "FLAVOR",
+          "params": {
+            "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+          }
+        }
+      },
+      {
+        "cell_id": "C1",
+        "name": "Cara",
+        "profession": "Host",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_C1",
+          "type": "PARITY",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "B1",
+                "B2",
+                "C2",
+                "B3",
+                "C3"
+              ]
+            },
+            "parity": "EVEN"
+          }
+        }
+      },
+      {
+        "cell_id": "A2",
+        "name": "Evan",
+        "profession": "Clerk",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_A2",
+          "type": "FACT",
+          "params": {
+            "cell": "A3",
+            "status": "CRIMINAL"
+          }
+        }
+      },
+      {
+        "cell_id": "B2",
+        "name": "Finn",
+        "profession": "Tuner",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_B2",
+          "type": "COUNT_COMPARE",
+          "params": {
+            "left_region": {
+              "type": "COLUMN",
+              "index": "B"
+            },
+            "operator": "LT",
+            "right_region": {
+              "type": "COLUMN",
+              "index": "A"
+            }
+          }
+        }
+      },
+      {
+        "cell_id": "C2",
+        "name": "Gwen",
+        "profession": "Tuner",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_C2",
+          "type": "SAME",
+          "params": {
+            "cells": [
+              "C3",
+              "B3"
+            ]
+          }
+        }
+      },
+      {
+        "cell_id": "A3",
+        "name": "Ian",
+        "profession": "Artist",
+        "status": "CRIMINAL",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_A3",
+          "type": "EXACTLY",
+          "params": {
+            "k": 1,
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "B1",
+                "A2",
+                "B2"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "cell_id": "B3",
+        "name": "James",
+        "profession": "Manager",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_B3",
+          "type": "EXACTLY",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "A1",
+                "B1",
+                "C1"
+              ]
+            },
+            "k": 1
+          }
+        }
+      },
+      {
+        "cell_id": "C3",
+        "name": "Kate",
+        "profession": "Leader",
+        "status": "INNOCENT",
+        "revealed": true,
+        "clue": {
+          "clue_id": "CL_C3",
+          "type": "AT_LEAST",
+          "params": {
+            "region": {
+              "type": "EXPLICIT",
+              "cells": [
+                "A1",
+                "A2",
+                "A3"
+              ]
+            },
+            "k": 3
+          }
+        }
+      }
+    ],
+    "revealed_clues": [
+      {
+        "clue_id": "CL_C1",
+        "type": "PARITY",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "B1",
+              "B2",
+              "C2",
+              "B3",
+              "C3"
+            ]
+          },
+          "parity": "EVEN"
+        }
+      },
+      {
+        "clue_id": "CL_A1",
+        "type": "AT_MOST",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "B1",
+              "C1",
+              "B2",
+              "B3",
+              "C3"
+            ]
+          },
+          "k": 0
+        }
+      },
+      {
+        "clue_id": "CL_B1",
+        "type": "FLAVOR",
+        "params": {
+          "text": "Chổi đánh trống đang được hong khô. Có lẽ mọi người sẽ phải kiên nhẫn chờ màn mở đầu."
+        }
+      },
+      {
+        "clue_id": "CL_B2",
+        "type": "COUNT_COMPARE",
+        "params": {
+          "left_region": {
+            "type": "COLUMN",
+            "index": "B"
+          },
+          "operator": "LT",
+          "right_region": {
+            "type": "COLUMN",
+            "index": "A"
+          }
+        }
+      },
+      {
+        "clue_id": "CL_C2",
+        "type": "SAME",
+        "params": {
+          "cells": [
+            "C3",
+            "B3"
+          ]
+        }
+      },
+      {
+        "clue_id": "CL_B3",
+        "type": "EXACTLY",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "A1",
+              "B1",
+              "C1"
+            ]
+          },
+          "k": 1
+        }
+      },
+      {
+        "clue_id": "CL_C3",
+        "type": "AT_LEAST",
+        "params": {
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "A1",
+              "A2",
+              "A3"
+            ]
+          },
+          "k": 3
+        }
+      },
+      {
+        "clue_id": "CL_A2",
+        "type": "FACT",
+        "params": {
+          "cell": "A3",
+          "status": "CRIMINAL"
+        }
+      },
+      {
+        "clue_id": "CL_A3",
+        "type": "EXACTLY",
+        "params": {
+          "k": 1,
+          "region": {
+            "type": "EXPLICIT",
+            "cells": [
+              "B1",
+              "A2",
+              "B2"
+            ]
+          }
+        }
+      }
+    ],
+    "proved_verdicts": {
+      "B1": "INNOCENT",
+      "B2": "INNOCENT",
+      "C2": "INNOCENT",
+      "B3": "INNOCENT",
+      "C3": "INNOCENT",
+      "A2": "CRIMINAL",
+      "A3": "CRIMINAL"
+    },
+    "step": 7
+  },
+  "verdicts": [
+    [
+      "B1",
+      "INNOCENT"
+    ],
+    [
+      "B2",
+      "INNOCENT"
+    ],
+    [
+      "C2",
+      "INNOCENT"
+    ],
+    [
+      "B3",
+      "INNOCENT"
+    ],
+    [
+      "C3",
+      "INNOCENT"
+    ],
+    [
+      "A2",
+      "CRIMINAL"
+    ],
+    [
+      "A3",
+      "CRIMINAL"
+    ]
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "variant": "baseline",
+    "mode": "step",
+    "outcomes": {
+      "INVALID": 9,
+      "STUCK": 3
+    },
+    "total_sat_calls": 51,
+    "total_decisions": 0,
+    "total_propagations": 51,
+    "total_backtracks": 0,
+    "median_solve_runtime_ms_solved": null
+  },
+  {
+    "variant": "baseline",
+    "mode": "wave",
+    "outcomes": {
+      "INVALID": 9,
+      "STUCK": 3
+    },
+    "total_sat_calls": 51,
+    "total_decisions": 0,
+    "total_propagations": 51,
+    "total_backtracks": 0,
+    "median_solve_runtime_ms_solved": null
+  },
+  {
+    "variant": "shortcut",
+    "mode": "step",
+    "outcomes": {
+      "INVALID": 9,
+      "STUCK": 3
+    },
+    "total_sat_calls": 27,
+    "total_decisions": 0,
+    "total_propagations": 27,
+    "total_backtracks": 0,
+    "median_solve_runtime_ms_solved": null
+  },
+  {
+    "variant": "shortcut",
+    "mode": "wave",
+    "outcomes": {
+      "INVALID": 9,
+      "STUCK": 3
+    },
+    "total_sat_calls": 27,
+    "total_decisions": 0,
+    "total_propagations": 27,
+    "total_backtracks": 0,
+    "median_solve_runtime_ms_solved": null
+  }
+]

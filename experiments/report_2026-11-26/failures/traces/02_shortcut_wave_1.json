@@ -1,0 +1,162 @@
+{
+  "result": {
+    "puzzle_id": "puzzle_07_unsolvable",
+    "size": 3,
+    "primary_vars": 9,
+    "auxiliary_vars": 0,
+    "cnf_clauses": 1,
+    "sat_calls": 9,
+    "decisions": 0,
+    "propagations": 9,
+    "backtracks": 0,
+    "deduction_steps": 0,
+    "runtime_ms": 211.62299998104572,
+    "outcome": "STUCK",
+    "variant": "shortcut",
+    "mode": "wave",
+    "repeat": 1,
+    "error": null,
+    "agent_sat_calls": 9,
+    "verifier_sat_calls": 0,
+    "reveal_waves": 0,
+    "solve_runtime_ms": 1.0207000887021422,
+    "validation_ms": 3.2118000090122223
+  },
+  "trace": {
+    "puzzle_id": "puzzle_07_unsolvable",
+    "mode": "wave",
+    "status": "STUCK",
+    "error": null,
+    "solved_cells": 1,
+    "total_cells": 9,
+    "steps": [],
+    "waves": [],
+    "final_queries": [
+      {
+        "assumptions": [],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.009499955922365189
+        }
+      },
+      {
+        "assumptions": [
+          2
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.010200077667832375
+        }
+      },
+      {
+        "assumptions": [
+          3
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.010100076906383038
+        }
+      },
+      {
+        "assumptions": [
+          4
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.0067999353632330894
+        }
+      },
+      {
+        "assumptions": [
+          5
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.005400041118264198
+        }
+      },
+      {
+        "assumptions": [
+          6
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.005800044164061546
+        }
+      },
+      {
+        "assumptions": [
+          7
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.005900044925510883
+        }
+      },
+      {
+        "assumptions": [
+          8
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.004499917849898338
+        }
+      },
+      {
+        "assumptions": [
+          9
+        ],
+        "result": "SAT",
+        "stats": {
+          "decisions": 0,
+          "propagations": 1,
+          "backtracks": 0,
+          "runtime_ms": 0.006100046448409557
+        }
+      }
+    ],
+    "metrics": {
+      "agent": {
+        "sat_calls": 9,
+        "decisions": 0,
+        "propagations": 9,
+        "backtracks": 0,
+        "solver_ms": 0.06430014036595821
+      },
+      "verifier": {
+        "sat_calls": 0,
+        "decisions": 0,
+        "propagations": 0,
+        "backtracks": 0,
+        "solver_ms": 0
+      },
+      "steps": 0,
+      "waves": 0,
+      "runtime_ms": 1.0207000887021422
+    }
+  }
+}

@@ -1,0 +1,688 @@
+{
+  "environment": {
+    "commit": "1d8b928ef3e366d2d9ee48bf66f86e0040716459",
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "ram_gib": 15.71
+  },
+  "outcomes": {
+    "SOLVED": 72,
+    "INVALID": 36,
+    "STUCK": 12
+  },
+  "same_verdict_sequences": 36,
+  "verdicts_with_opposite_UNSAT_query": 1080,
+  "clue_totals": {
+    "FLAVOR": 5,
+    "PARITY": 12,
+    "COUNT_COMPARE": 9,
+    "FACT": 6,
+    "SAME": 11,
+    "AT_LEAST": 11,
+    "EXACTLY": 28,
+    "AT_MOST": 7,
+    "DIFFERENT": 11
+  },
+  "region_occurrences": {
+    "EXPLICIT": 45,
+    "COLUMN": 7,
+    "NEIGHBORS": 10,
+    "ROW": 14
+  },
+  "sat_call_totals_main": {
+    "baseline/step": 2526,
+    "shortcut/step": 1665,
+    "baseline/wave": 2199,
+    "shortcut/wave": 1401
+  },
+  "per_clue_clauses": [
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_A1",
+      "type": "FLAVOR",
+      "clauses": 0
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_B1",
+      "type": "PARITY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_C1",
+      "type": "COUNT_COMPARE",
+      "clauses": 11
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_A2",
+      "type": "FACT",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_B2",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_C2",
+      "type": "AT_LEAST",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_A3",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_B3",
+      "type": "PARITY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_01",
+      "clue_id": "CL_C3",
+      "type": "AT_MOST",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_A1",
+      "type": "AT_MOST",
+      "clauses": 5
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_B1",
+      "type": "FLAVOR",
+      "clauses": 0
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_C1",
+      "type": "PARITY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_A2",
+      "type": "FACT",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_B2",
+      "type": "COUNT_COMPARE",
+      "clauses": 42
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_C2",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_A3",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_B3",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_02",
+      "clue_id": "CL_C3",
+      "type": "AT_LEAST",
+      "clauses": 3
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_A1",
+      "type": "AT_LEAST",
+      "clauses": 5
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_B1",
+      "type": "EXACTLY",
+      "clauses": 98
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_C1",
+      "type": "FLAVOR",
+      "clauses": 0
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_D1",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_A2",
+      "type": "FACT",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_B2",
+      "type": "COUNT_COMPARE",
+      "clauses": 163
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_C2",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_D2",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_A3",
+      "type": "PARITY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_B3",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_C3",
+      "type": "AT_MOST",
+      "clauses": 6
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_D3",
+      "type": "COUNT_COMPARE",
+      "clauses": 10
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_A4",
+      "type": "COUNT_COMPARE",
+      "clauses": 5
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_B4",
+      "type": "PARITY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_C4",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_03",
+      "clue_id": "CL_D4",
+      "type": "EXACTLY",
+      "clauses": 8
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_A1",
+      "type": "FLAVOR",
+      "clauses": 0
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_B1",
+      "type": "FACT",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_C1",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_D1",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_A2",
+      "type": "PARITY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_B2",
+      "type": "AT_MOST",
+      "clauses": 5
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_C2",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_D2",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_A3",
+      "type": "EXACTLY",
+      "clauses": 112
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_B3",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_C3",
+      "type": "COUNT_COMPARE",
+      "clauses": 10
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_D3",
+      "type": "AT_LEAST",
+      "clauses": 6
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_A4",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_B4",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_C4",
+      "type": "COUNT_COMPARE",
+      "clauses": 163
+    },
+    {
+      "puzzle_id": "puzzle_04",
+      "clue_id": "CL_D4",
+      "type": "PARITY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_A1",
+      "type": "PARITY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_B1",
+      "type": "EXACTLY",
+      "clauses": 8
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_C1",
+      "type": "AT_LEAST",
+      "clauses": 10
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_D1",
+      "type": "EXACTLY",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_E1",
+      "type": "EXACTLY",
+      "clauses": 6
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_A2",
+      "type": "EXACTLY",
+      "clauses": 3
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_B2",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_C2",
+      "type": "AT_MOST",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_D2",
+      "type": "AT_LEAST",
+      "clauses": 10
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_E2",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_A3",
+      "type": "AT_LEAST",
+      "clauses": 6
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_B3",
+      "type": "PARITY",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_C3",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_D3",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_E3",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_A4",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_B4",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_C4",
+      "type": "EXACTLY",
+      "clauses": 3
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_D4",
+      "type": "EXACTLY",
+      "clauses": 11
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_E4",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_A5",
+      "type": "FACT",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_B5",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_C5",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_D5",
+      "type": "EXACTLY",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_05",
+      "clue_id": "CL_E5",
+      "type": "AT_LEAST",
+      "clauses": 5
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_A1",
+      "type": "EXACTLY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_B1",
+      "type": "EXACTLY",
+      "clauses": 11
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_C1",
+      "type": "EXACTLY",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_D1",
+      "type": "EXACTLY",
+      "clauses": 3
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_E1",
+      "type": "COUNT_COMPARE",
+      "clauses": 29
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_A2",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_B2",
+      "type": "PARITY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_C2",
+      "type": "COUNT_COMPARE",
+      "clauses": 6905
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_D2",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_E2",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_A3",
+      "type": "PARITY",
+      "clauses": 16
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_B3",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_C3",
+      "type": "AT_LEAST",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_D3",
+      "type": "DIFFERENT",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_E3",
+      "type": "AT_LEAST",
+      "clauses": 10
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_A4",
+      "type": "PARITY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_B4",
+      "type": "AT_MOST",
+      "clauses": 6
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_C4",
+      "type": "EXACTLY",
+      "clauses": 4
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_D4",
+      "type": "FACT",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_E4",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_A5",
+      "type": "AT_LEAST",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_B5",
+      "type": "EXACTLY",
+      "clauses": 15
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_C5",
+      "type": "SAME",
+      "clauses": 2
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_D5",
+      "type": "AT_MOST",
+      "clauses": 1
+    },
+    {
+      "puzzle_id": "puzzle_06",
+      "clue_id": "CL_E5",
+      "type": "FLAVOR",
+      "clauses": 0
+    }
+  ],
+  "role_counts": [
+    [
+      "puzzle_01",
+      20,
+      16,
+      14,
+      16
+    ],
+    [
+      "puzzle_02",
+      20,
+      14,
+      11,
+      14
+    ],
+    [
+      "puzzle_03",
+      48,
+      28,
+      30,
+      28
+    ],
+    [
+      "puzzle_04",
+      72,
+      30,
+      29,
+      30
+    ],
+    [
+      "puzzle_05",
+      112,
+      46,
+      105,
+      46
+    ],
+    [
+      "puzzle_06",
+      103,
+      46,
+      98,
+      46
+    ]
+  ],
+  "hashes_verified": true,
+  "repeat_counters_identical": true
+}

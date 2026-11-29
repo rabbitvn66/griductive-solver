@@ -1,0 +1,5 @@
+# Preserve measured workload bytes so their recorded SHA-256 survives checkout.
+experiments/ablation_2026-11-27/*_workload.json text eol=crlf
+# These measured experimental sources were hashed with LF line endings.
+src/verification/ablation.py text eol=lf
+tools/run_ablation.py text eol=lf

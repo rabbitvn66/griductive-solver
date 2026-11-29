@@ -1,0 +1,26 @@
+{
+  "result": {
+    "puzzle_id": "demo_error_02_false_clue",
+    "size": 3,
+    "primary_vars": 0,
+    "auxiliary_vars": 0,
+    "cnf_clauses": 0,
+    "sat_calls": 0,
+    "decisions": 0,
+    "propagations": 0,
+    "backtracks": 0,
+    "deduction_steps": 0,
+    "runtime_ms": 174.23120001330972,
+    "outcome": "INVALID",
+    "variant": "baseline",
+    "mode": "wave",
+    "repeat": 2,
+    "error": "PuzzleValidationError: Clue CL_A2 is false under the stored solution",
+    "agent_sat_calls": 0,
+    "verifier_sat_calls": 0,
+    "reveal_waves": 0,
+    "solve_runtime_ms": 0.0,
+    "validation_ms": 1.097499975003302
+  },
+  "trace": null
+}
