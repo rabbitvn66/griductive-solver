@@ -38,6 +38,8 @@ pytest
 
 ## Thực nghiệm
 
+> Số liệu trong báo cáo được đo ở commit `27b898c` (tag `pre-refactor`). Các commit sau đó là refactor thuần, không đổi hành vi; đã đối chiếu 24/24 cấu hình (cnf_clauses, sat_calls, decisions, propagations, backtracks, steps, waves, outcome) với `experiments/report_2026-11-26/main/results.csv`. SHA-256 trong `manifest.json` ứng với mã nguồn lúc chạy nên có thể không khớp mã hiện tại.
+
 Chạy toàn bộ 6 puzzle chính thức bằng cùng bốn cấu hình
 (`baseline`/`shortcut` × `step`/`wave`), mỗi cấu hình lặp 3 lần:
 
