@@ -59,12 +59,18 @@ def load_default_solver() -> Any:
 def make_session(
     solver_factory: Callable[[], Any],
     encoder_factory: Callable[[int], Any] = CNFEncoder,
+    use_model_shortcut: bool = True,
 ) -> tuple[GameEngine, LogicAgent, EntailmentVerdictVerifier]:
     """Engine (chưa load puzzle) + Agent + verifier. Agent và verifier có solver riêng để
     số liệu SAT của hai bên không lẫn nhau (verifier được tạo trước).
-    Solver thứ ba chỉ kiểm định duy nhất nghiệm khi Engine.load, ngoài gameplay."""
-    verifier = EntailmentVerdictVerifier(encoder_factory, solver_factory())
-    agent = LogicAgent(encoder_factory, solver_factory())
+    Solver thứ ba chỉ kiểm định duy nhất nghiệm khi Engine.load, ngoài gameplay.
+    use_model_shortcut điều khiển shortcut của cả Agent và verifier."""
+    verifier = EntailmentVerdictVerifier(
+        encoder_factory, solver_factory(), use_model_shortcut=use_model_shortcut
+    )
+    agent = LogicAgent(
+        encoder_factory, solver_factory(), use_model_shortcut=use_model_shortcut
+    )
     validator = PuzzleValidator(encoder_factory, solver_factory())
     engine = GameEngine(verifier, check_uniqueness=validator.check_uniqueness)
     return engine, agent, verifier
