@@ -10,7 +10,7 @@ from ..components.dialogs import Modal
 
 LINE = "#EBDDB9"
 LEFT = [
-    ("Mục tiêu", ["Bàn chơi N×N (có bản 3×3 và 4×4). Mỗi ô là một nhân vật: Vô tội hoặc Tội phạm.",
+    ("Mục tiêu", ["Bàn chơi N×N (có bản 3×3, 4×4 và 5×5). Mỗi ô là một nhân vật: Vô tội hoặc Tội phạm.",
                   "Lật dần các lá bài bằng cách kết luận đúng những ô mà manh mối chứng minh được."]),
     ("Một nước đi", ["Chạm một ô đã lật để xem manh mối: vùng manh mối nhắc tới được tô sáng. Chạm lại để bỏ chọn.",
                      "Chọn một ô chưa lật, rồi bấm Vô tội hoặc Tội phạm.",

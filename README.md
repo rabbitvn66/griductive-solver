@@ -72,7 +72,8 @@ GUI hiển thị thêm hai case demo trong `data/demo_errors` bên cạnh sáu p
 Chọn từng case rồi bấm **Mở puzzle** để xem thông báo từ chối; ván đang chơi
 vẫn được giữ nguyên. Hai case này không thuộc bộ thực nghiệm mặc định.
 
-Kết quả:
+Mỗi lần chạy tạo một thư mục con `run-*` trong đường dẫn `--output` và in
+đường dẫn thực tế. Thư mục đó chứa:
 
 - `results.csv`: metrics và outcome cho từng puzzle/cấu hình/lần lặp.
 - `summary.json`: số outcome, tổng SAT calls/counters và median thời gian giải của các case SOLVED.

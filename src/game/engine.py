@@ -34,7 +34,10 @@ class GameEngine:
 
     # ---------- vòng đời ----------
     def load(self, puzzle_path: str) -> PublicState:
-        puzzle = load_puzzle(puzzle_path)
+        return self._load_parsed_puzzle(load_puzzle(puzzle_path))
+
+    def _load_parsed_puzzle(self, puzzle: dict) -> PublicState:
+        """Validate a schema-checked puzzle before replacing the current game."""
         validate_clue_truth(puzzle, SemanticEvaluator())
         if self._check_uniqueness is not None:
             validate_unique_solution(puzzle, self._check_uniqueness)

@@ -130,7 +130,7 @@ def build_parser() -> argparse.ArgumentParser:
                         help="step: mỗi vòng một verdict; wave: mọi verdict bị ép trên cùng KB")
     parser.add_argument("--trace", metavar="FILE", help="ghi deduction trace và metrics ra file JSON")
     parser.add_argument("--check", action="store_true",
-                        help="kiểm định puzzle (nghiệm duy nhất, giải được tuần tự) trước khi giải")
+                        help="báo kết quả kiểm định nghiệm duy nhất và khả năng giải tuần tự")
     return parser
 
 
@@ -150,19 +150,6 @@ def run(
         if not args.puzzle:
             return launch_gui(solver_factory, encoder_factory)
 
-        if args.check:
-            puzzle = load_puzzle(args.puzzle)
-            validator = PuzzleValidator(
-                encoder_factory,
-                solver_factory(),
-                auto_solver_factory=lambda path: make_controller(
-                    path, args.mode, solver_factory, encoder_factory),
-            )
-            unique = validator.check_uniqueness(
-                list(puzzle["clues_by_id"].values()), puzzle["size"])
-            sequential, _ = validator.check_sequentially_solvable(args.puzzle)
-            print(f"Kiểm định: unique={unique} sequentially_solvable={sequential}", file=out)
-
         controller = make_controller(args.puzzle, args.mode, solver_factory, encoder_factory)
     except SetupError as exc:
         print(f"Không chạy được: {exc}", file=out)
@@ -172,6 +159,10 @@ def run(
         return EXIT_SETUP_ERROR
 
     result = controller.run()
+    if args.check:
+        # Loading the controller already validated uniqueness.
+        sequential = result.status == AutoSolveStatus.SOLVED
+        print(f"Kiểm định: unique=True sequentially_solvable={sequential}", file=out)
     print(format_summary(result), file=out)
     if args.trace:
         result.write_json(args.trace)

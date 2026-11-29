@@ -120,9 +120,30 @@ def test_suite_keeps_same_inputs_and_all_failure_outcomes(tmp_path, monkeypatch)
     for variant in ("baseline","shortcut"):
         for mode in ("step","wave"):
             assert [p for p,v,m in calls if (v,m)==(variant,mode)] == ["a.json","b.json"]
-    assert len((tmp_path/"results/results.csv").read_text().splitlines()) == 9
-    manifest = json.loads((tmp_path/"results/manifest.json").read_text())
+    run_dir, = (tmp_path / "results").glob("run-*")
+    assert len((run_dir / "results.csv").read_text().splitlines()) == 9
+    manifest = json.loads((run_dir / "manifest.json").read_text())
     assert len(manifest["puzzles"])==2 and all(p["sha256"] for p in manifest["puzzles"])
+
+
+def test_suite_isolates_traces_when_rerun_with_fewer_cases(tmp_path):
+    import csv
+    from pathlib import Path
+
+    from src.verification.experiments import run_suite
+
+    puzzle = Path(__file__).parent / "fixtures" / "demo_3x3.json"
+    output = tmp_path / "results"
+    settings = {"variants": ("baseline",), "modes": ("step",)}
+    run_suite([puzzle], output, repeats=2, **settings)
+    first_run, = output.glob("run-*")
+    run_suite([puzzle], output, repeats=1, **settings)
+    second_run, = set(output.glob("run-*")) - {first_run}
+
+    for run_dir, expected in ((first_run, 2), (second_run, 1)):
+        with (run_dir / "results.csv").open(encoding="utf-8", newline="") as handle:
+            assert len(list(csv.DictReader(handle))) == expected
+        assert len(list((run_dir / "traces").glob("*.json"))) == expected
 
 
 def test_nonunique_puzzle_is_retained_as_invalid():

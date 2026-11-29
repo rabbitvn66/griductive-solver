@@ -99,10 +99,19 @@ def test_trace_file_is_written_as_valid_json(tmp_path):
     assert f"Đã ghi trace: {trace}" in text
 
 
-def test_check_reports_unique_and_sequential(tmp_path):
-    code, text = cli([write_puzzle(PUZZLE_A, tmp_path / "a.json"), "--check"])
+def test_check_reports_unique_and_sequential_from_one_run(tmp_path, monkeypatch):
+    from unittest.mock import Mock
+
+    check = Mock(side_effect=main_module.PuzzleValidator.check_uniqueness)
+    solve = Mock(side_effect=main_module.AutoSolveController.run)
+    monkeypatch.setattr(main_module.PuzzleValidator, "check_uniqueness", lambda self, *args: check(self, *args))
+    monkeypatch.setattr(main_module.AutoSolveController, "run", lambda self: solve(self))
+    trace = tmp_path / "trace.json"
+    code, text = cli([write_puzzle(PUZZLE_A, tmp_path / "a.json"), "--check", "--trace", str(trace)])
     assert code == 0
     assert "Kiểm định: unique=True sequentially_solvable=True" in text
+    assert check.call_count == solve.call_count == 1
+    assert json.loads(trace.read_text(encoding="utf-8"))["status"] == "SOLVED"
 
 
 def test_check_flags_unique_but_stuck_puzzle(tmp_path):

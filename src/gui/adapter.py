@@ -56,9 +56,10 @@ class GameBackendAdapter:
         return out
 
     def load(self, path: str) -> PublicState:
-        full = self._load_puzzle(path)  # lỗi schema ném ProjectError con, GUI hiện hộp lỗi
-        if self._validator is not None and not self._validator.check_uniqueness(list(full["clues_by_id"].values()), full["size"]):
-            raise PuzzleValidationError("Puzzle phải có đúng một nghiệm, nhưng bộ manh mối này có nhiều hơn một")
+        if self._validator is not None:
+            full = self._load_puzzle(path)
+            if not self._validator.check_uniqueness(list(full["clues_by_id"].values()), full["size"]):
+                raise PuzzleValidationError("Puzzle phải có đúng một nghiệm, nhưng bộ manh mối này có nhiều hơn một")
         return self._reset(self._engine.load(path))
 
     def restart(self) -> PublicState:
